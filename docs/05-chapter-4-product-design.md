@@ -711,7 +711,7 @@ El diagrama de contexto de FleetProof presenta una visión general del sistema y
 
 En esta sección se presenta el Diagrama de Contenedores (C4 Nivel 2) de FleetProof. El diagrama ilustra las aplicaciones de alto nivel y almacenes de datos que componen el sistema, delimitando las interfaces web del cliente, los servicios backend en ASP.NET Core, la base de datos PostgreSQL y las interacciones con los servicios externos e integraciones oficiales.
 
-![image](assets/chapter-4/c4-webapp/containers.png)
+![image](assets/chapter-4/c4-webapp/01-container-diagram.png)
 
 **Explicación, decisiones y relación con otros artefactos:**
 El diagrama C4 ilustra la arquitectura interna de la API en ASP.NET Core bajo DDD:
@@ -726,30 +726,30 @@ El diagrama C4 ilustra la arquitectura interna de la API en ASP.NET Core bajo DD
 
 El siguiente diagrama de componentes (C4 Nivel 3) presenta la organización interna del backend de FleetProof desarrollado en ASP.NET Core. Se detalla la interacción entre los controladores de la capa de presentación, los servicios de aplicación y dominio, y la capa de infraestructura/persistencia con Entity Framework Core, así como su comunicación con la base de datos y proveedores externos.
 
-![image](assets/chapter-4/c4-webapp/webAppComponents.png)
+![image](assets/chapter-4/c4-webapp/02-single-page-application-component-diagram.png)
 
 
 Fleet management components diagram
-![image](assets/chapter-4/c4-webapp/fleetManagementComponents.png)
+![image](assets/chapter-4/c4-webapp/08-fleet-management-component-diagram.png)
 
 Report management components diagram
-![image](assets/chapter-4/c4-webapp/reportManagementComponents.png)
+![image](assets/chapter-4/c4-webapp/06-report-management-component-diagram.png)
 
 Subscription management components diagram
-![image](assets/chapter-4/c4-webapp/subscriptionManagementComponents.png)
+![image](assets/chapter-4/c4-webapp/04-subscription-management-component-diagram.png)
 
 User management components diagram
-![image](assets/chapter-4/c4-webapp/userManagementComponents.png)
+![image](assets/chapter-4/c4-webapp/03-user-management-component-diagram.png)
 
 Vehicle information components diagram
-![image](assets/chapter-4/c4-webapp/vehicleInformationComponents.png)
+![image](assets/chapter-4/c4-webapp/05-vehicle-information-component-diagram.png)
 
 Vehicle monitoring components diagram
-![image](assets/chapter-4/c4-webapp/vehicleMonitoringComponents.png)
+![image](assets/chapter-4/c4-webapp/07-vehicle-monitoring-component-diagram.png)
 
 ### Backend Component Diagram
 
-![image](assets/chapter-4/c4-platform/webAPI.png)
+![image](assets/chapter-4/c4-platform/02-api-application-component-diagram.png)
 
 
 El diagrama muestra cómo se organiza el despliegue de FleetProof, separando la interfaz web, la API y las tareas de monitoreo. La solución contempla servicios de alojamiento en la nube, una base de datos PostgreSQL y conexiones seguras con proveedores externos para consultas vehiculares, pagos, notificaciones y almacenamiento de archivos.
