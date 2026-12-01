@@ -88,7 +88,7 @@ Para cumplir la rúbrica de la primera entrega, el equipo trabajó dos segmentos
 
 Las entrevistas fueron registradas en video y almacenadas en una carpeta compartida de Google Drive. El registro incluye datos del entrevistado, evidencia visual, enlace al video, inicio, fin, duración y resumen. Las horas de sesión son una reconstrucción aproximada, distribuida según el orden del registro dentro de la franja de 11:00 a. m. a 4:00 p. m. recordada por el entrevistador; no son horas exactas ni metadatos de grabación. Los tiempos dentro del video se presentan por separado y cubren la grabación completa.
 
-Carpeta de evidencias: [Entrevistas BLIP en Google Drive](https://drive.google.com/drive/folders/1J_CH36gLPBuRfEddE-mYVSuRtR42PupA?usp=sharing).
+Las entrevistas de investigación están disponibles en YouTube mediante los enlaces de la tabla siguiente..
 
 #### Entrevista 1: Cristhian Amaya
 
@@ -101,7 +101,7 @@ Carpeta de evidencias: [Entrevistas BLIP en Google Drive](https://drive.google.c
 | Fecha | 14/09/2026 |
 | Hora de inicio (estimada, UTC−5) | 11:00 |
 | Hora de fin (estimada, UTC−5) | 11:06 |
-| Video | [Entrevista Cristhian Amaya](https://drive.google.com/file/d/1vuK3760hfVoZ6iQ2w8zH8JjX1x1xN4wV/view?usp=sharing) |
+| Video | [Entrevista Cristhian Amaya](https://youtu.be/-obicq7XwlA) |
 | Screenshot | ![Entrevista Cristhian Amaya](assets/chapter-2/interviews/interview-cristhian-amaya.png) |
 | Inicio en el video | 00:00:00 |
 | Fin en el video | 00:06:09 |
@@ -119,7 +119,7 @@ Carpeta de evidencias: [Entrevistas BLIP en Google Drive](https://drive.google.c
 | Fecha | 14/09/2026 |
 | Hora de inicio (estimada, UTC−5) | 11:49 |
 | Hora de fin (estimada, UTC−5) | 11:52 |
-| Video | [Entrevista Diego Salazar](https://drive.google.com/file/d/1WOgmq7SrvhCsfrzepEs4MYiihV_H29So/view?usp=sharing) |
+| Video | [Entrevista Diego Salazar](https://youtu.be/MLc5MAyxv2s) |
 | Screenshot | ![Entrevista Diego Salazar](assets/chapter-2/interviews/interview-diego-salazar.png) |
 | Inicio en el video | 00:00:00 |
 | Fin en el video | 00:02:53 |
@@ -137,7 +137,7 @@ Carpeta de evidencias: [Entrevistas BLIP en Google Drive](https://drive.google.c
 | Fecha | 14/09/2026 |
 | Hora de inicio (estimada, UTC−5) | 12:39 |
 | Hora de fin (estimada, UTC−5) | 12:41 |
-| Video | [Entrevista Carmen Rojas](https://drive.google.com/file/d/1oC_IIEz323KG5xMw2XBtcArW4iBLHnSo/view?usp=sharing) |
+| Video | [Entrevista Carmen Rojas](https://youtu.be/vwMq0qnSNk8) |
 | Screenshot | ![Entrevista Carmen Rojas](assets/chapter-2/interviews/interview-carmen-rojas.png) |
 | Inicio en el video | 00:00:00 |
 | Fin en el video | 00:02:21 |
@@ -155,7 +155,7 @@ Carpeta de evidencias: [Entrevistas BLIP en Google Drive](https://drive.google.c
 | Fecha | 14/09/2026 |
 | Hora de inicio (estimada, UTC−5) | 13:28 |
 | Hora de fin (estimada, UTC−5) | 13:40 |
-| Video | [Entrevista Roxana Limo](https://drive.google.com/file/d/162TzcnpSq3aFRJ9C3_9D3Boq27fG1iA2/view?usp=sharing) |
+| Video | [Entrevista Roxana Limo](https://youtu.be/j8VwCSl3HLo) |
 | Screenshot | ![Entrevista Roxana Limo](assets/chapter-2/interviews/interview-roxana-limo.png) |
 | Inicio en el video | 00:00:00 |
 | Fin en el video | 00:11:47 |
@@ -173,7 +173,7 @@ Carpeta de evidencias: [Entrevistas BLIP en Google Drive](https://drive.google.c
 | Fecha | 14/09/2026 |
 | Hora de inicio (estimada, UTC−5) | 14:18 |
 | Hora de fin (estimada, UTC−5) | 14:20 |
-| Video | [Entrevista Patricia Valdez](https://drive.google.com/file/d/1xHdo7dU-W5I4Iyjdo4MMCZ1lm9HqCnv_/view?usp=sharing) |
+| Video | [Entrevista Patricia Valdez](https://youtu.be/SBYXRXTtE6U) |
 | Screenshot | ![Entrevista Patricia Valdez](assets/chapter-2/interviews/interview-patricia-valdez.png) |
 | Inicio en el video | 00:00:00 |
 | Fin en el video | 00:02:14 |
@@ -191,7 +191,7 @@ Carpeta de evidencias: [Entrevistas BLIP en Google Drive](https://drive.google.c
 | Fecha | 14/09/2026 |
 | Hora de inicio (estimada, UTC−5) | 15:07 |
 | Hora de fin (estimada, UTC−5) | 15:09 |
-| Video | [Entrevista Jorge Quispe](https://drive.google.com/file/d/11BytvV6lIa4OAwuAf7aGYBnovSOXAWAk/view?usp=sharing) |
+| Video | [Entrevista Jorge Quispe](https://youtu.be/Q-qbkj5jb0c) |
 | Screenshot | ![Entrevista Jorge Quispe](assets/chapter-2/interviews/interview-jorge-quispe.png) |
 | Inicio en el video | 00:00:00 |
 | Fin en el video | 00:02:23 |
@@ -209,7 +209,7 @@ Carpeta de evidencias: [Entrevistas BLIP en Google Drive](https://drive.google.c
 | Fecha | 14/09/2026 |
 | Hora de inicio (estimada, UTC−5) | 15:56 |
 | Hora de fin (estimada, UTC−5) | 16:00 |
-| Video | [Entrevista Mei Lin Tanaka](https://drive.google.com/file/d/1DfSUkGKlXqStdo9usFfPKANPNCxcknrs/view?usp=sharing) |
+| Video | [Entrevista Mei Lin Tanaka](https://youtu.be/lC2kCC05Etg) |
 | Screenshot | ![Entrevista Mei Lin Tanaka](assets/chapter-2/interviews/interview-mei-lin.png) |
 | Inicio en el video | 00:00:00 |
 | Fin en el video | 00:03:44 |
