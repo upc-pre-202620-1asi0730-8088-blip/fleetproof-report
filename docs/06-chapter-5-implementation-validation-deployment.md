@@ -952,11 +952,11 @@ Se revisaron los cinco repositorios en la sesión de GitHub del Team Leader el 3
 
 | Repositorio | Rama de Contributors | Aportes mostrados por GitHub, sin merges | PR abiertos / cerrados | Última release visible |
 |---|---|---|---|---|
-| Informe | develop | llegastian11: 29; Harrison1024: 21; sebasdev28: 16; DanielPM23: 16; rod670: 15. | 0 / 16 | v4.0.0 |
+| Informe | develop | llegastian11: 29; Harrison1024: 21; sebasdev28: 16; DanielPM23: 16; rod670: 16. | 0 / 16 | v4.0.0 |
 | Frontend | main | rod670: 5; sebasdev28: 5; DanielPM23: 5; Harrison1024: 4; llegastian11: 4. | 0 / 0 | v2.0.0 |
-| Backend | main | llegastian11: 2; DanielPM23: 1; Harrison1024: 1. | 0 / 1 | v1.1.0 |
+| Backend | main |rod670: 4; llegastian11: 2; DanielPM23: 1; Harrison1024: 1. | 0 / 1 | v1.1.0 |
 | Landing | main | rod670: 5; DanielPM23: 4; Harrison1024: 4; sebasdev28: 3; llegastian11: 3. | 0 / 9 | v3.0.0 |
-| Mock API | feature/sprint2-mock-api | DanielPM23: 2; claude: 1. | 0 / 0 | Sin releases |
+| Mock API | feature/sprint2-mock-api | DanielPM23: 2. | 0 / 0 | Sin releases |
 
 El usuario `claude` figura como autor en el historial del mock y no corresponde a un sexto integrante. Las cifras son acumuladas: no se atribuyen íntegramente al Sprint 4. Tampoco se interpreta «Closed» como sinónimo de «Merged»; por ejemplo, el PR #8 del informe fue cerrado sin integrarse. El frontend y el mock no muestran PR: sus commits no acreditan por sí solos una revisión por pull request.
 
