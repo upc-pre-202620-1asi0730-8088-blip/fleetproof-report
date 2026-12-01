@@ -155,6 +155,16 @@ try {
   if (result.coverHeight > 930 || result.rendered !== diagrams || result.broken.length || result.backlogs.length < 2)
     throw new Error('PDF validation failed; see summary above');
   await page.pdf({ path: output, printBackground: true, preferCSSPageSize: true });
+  if (process.env.REPORT_WORD_HTML) {
+    const htmlOutput = path.resolve(process.env.REPORT_WORD_HTML);
+    const diagrams = page.locator('.mermaid');
+    for (let i = 0; i < await diagrams.count(); i++) {
+      const imagePath = path.join(path.dirname(htmlOutput), `word-diagram-${i}.png`);
+      await diagrams.nth(i).screenshot({ path: imagePath });
+      await diagrams.nth(i).evaluate((el, source) => { const image = document.createElement('img'); image.src = source; el.replaceWith(image); }, pathToFileURL(imagePath).href);
+    }
+    await fs.writeFile(htmlOutput, await page.content());
+  }
 } finally {
   await browser?.close();
   await fs.rm(temp, { recursive: true, force: true });
