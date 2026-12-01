@@ -261,3 +261,57 @@ PR #4, Becerra: [ver integración en GitHub](https://github.com/upc-pre-202620-1
 ![PR #5 de Daniel integrado](assets/chapter-5/sprint-4/cierre-2026-12-01/frontend-pr-5-integrado.jpg)
 
 PR #5, Daniel: [ver integración en GitHub](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/pull/5).
+
+### Corte de publicación en main — 01/12/2026
+
+Las capturas siguientes muestran Contributors y el historial de main de los cinco repositorios después de normalizar las ramas. Contributors es acumulado, excluye merges y puede actualizarse después que el historial. La fecha real del último commit se toma de GitHub, no de la fecha de captura.
+
+| Repositorio | Commit de main consultado | Fecha del commit (UTC−5) | Interpretación |
+|---|---|---|---|
+| fleetproof-report | `47a4209` | 2026-12-01 18:33 UTC−5 | Incremento del Sprint 4 integrado mediante PR. |
+| fleetproof-webapp | `44a8bcd` | 2026-12-01 18:33 UTC−5 | Incremento del Sprint 4 integrado mediante PR. |
+| fleetproof-platform | `a199f8e` | 2026-12-01 18:33 UTC−5 | Incremento del Sprint 4 integrado mediante PR. |
+| fleetproof-website | `6bd737c` | 2026-11-14 19:09 UTC−5 | Landing sin diferencias entre develop y main; se conserva el último cambio real. |
+| fleetproof-mock-platform | `30a790b` | 2026-12-01 18:36 UTC−5 | Mock histórico: documentación de su estado actualizada sin alterar el servicio simulado. |
+
+![Insights de main de fleetproof-report](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-report-insights-main-final.jpg)
+
+Figura H-M1a. fleetproof-report: Contributors de main, captura del 01/12/2026.
+
+![Commits de main de fleetproof-report](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-report-commits-main-final.jpg)
+
+Figura H-M1b. Historial de main; permite distinguir actividad reciente y acumulados.
+
+![Insights de main de fleetproof-webapp](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-webapp-insights-main-final.jpg)
+
+Figura H-M2a. fleetproof-webapp: Contributors de main, captura del 01/12/2026.
+
+![Commits de main de fleetproof-webapp](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-webapp-commits-main-final.jpg)
+
+Figura H-M2b. Historial de main; permite distinguir actividad reciente y acumulados.
+
+![Insights de main de fleetproof-platform](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-platform-insights-main-final.jpg)
+
+Figura H-M3a. fleetproof-platform: Contributors de main, captura del 01/12/2026.
+
+![Commits de main de fleetproof-platform](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-platform-commits-main-final.jpg)
+
+Figura H-M3b. Historial de main; permite distinguir actividad reciente y acumulados.
+
+![Insights de main de fleetproof-website](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-website-insights-main-final.jpg)
+
+Figura H-M4a. fleetproof-website: Contributors de main, captura del 01/12/2026.
+
+![Commits de main de fleetproof-website](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-website-commits-main-final.jpg)
+
+Figura H-M4b. Historial de main; permite distinguir actividad reciente y acumulados.
+
+![Insights de main de fleetproof-mock-platform](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-mock-platform-insights-main-final.jpg)
+
+Figura H-M5a. fleetproof-mock-platform: Contributors de main, captura del 01/12/2026.
+
+![Commits de main de fleetproof-mock-platform](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-mock-platform-commits-main-final.jpg)
+
+Figura H-M5b. Historial de main; permite distinguir actividad reciente y acumulados.
+
+La landing conserva actividad del 14/11/2026 (17 días al corte), no un mes sin actualizar. El mock era el único repositorio con último cambio de octubre; se documentó su condición histórica y se normalizaron main/develop conservando sus commits. No se añadieron commits vacíos ni se atribuyó trabajo nuevo a entregas anteriores.
