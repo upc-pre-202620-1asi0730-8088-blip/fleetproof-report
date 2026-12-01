@@ -1064,7 +1064,7 @@ Se comprobaron respuestas 400 para entrada inválida, 401 sin sesión o después
 
 ![Documentación interactiva de la API local](assets/chapter-5/sprint-4/api-swagger-local.jpg)
 
-Figura 5.2.4-5. Swagger UI local con autenticación Bearer y descripciones por operación. El encabezado 1.0.0 corresponde al corte inicial. El incremento integrado en develop actualiza la versión de la documentación; la instancia pública aún conserva el contrato anterior.
+Figura 5.2.4-5. Swagger UI local con autenticación Bearer y descripciones por operación. El encabezado 1.0.0 corresponde al corte inicial. El incremento integrado en develop actualiza la versión de la documentación; la publicación final actualiza también el contrato público.
 
 
 **Contrato del catálogo añadido en TB2.** Repositorio: [fleetproof-platform](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-platform), commits `5b51fc2` y `7b50497`. Ambas operaciones requieren Bearer.
@@ -1074,39 +1074,32 @@ Figura 5.2.4-5. Swagger UI local con autenticación Bearer y descripciones por o
 | `GET /api/v1/vehicle-catalog/makes` | Sin cuerpo. | 200: objeto con proveedor, fecha de recuperación y elementos con identificador y nombre; traduce el catálogo del tercero. | 401 sin sesión; 503 ante fallo del proveedor. |
 | `GET /api/v1/vehicle-catalog/models?make=Honda` | `make`: nombre de marca. Sin cuerpo. | 200: mismo contrato de proveedor/fecha/elementos para los modelos de la marca. No identifica vehículos por placa. | 400 marca inválida; 401 sin sesión; 503 ante fallo del proveedor. |
 
-La URL pública de [OpenAPI](https://fleetproof-platform.onrender.com/openapi/v1.json) respondió 200 el 01/12/2026, pero no contiene todavía estas rutas. La API publicada devuelve 404 para el catálogo y para Swagger UI; la prueba exitosa del contrato nuevo corresponde al entorno local. Los errores 401 y 400 citados arriba se comprobaron en ese entorno.
+La URL pública de [OpenAPI](https://fleetproof-platform.onrender.com/openapi/v1.json) respondió 200 el 01/12/2026, y, después del despliegue de main, contiene estas rutas. La publicación posterior en main incorporó esas rutas: Swagger responde 200 y el catálogo requiere autenticación (401 sin sesión). El resultado 404 pertenece a la comprobación anterior al despliegue. Los resultados funcionales con sesión citados corresponden a la prueba local. Los errores 401 y 400 citados arriba se comprobaron en ese entorno.
 #### 5.2.4.7 Software Deployment Evidence for Sprint Review
 
-La comprobación del 01/12/2026 distingue disponibilidad pública de incorporación del incremento. No se realizó un despliegue durante esta revisión del informe.
+El 01/12/2026 se integró el corte probado de develop a main mediante los PR #3 de API, #6 de frontend y #19 del informe. Netlify y Render publicaron automáticamente el nuevo código. La actualización de la documentación de Swagger conserva las solicitudes en el origen HTTPS mediante un servidor relativo.
 
-| Producto | URL pública y resultado | Código / alcance comprobado |
+| Producto | Publicación y resultado | Código / evidencia |
 |---|---|---|
-| Landing Page | [GitHub Pages](https://upc-pre-202620-1asi0730-8088-blip.github.io/fleetproof-website/), HTTP 200. | Incluye About the Product y acceso a la app de Netlify. No incluye About the Team. |
-| Web Application | [Netlify](https://zesty-sorbet-f6d433.netlify.app/login), HTTP 200. | Inicio de sesión comprobado en escritorio y móvil. El bundle apunta a Render, no al mock; no incorpora la nueva vista de catálogo. |
-| Web Services | [Health](https://fleetproof-platform.onrender.com/api/v1/health), HTTP 200, respuesta `{"status":"ok"}`. [OpenAPI](https://fleetproof-platform.onrender.com/openapi/v1.json), HTTP 200. | Contrato público 1.0.0; `/swagger/index.html` y `/api/v1/vehicle-catalog/makes` responden 404. Backend develop en `9b6bbe0`; main en `34a2e70`. |
-| Informe | Revisión local v4.0.1. | Base develop `980b445`; main `fc66844`. El PDF de revisión no es una release publicada. |
+| Landing Page | [GitHub Pages](https://upc-pre-202620-1asi0730-8088-blip.github.io/fleetproof-website/), HTTP 200. | Main y develop en `6bd737c`; no había cambios nuevos por integrar. About the Product está incrustado; About the Team aún requiere su enlace YouTube. |
+| Web Application | [Netlify](https://zesty-sorbet-f6d433.netlify.app/login), HTTP 200. | Producción `main @44a8bcd`, deploy [6b0f5958176ff3c7b8683583](https://app.netlify.com/projects/zesty-sorbet-f6d433/deploys/6b0f5958176ff3c7b8683583). El bundle contiene la ruta del catálogo y la base real de Render. |
+| Web Services | [Health](https://fleetproof-platform.onrender.com/api/v1/health), HTTP 200; [Swagger](https://fleetproof-platform.onrender.com/swagger/index.html), HTTP 200. | OpenAPI anuncia 1.1.0 e incluye las rutas del catálogo. Una solicitud anónima a makes responde 401; no 404. Publicación inicial del corte main `a199f8e`, seguida de corrección documental HTTPS. |
+| Informe | PDF y fuentes en main. | PR #18 integra la revisión de Sprint 4 en develop y PR #19 publica ese corte en main. Este apartado añade las capturas de cierre por una feature de capítulo 5. |
+| Mock histórico | Main y develop normalizados mediante PR #1 y #2. | Conserva la simulación del Sprint 2. No es el backend que consume la Web App actual. |
 
-Las URLs públicas fueron abiertas desde Brave. Un health correcto comprueba disponibilidad de API/base, no los recorridos autenticados de los dos segmentos. Las cuentas del Anexo G siguen limitadas al entorno local.
+La disponibilidad pública y la publicación del código no equivalen a una prueba autenticada completa de ambos segmentos. Las cuentas del Anexo G se documentan todavía como locales; no se declaran públicas por el despliegue.
 
-![Figura 5.2.4-P1. Landing pública accesible el 01/12/2026.](assets/chapter-5/sprint-4/cierre-2026-12-01/landing-publica.jpg)
+![Producción de Netlify desde main, commit 44a8bcd.](assets/chapter-5/sprint-4/cierre-2026-12-01/netlify-main-publicado.jpg)
 
-Figura 5.2.4-P1. Landing pública accesible el 01/12/2026.
+Producción de Netlify desde main, commit 44a8bcd.
 
-![Figura 5.2.4-P2. Acceso publicado de Netlify en escritorio.](assets/chapter-5/sprint-4/cierre-2026-12-01/webapp-publica-desktop.jpg)
+![Pantalla pública del frontend actualizado.](assets/chapter-5/sprint-4/cierre-2026-12-01/frontend-main-publicado.jpg)
 
-Figura 5.2.4-P2. Acceso publicado de Netlify en escritorio.
+Pantalla pública del frontend actualizado.
 
-![Figura 5.2.4-P3. Acceso publicado de Netlify a 390 × 844 px.](assets/chapter-5/sprint-4/cierre-2026-12-01/webapp-publica-mobile.jpg)
+![Swagger público de la API actualizada, versión 1.1.0.](assets/chapter-5/sprint-4/cierre-2026-12-01/render-swagger-main-final.jpg)
 
-Figura 5.2.4-P3. Acceso publicado de Netlify a 390 × 844 px.
-
-![Figura 5.2.4-P4. Respuesta del health público de Render.](assets/chapter-5/sprint-4/cierre-2026-12-01/render-health-publico.jpg)
-
-Figura 5.2.4-P4. Respuesta del health público de Render.
-
-![Figura 5.2.4-P5. Contrato OpenAPI de la API pública; mantiene la versión anterior al incremento.](assets/chapter-5/sprint-4/cierre-2026-12-01/render-openapi-publico.jpg)
-
-Figura 5.2.4-P5. Contrato OpenAPI de la API pública; mantiene la versión anterior al incremento.
+Swagger público de la API actualizada, versión 1.1.0.
 
 #### 5.2.4.8 Team Collaboration Insights during Sprint
 
@@ -1148,6 +1141,8 @@ Figura 5.2.4-C1. Merge del frontend hacia develop.
 ![Figura 5.2.4-C2. Merge de la API hacia develop.](assets/chapter-5/sprint-4/cierre-2026-12-01/backend-pr-2-integrado.jpg)
 
 Figura 5.2.4-C2. Merge de la API hacia develop.
+
+**Cierre de ramas y actividad.** Los avances de develop se publicaron en main por PR. Las capturas nuevas de Contributors y commits de los cinco repositorios están en el Anexo H, apartado Corte de publicación en main. La landing no tuvo cambios nuevos; el mock recibió una aclaración documental real y conserva el comportamiento histórico.
 ## 5.3 Validation Interviews
 
 Se registran las entrevistas de validación de AV2, separadas de las entrevistas de levantamiento del Capítulo II. Las dos sesiones se editaron en un único video consolidado, publicado en Microsoft Stream, en el que cada sesión aparece completa y precedida por una tarjeta de título con los datos de la persona, su segmento objetivo y la fecha de la entrevista.

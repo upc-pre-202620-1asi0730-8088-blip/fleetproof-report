@@ -245,3 +245,5 @@
     - [H.5 Mock API — fleetproof-mock-platform](docs/09-annexes.md#h5-mock-api--fleetproof-mock-platform)
 
 - [Evidencias GitHub actuales al 01/12/2026](docs/09-annexes.md#evidencias-actuales-al-01122026)
+
+- [Corte de publicación en main](docs/09-annexes.md#corte-de-publicación-en-main--01122026)
