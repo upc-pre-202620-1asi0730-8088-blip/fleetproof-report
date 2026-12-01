@@ -10,9 +10,9 @@
 | v2.0.0 | 2026-11-25 | BLIP | Normalización administrativa del número de versión del informe acumulado AV1, TB1 y AV2; sin cambios de contenido entre v1.0.0 y v4.0.0. |
 | v3.0.0 | 2026-11-25 | BLIP | Normalización administrativa del número de versión del informe acumulado AV1, TB1 y AV2; sin cambios de contenido entre v1.0.0 y v4.0.0. |
 | v4.0.0 | 2026-11-25 | BLIP | Normalización administrativa del número de versión del informe acumulado AV1, TB1 y AV2; sin cambios de contenido entre v1.0.0 y v4.0.0. |
-| v4.0.1 | 2026-12-01 | Reyes Limo, Sebastian Eduardo | Revisión local de TB2: actualización de evidencia Git/PR, contrato del catálogo, resultados técnicos, responsables, Student Outcome, formato y enlaces. Sin nueva release ni publicación. |
+| v4.0.1 | 2026-12-01 | Reyes Limo, Sebastian Eduardo | Revisión de TB2: actualización de evidencia Git/PR, contrato del catálogo, resultados técnicos, responsables, Student Outcome, formato y enlaces. Fuentes y PDF incorporados a main; sin crear una etiqueta release adicional. |
 
-**Revisión local TB2 — 01/12/2026:** v4.0.1 identifica este documento de revisión. La última release pública continúa en v4.0.0. El PDF y los archivos de este corte se conservan localmente.
+**Corte TB2 — 01/12/2026:** v4.0.1 identifica esta revisión documental publicada en main. La última release etiquetada continúa en v4.0.0; integrar el documento a main no mueve esa etiqueta histórica.
 
 # Project Report Collaboration Insights
 
@@ -89,3 +89,7 @@ Figura CI-2. PR #2 de la API integrado en develop, con el catálogo y las prueba
 Los gráficos de Contributors se conservan como estadísticas acumuladas. El Anexo H añade las capturas del 01/12/2026; las tablas de commits y los PR identifican el trabajo concreto del incremento.
 
 **Cierre de integración del 01/12/2026:** Harrison PR #2 (`295e299`), Rodrigo PR #3 (`dd5018b`), Becerra PR #4 (`6fa20c3`) y Daniel PR #5 (`1eea823`) están integrados en develop. El código conjunto supera 19 pruebas y build. Las ramas actuales utilizan `feature/sprint4/`; el historial de los PR conserva su nombre original.
+
+## Publicación de main y actividad de repositorios
+
+El corte del 01/12/2026 incorpora los aportes de los cinco integrantes en main. API PR #3, frontend PR #6 e informe PR #19 publican los respectivos develop. Contributors y commits actuales se incluyen para los cinco repositorios en el Anexo H. La landing ya estaba sincronizada y el mock se documenta como histórico, conservando sus contribuciones originales.
