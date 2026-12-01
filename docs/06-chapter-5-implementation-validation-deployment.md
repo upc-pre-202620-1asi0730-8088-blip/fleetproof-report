@@ -755,11 +755,218 @@ Figura 5.2.3.8-4. Commits de `fleetproof-website`, rama `main`, del 11 de octubr
 
 La tabla registra aportes verificables de cuatro integrantes. La tarea de Becerra Durand consta en el backlog; queda por vincular su evidencia individual.
 
+### 5.2.4 Sprint 4
+
+Durante el Sprint 4 se trabaja en la versión final de FleetProof para TB2. Las actividades incluyen probar los recorridos de ambos segmentos, completar la documentación de la API y reunir las evidencias de validación y colaboración del equipo.
+
+#### 5.2.4.1 Sprint Planning 4
+
+La preparación técnica prioriza que los dos segmentos puedan completar sus recorridos con información comprensible y permisos coherentes. El registro de las tres reuniones presenciales y sus horarios se encuentra en el Anexo F. La tabla siguiente distingue los datos de planificación que el equipo debe acordar de los resultados técnicos ya comprobados.
+
+| Sprint # | Sprint 4 |
+|---|---|
+| Date | Miércoles |
+| Time | 7:00 p. m. |
+| Location | Presencial |
+| Prepared By | Reyes Limo, Sebastian Eduardo |
+| Attendees (to planning meeting) | Reyes Limo, Sebastian Eduardo; Palomino Murga, Daniel Stalin; Becerra Durand, Sebastian Uriel; Gómez De La Torre Huertas, Rodrigo Fernando; Payesa Torres, Harrison Hubert. |
+| Sprint 3 Review Summary | Aplicación Vue y API en Render integradas; dos validaciones documentadas, insuficientes para cubrir la muestra por segmento; arquitectura y evidencia audiovisual requieren cierre. |
+| Sprint 3 Retrospective Summary | Las observaciones del docente evidenciaron fallas en trazabilidad, formato y sincronización de ramas. El cierre separa ejecución técnica, aceptación por usuarios y publicación. |
+| Sprint 4 Goal | Our focus is on enabling both target segments to complete the FleetProof vehicle and report journeys with consistent account permissions. We believe it delivers confidence and clearer decisions to vehicle owners and fleet managers. This will be confirmed when the agreed journeys pass technical acceptance, at least three valid sessions per segment are documented, and the final products and evidence are publicly accessible. |
+| Sprint 4 Velocity | — |
+| Sum of Story Points | — |
+
+El objetivo y la capacidad se revisan con el equipo antes de tratar esta sección como acta final. No se calculan Story Points convirtiendo automáticamente las horas del backlog.
+
+#### 5.2.4.2 Aspect Leaders and Collaborators
+
+La asignación L/C del Sprint 4 debe acordarse con los cinco integrantes. Las responsabilidades de sprints anteriores se conservan en sus secciones; no se trasladan automáticamente como participación nueva.
+
+| Team Member | GitHub Username | Integración y permisos | Pruebas y documentación | Validación y videos | Informe y publicación |
+|---|---|---|---|---|---|
+| Reyes Limo, Sebastian Eduardo | llegastian11 | — | — | — | — |
+| Payesa Torres, Harrison Hubert | Harrison1024 | — | — | — | — |
+| Palomino Murga, Daniel Stalin | DanielPM23 | — | — | — | — |
+| Becerra Durand, Sebastian Uriel | sebasdev28 | — | — | — | — |
+| Gómez De La Torre Huertas, Rodrigo Fernando | rod670 | — | — | — | — |
+
+#### 5.2.4.3 Sprint Backlog 4
+
+Se descompone el cierre en tareas de 4–8 horas por historia. Las horas corresponden a planificación, no a duración medida. Las tareas asignadas al equipo requieren distribución nominal. Los estados Done se limitan al resultado local descrito y no acreditan una publicación. El tablero público y su evolución deben acompañar esta tabla cuando el equipo los incorpore.
+
+**Sprint #: Sprint 4**
+
+| Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
+|---|---|---|---|---|---:|---|---|
+| US006 | Manage user access | S4-T01 | Set default language and preference | Configurar inglés inicial, códigos en-US/es-419 y conservación de la selección de idioma. | 4 | Reyes Limo, Sebastian Eduardo | Done |
+| US006 | Manage user access | S4-T02 | Verify access and language | Probar acceso local con cuentas separadas, títulos, mensajes y catálogos ES/EN. | 4 | Reyes Limo, Sebastian Eduardo | To Review |
+| US020 | Provide vehicle report API | S4-T03 | Document API operations | Documentar verbo, ruta, parámetros y respuestas de las 29 operaciones y habilitar Swagger. | 6 | Reyes Limo, Sebastian Eduardo | Done |
+| US020 | Provide vehicle report API | S4-T04 | Verify API behavior | Ejecutar unitarias y pruebas HTTP de integración sobre PostgreSQL local desechable. | 6 | Reyes Limo, Sebastian Eduardo | Done |
+| T-ACL | Context integration | S4-T05 | Isolate subscription access in Vue | Traducir la cobertura publicada por Suscripciones al permiso de Flotas mediante un adaptador. | 4 | Reyes Limo, Sebastian Eduardo | Done |
+| T-ACL | Context integration | S4-T06 | Verify the context boundary | Probar denegación, actualización de cobertura y creación de flota con plan autorizado. | 4 | Reyes Limo, Sebastian Eduardo | Done |
+| T-UX | Responsive and accessibility | S4-T07 | Correct mobile overflow | Contener el desplazamiento horizontal de las tablas y revisar navegación móvil. | 4 | Reyes Limo, Sebastian Eduardo | Done |
+| T-UX | Responsive and accessibility | S4-T08 | Verify keyboard and UI language | Completar la revisión de foco, etiquetas y ES/EN; corregir el idioma de los datos del reporte y de su PDF. | 6 | Equipo | To Review |
+| T-VALID | User validation | S4-T09 | Complete validation sessions | Obtener entre 3 y 5 sesiones válidas por segmento sobre landing y Vue. | 8 | Equipo | To Do |
+| T-VALID | User validation | S4-T10 | Evaluate findings and improve | Completar Anexo D, vincular problemas con evidencias, severidad, corrección y nueva comprobación. | 8 | Equipo | To Do |
+| T-VIDEO | Product and team videos | S4-T11 | Prepare final video material | Preparar guion y fotografías de reuniones para la edición final, conservando testimonios auténticos. | 4 | Equipo | In Process |
+| T-VIDEO | Product and team videos | S4-T12 | Publish final videos | Publicar las versiones finales en Stream/YouTube e incrustarlas en landing con enlaces verificados. | 6 | Equipo | To Do |
+| T-DOC | Final report | S4-T13 | Integrate TB2 evidence | Incorporar Sprint 4, pruebas, reuniones, acceso local de demostración y datos verificados. | 6 | Reyes Limo, Sebastian Eduardo | In Process |
+| T-DOC | Final report | S4-T14 | Audit final deliverables | Revisar PDF, Outcome de los cinco miembros, presentación, Performance y exposición antes de cerrar. | 6 | Equipo | To Do |
+| T-EXT | Third-party service | S4-T15 | Research a free service | Investigar vPIC, comprobar consultas públicas y documentar cobertura y limitaciones. | 4 | Reyes Limo, Sebastian Eduardo | Done |
+| T-EXT | Third-party service | S4-T16 | Integrate approved external service | Incorporar el servicio que acuerde el equipo, con manejo de errores y pruebas, sin confundirlo con fuentes peruanas. | 8 | Equipo | To Do |
+| T-ARCH | Architecture alignment | S4-T17 | Review C4 and SPA | Corrección A14 delegada al integrante responsable, conservando el formato original. | 6 | Responsable de A14/A15 | To Do |
+| T-ARCH | Architecture alignment | S4-T18 | Review implementation alignment | Corrección A15 delegada: coherencia de fuentes, persistencia, componentes y comportamiento. | 6 | Responsable de A14/A15 | To Do |
+| T-DEPLOY | Final publication | S4-T19 | Prepare release evidence | Acordar versión de cierre y reunir hashes, pruebas y artefactos consistentes. | 4 | Equipo | To Do |
+| T-DEPLOY | Final publication | S4-T20 | Publish and verify final products | Integrar a main y desplegar únicamente después de aprobación; verificar el incremento público. | 6 | Equipo | To Do |
+
+**Esfuerzo de planificación: 110 horas, 20 tareas.** La tabla no reemplaza la aprobación de capacidad ni el historial de un tablero.
+
+#### 5.2.4.4 Development Evidence for Sprint Review
+
+| Producto | Archivos locales | Cambio comprobable | Commit del incremento |
+|---|---|---|---|
+| Frontend | `src/i18n.js`, `locale-preferences.js`, `primevue-language.js`, `router.js` | Inglés inicial, preferencia ES/EN persistente, idioma de documento y títulos; etiquetas de componentes localizadas. | Sin commit; cambios locales. |
+| Frontend | `subscription-management/interfaces/fleet-access.query.js`, `subscription-entitlements.adapter.js`, `fleet-entitlements.js`, `fleet.store.js` | ACL entre Suscripciones y Flotas. Flotas consume un permiso y no interpreta estados de pago. | Sin commit; cambios locales. |
+| API | `Program.cs`, `Shared/OpenApiDocumentation.cs`, `docs/api-contract-examples.json` | Swagger y contrato con descripciones, autenticación y ejemplos por operación. | Sin commit; cambios locales. |
+| API | `tests/FleetProof.UnitTests`, `scripts/capture-api-contract.mjs`, `scripts/seed-local-demo.mjs` | Pruebas unitarias, captura reproducible de ejemplos y cuentas locales por segmento. | Sin commit; cambios locales. |
+| Informe | Capítulo V, Conclusiones y Anexos F/G/H | Registros de reuniones, pruebas, acceso local, fotografías y auditoría de GitHub. | Avance incorporado en develop; consultar el historial del repositorio. |
+
+El ACL de Vue utiliza la consulta pública de Suscripciones, que devuelve cobertura. El adaptador de Flotas traduce únicamente la cobertura explícita al permiso `canManageFleet`; una respuesta desconocida o no disponible no concede permiso. El control de seguridad permanece en la API, cuyo `SubscriptionEntitlementsAdapter` y `IFleetEntitlements` verifican nuevamente la elegibilidad y la cuenta. Los assemblers mantienen la separación entre DTO HTTP y entidades del frontend.
+
+#### 5.2.4.5 Execution Evidence for Sprint Review
+
+| Comprobación local | Resultado |
+|---|---|
+| Unitarias C# | 11 casos superados: plan correcto, pago/estado requeridos, aislamiento y traducción del ACL. |
+| Pruebas de frontend | 8 casos superados: cobertura del ACL, actualización, idioma inicial, persistencia, almacenamiento bloqueado y paridad de catálogos. |
+| Smoke relacional | Superado contra PostgreSQL 17 desechable: seis contextos, pagos simulados, reportes, casos, monitoreo/historial, aislamiento y ciclo de cuenta. |
+| Contrato HTTP | 29 operaciones con una respuesta exitosa capturada; 36 ejemplos HTTP incluyendo errores y revocación. Datos sintéticos; tokens y contraseñas retirados de la captura. |
+| Build | API compilada sin advertencias ni errores. Frontend compilado; conserva la advertencia de tamaño de un bundle superior a 500 kB. |
+
+Estas pruebas son técnicas y locales. No equivalen a sesiones autónomas de usuarios ni acreditan todos los escenarios responsive o inclusivos.
+
+![ACL y flota guardada en el entorno local](assets/chapter-5/sprint-4/frontend-acl-local.jpg)
+
+Figura 5.2.4-1. Flota de demostración creada con el permiso obtenido mediante el ACL de Vue y persistida en PostgreSQL local.
+
+**Comprobación de escritorio y móvil — 30/11/2026.** En Brave se registró el vehículo ficticio TB2-301 y se comprobó que continuara visible después de recargar. Se probó la flota a 390 × 844 px: el ancho del documento fue de 390 px, con desplazamiento interno en la tabla. El menú abrió y cerró con Escape, y el idioma inglés se mantuvo al recargar. Se generó un reporte mediante la confirmación de pago de demostración y se descargó su PDF, de una página. Estas pruebas corresponden al entorno local conectado a PostgreSQL local.
+
+![Vehículo de demostración guardado, escritorio](assets/chapter-5/sprint-4/webapp-local-desktop-fleet.jpg)
+
+Figura 5.2.4-2. Vehículo TB2-301 visible después de recargar la aplicación local.
+
+<table><tr><td style="text-align:center"><img src="assets/chapter-5/sprint-4/webapp-local-mobile-fleet.jpg" alt="Flota local a 390 por 844 píxeles" style="max-height:115mm;width:auto"></td><td style="text-align:center"><img src="assets/chapter-5/sprint-4/webapp-local-mobile-en.jpg" alt="Flota local en inglés después de recargar" style="max-height:115mm;width:auto"></td></tr></table>
+
+Figura 5.2.4-3. Vista móvil de la flota en español e inglés, a 390 × 844 px. El desplazamiento horizontal queda dentro de la tabla.
+
+![Reporte local generado desde el formulario y pago de demostración](assets/chapter-5/sprint-4/webapp-local-desktop-report.jpg)
+
+Figura 5.2.4-4. Reporte generado para TB2-301. La prueba identificó textos de las fuentes en español al seleccionar inglés; la traducción de esos datos y del PDF sigue en revisión (S4-T08).
+
+La pantalla de acceso publicada en Netlify también se comprobó en escritorio y a 390 × 844 px. Esta revisión del acceso público no acredita los recorridos autenticados del incremento local ni su despliegue.
+
+<table><tr><td style="text-align:center"><img src="assets/chapter-5/sprint-4/webapp-local-mobile-menu.jpg" alt="Navegación móvil local abierta" style="max-height:110mm;width:auto"></td><td style="text-align:center"><img src="assets/chapter-5/sprint-4/webapp-local-mobile-report.jpg" alt="Detalle del reporte local en móvil" style="max-height:110mm;width:auto"></td></tr></table>
+
+Figura 5.2.4-4a. Menú y detalle de reporte en la aplicación local a 390 × 844 px.
+
+![Acceso público de Netlify en escritorio](assets/chapter-5/sprint-4/webapp-public-desktop-login.jpg)
+
+Figura 5.2.4-4b. Pantalla de inicio de sesión de la aplicación publicada en Netlify, comprobada el 30/11/2026.
+
+<figure style="text-align:center;break-inside:avoid"><img src="assets/chapter-5/sprint-4/webapp-public-mobile-login.jpg" alt="Acceso público de Netlify en móvil a 390 por 844 píxeles" style="max-height:110mm;width:auto"><figcaption>Figura 5.2.4-4c. Acceso público en vista móvil a 390 × 844 px.</figcaption></figure>
+
+
+
+#### 5.2.4.6 Services Documentation Evidence for Sprint Review
+
+La interfaz Swagger local está en `http://127.0.0.1:5081/swagger/index.html`, con el documento `http://127.0.0.1:5081/openapi/v1.json`. Incluye resumen y descripción de las 29 operaciones y esquema de autenticación Bearer. Las 28 operaciones con cuerpo de respuesta tienen un ejemplo; DELETE account responde 204 sin cuerpo. Los ejemplos completos reproducibles están en `docs/api-contract-tb2.md` y `docs/api-contract-examples.json` del backend.
+
+En la tabla, los ejemplos muestran campos principales de respuestas reales de prueba. Los identificadores se reemplazan por `<id>` para facilitar lectura; no son identificadores para reutilizar en producción. Las rutas con `{id}` requieren un UUID de recurso de la cuenta actual.
+
+| Operación | Parámetros / entrada | Ejemplo de respuesta | Explicación |
+|---|---|---|---|
+| `GET /api/v1/health` | Sin cuerpo. | 200: `{"status":"ok"}` | Check API and database availability. |
+| `POST /api/v1/authentication/sign-up` | JSON: `username`, `password` | 201: `{"message":"Account created"}` | Register an account. |
+| `POST /api/v1/authentication/sign-in` | JSON: `username`, `password` | 200: `{"id":"<id>","username":"contract_9991fc53","role":"user","token":"<test-value>"}` | Sign in and obtain a Bearer token. |
+| `GET /api/v1/account` | Sin cuerpo. | 200: `{"id":"<id>","username":"contract_9991fc53","role":"user"}` | Read the current account. |
+| `POST /api/v1/vehicles` | JSON: `plate`, `type`, `site`, `owner`, `risk`, `monitored` | 201: `{"id":"<id>","plate":"TB2-999"}` | Create vehicles. |
+| `GET /api/v1/vehicles` | Sin cuerpo. | 200: `[{"id":"<id>","plate":"TB2-999"}]` | Read vehicles. |
+| `GET /api/v1/vehicles/{id}` | `id`: UUID propio. Sin cuerpo. | 200: `{"id":"<id>","plate":"TB2-999"}` | Read vehicles. |
+| `PUT /api/v1/vehicles/{id}` | `id`: UUID propio. JSON: `id`, `plate`, `type`, `site`, `owner`, `risk`, `monitored` | 200: `{"id":"<id>","plate":"TB2-999"}` | Update vehicles. |
+| `GET /api/v1/subscriptions` | Sin cuerpo. | 200: `[]` | Read subscriptions. |
+| `POST /api/v1/subscriptions` | JSON: `service`, `plan`, `audience`, `status`, `paymentStatus` | 201: `{"id":"<id>","status":"active","service":"fleet","plan":"monthly","audience":"business","paymentStatus":"completed"}` | Create subscriptions. |
+| `PUT /api/v1/subscriptions/{id}` | `id`: UUID propio. JSON: `id`, `service`, `plan`, `status`, `paymentStatus`, `audience` | 200: `{"id":"<id>","status":"active","service":"fleet","plan":"annual","audience":"business","paymentStatus":"completed"}` | Update subscriptions. |
+| `POST /api/v1/fleets` | JSON: `name` | 201: `{"id":"<id>","name":"Fleet demo"}` | Create fleets. |
+| `GET /api/v1/fleets` | Sin cuerpo. | 200: `[{"id":"<id>","name":"Fleet demo"}]` | Read fleets. |
+| `POST /api/v1/assignments` | JSON: `fleetId`, `vehicleId`, `responsible` | 201: `{"id":"<id>","fleetId":"<id>","vehicleId":"<id>","responsible":"Demo responsible"}` | Create assignments. |
+| `GET /api/v1/assignments` | Sin cuerpo. | 200: `[{"id":"<id>","fleetId":"<id>","vehicleId":"<id>","responsible":"Demo responsible"}]` | Read assignments. |
+| `POST /api/v1/reports` | JSON: `vehicleId`, `plate`, `status`, `serviceType`, `paymentStatus`, `findings` | 201: `{"id":"<id>","status":"published","plate":"TB2-999","vehicleId":"<id>","paymentStatus":"none","findings":[{"result":"Vehiculo registrado"}]}` | Create reports. |
+| `GET /api/v1/reports` | Sin cuerpo. | 200: `[{"id":"<id>","status":"published","plate":"TB2-999","vehicleId":"<id>","paymentStatus":"none","findings":[{"result":"Vehiculo registrado"}]}]` | Read reports. |
+| `PUT /api/v1/reports/{id}` | `id`: UUID propio. JSON: `id`, `vehicleId`, `plate`, `status`, `requestedAt`, `findings`, `paymentStatus`, `serviceType`, `make`, `model` | 200: `{"id":"<id>","status":"published","plate":"TB2-999","vehicleId":"<id>","paymentStatus":"none","findings":[{"result":"Vehiculo registrado"}]}` | Update reports. |
+| `POST /api/v1/cases` | JSON: `reportId`, `plate`, `title`, `status`, `severity`, `responsible`, `note`, `evidence`, `dueDate` | 201: `{"id":"<id>","status":"open","plate":"TB2-999","responsible":"Demo responsible"}` | Create cases. |
+| `GET /api/v1/cases` | Sin cuerpo. | 200: `[{"id":"<id>","status":"open","plate":"TB2-999","responsible":"Demo responsible"}]` | Read cases. |
+| `PUT /api/v1/cases/{id}` | `id`: UUID propio. JSON: `id`, `reportId`, `plate`, `title`, `severity`, `status`, `responsible`, `dueDate`, `evidence`, `note` | 200: `{"id":"<id>","status":"resolved","plate":"TB2-999","responsible":"Demo responsible"}` | Update cases. |
+| `POST /api/v1/monitorings` | JSON: `vehicleId`, `intervalMinutes`, `status` | 201: `{"id":"<id>","status":"active","vehicleId":"<id>","intervalMinutes":5,"lastCheckedAt":""}` | Create monitorings. |
+| `GET /api/v1/monitorings` | Sin cuerpo. | 200: `[{"id":"<id>","status":"active","vehicleId":"<id>","intervalMinutes":5,"lastCheckedAt":""}]` | Read monitorings. |
+| `POST /api/v1/alerts` | JSON: `monitoringId`, `vehicleId` | 201: `{"id":"<id>","vehicleId":"<id>","monitoringId":"<id>","changes":[{"field":"risk","before":"low","after":"high"}]}` | Create alerts. |
+| `GET /api/v1/alerts` | Sin cuerpo. | 200: `[{"id":"<id>","vehicleId":"<id>","monitoringId":"<id>","changes":[{"field":"risk","before":"low","after":"high"}]}]` | Read alerts. |
+| `PUT /api/v1/monitorings/{id}` | `id`: UUID propio. JSON: `id`, `vehicleId`, `intervalMinutes`, `status`, `snapshot`, `lastCheckedAt`, `nextCheckAt` | 200: `{"id":"<id>","status":"active","vehicleId":"<id>","intervalMinutes":5,"lastCheckedAt":"2026-12-01T00:01:33.406Z"}` | Update monitorings. |
+| `GET /api/v1/monitorings/{id}/checks` | `id`: UUID propio. Sin cuerpo. | 200: `[{"id":"<id>","checkedAt":"2026-12-01T00:01:33.406Z","result":"change_detected"}]` | Read monitoring check history. |
+| `PATCH /api/v1/account` | JSON: `username`, `currentPassword` | 200: `{"id":"<id>","username":"contract_9991fc53_updated","role":"user"}` | Update username or password. |
+| `DELETE /api/v1/account` | JSON: `currentPassword` | 204: Sin cuerpo. | Delete the current account and its data. |
+
+Se comprobaron respuestas 400 para entrada inválida, 401 sin sesión o después de eliminar la cuenta, 403 para escrituras de flota sin plan, 404 para recurso inexistente y 409 para placa duplicada. El smoke también verifica separación entre cuentas, reintentos de monitoreo y conflictos de revisión. Las fuentes vehiculares y pagos siguen siendo simulados.
+
+![Documentación interactiva de la API local](assets/chapter-5/sprint-4/api-swagger-local.jpg)
+
+Figura 5.2.4-5. Swagger UI local con autenticación Bearer y descripciones por operación. El encabezado muestra 1.0.0: debe alinearse con la versión del servicio antes de publicar.
+
+#### 5.2.4.7 Software Deployment Evidence for Sprint Review
+
+Este incremento permanece local por instrucción del Team Leader: no se hizo push, no se publicaron releases y no se desplegaron cambios en Render, Netlify o GitHub Pages. La base utilizada para pruebas está en Docker local, independiente de PostgreSQL de producción. Las URLs y evidencias públicas del Sprint 3 se conservan como su corte histórico.
+
+| Producto | Publicación vigente de referencia | Incremento local |
+|---|---|---|
+| Landing | GitHub Pages, v3.0.0 | Conservada; no se modificó su diseño ni se incrustó un video final inexistente. |
+| Frontend | Netlify, v2.0.0 | Inglés inicial, ACL y revisión responsive en desarrollo local. |
+| Backend | Render, v1.1.0 | Swagger, ejemplos y pruebas, sin cambios de esquema de producción. |
+| Informe | `main`/`develop` en `fc66844` al iniciar | Borrador local de TB2 y PDF nuevo; etiquetas públicas intactas. |
+
+#### 5.2.4.8 Team Collaboration Insights during Sprint
+
+Las reuniones presenciales se documentan con sus fotografías en el Anexo F. El informe y las capturas se incorporan en develop. Las mejoras técnicas de la aplicación y la API siguen locales; las evidencias de trabajo de cada integrante se completarán con sus cambios y revisiones verificables.
+
+| Repositorio | Rama consultada el 30/11/2026, antes de publicar este avance | Commits públicos |
+|---|---|---:|
+| fleetproof-report | develop y main en fc66844, al tomar las capturas | 121 |
+| fleetproof-webapp | main | 55 |
+| fleetproof-platform | main | 6 |
+| fleetproof-website | main | 31 |
+| fleetproof-mock-platform | feature/sprint2-mock-api | 5 |
+
+La rama main del informe tenía un commit antes de integrar develop; la API tenía dos. Esa situación de sincronización fue corregida. Los números anteriores provienen del historial completo consultado en GitHub e incluyen merges: no se usan como equivalente de esfuerzo, calidad o participación individual.
+
+### Auditoría de colaboración y publicaciones
+
+Se revisaron los cinco repositorios en la sesión de GitHub del Team Leader el 30/11/2026. Las capturas de Insights, commits, pull requests y releases se encuentran en el [Anexo H](09-annexes.md#anexo-h-auditoría-de-github). El período seleccionado en Contributors fue «Last 3 months»; los gráficos muestran semanas entre agosto y noviembre y excluyen commits de fusión. Por ello sus cantidades no coinciden con el historial completo de la tabla anterior.
+
+| Repositorio | Rama de Contributors | Aportes mostrados por GitHub, sin merges | PR abiertos / cerrados | Última release visible |
+|---|---|---|---|---|
+| Informe | develop | llegastian11: 29; Harrison1024: 21; sebasdev28: 16; DanielPM23: 16; rod670: 15. | 0 / 16 | v4.0.0 |
+| Frontend | main | rod670: 5; sebasdev28: 5; DanielPM23: 5; Harrison1024: 4; llegastian11: 4. | 0 / 0 | v2.0.0 |
+| Backend | main | llegastian11: 2; DanielPM23: 1; Harrison1024: 1. | 0 / 1 | v1.1.0 |
+| Landing | main | rod670: 5; DanielPM23: 4; Harrison1024: 4; sebasdev28: 3; llegastian11: 3. | 0 / 9 | v3.0.0 |
+| Mock API | feature/sprint2-mock-api | DanielPM23: 2; claude: 1. | 0 / 0 | Sin releases |
+
+El usuario `claude` figura como autor en el historial del mock y no corresponde a un sexto integrante. Las cifras son acumuladas: no se atribuyen íntegramente al Sprint 4. Tampoco se interpreta «Closed» como sinónimo de «Merged»; por ejemplo, el PR #8 del informe fue cerrado sin integrarse. El frontend y el mock no muestran PR: sus commits no acreditan por sí solos una revisión por pull request.
+
+El [PR #1 del backend](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-platform/pull/1), de Harrison1024, aparece integrado en develop con el commit `57652db`. La página no registra una revisión formal de GitHub («No reviews»). Las pruebas técnicas del historial se documentan por separado. En el informe, los PR #12–#16 figuran integrados; #13 conserva la planificación y los aportes anteriores del equipo.
+
 ## 5.3 Validation Interviews
 
 Se registran las entrevistas de validación de AV2, separadas de las entrevistas de levantamiento del Capítulo II. Las dos sesiones se editaron en un único video consolidado, publicado en Microsoft Stream, en el que cada sesión aparece completa y precedida por una tarjeta de título con los datos de la persona, su segmento objetivo y la fecha de la entrevista.
 
-Los flujos de navegación que recorre el video son los siguientes. En la sesión de Roxana Limo se muestra el panel con los reportes recientes y la columna de riesgo, el detalle de un reporte con hallazgos, los planes de suscripción, la activación del plan y la creación de una flota. En la sesión de Cristhian Amaya se muestra la consulta de un vehículo por placa, el reporte con la cobertura de sus fuentes, el monitoreo con alertas y los planes de suscripción. Las grabaciones originales siguen disponibles en Google Drive.
+Los flujos de navegación que recorre el video son los siguientes. En la sesión de Roxana Limo se muestra el panel con los reportes recientes y la columna de riesgo, el detalle de un reporte con hallazgos, los planes de suscripción, la activación del plan y la creación de una flota. En la sesión de Cristhian Amaya se muestra la consulta de un vehículo por placa, el reporte con la cobertura de sus fuentes, el monitoreo con alertas y los planes de suscripción. Las sesiones pueden consultarse en YouTube mediante los enlaces del registro de cada participante.
 
 ### 5.3.1 Diseño de entrevistas
 
@@ -778,7 +985,9 @@ Las horas de sesión se estimaron dentro de la franja aproximada de 11:00 a. m. 
 
 Después de las entrevistas, se adaptó la navegación de la aplicación Vue al diseño de referencia. La barra lateral, la cabecera y la paleta conservan los patrones visuales del recorrido mostrado. Se verificaron en Vue los flujos de registro, inicio de sesión, activación de plan, registro de vehículo y asignación a flota con el backend local. Las grabaciones corresponden a las sesiones originales y documentan las observaciones que motivaron la adaptación.
 
-**Video consolidado.** Las dos sesiones se editaron en el archivo `upc-pre-202620-1asi0730-8088-blip-validation-sprint-3.mp4`, de 08:07 de duración, publicado en Microsoft Stream con enlace privado: [Video de entrevistas de validación en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQAG4NFGE1HEQ6XwkP07ms7fAWlyrtJJ2IVlb1Q-tNMH5p8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=5fJd2z). Cada sesión va precedida por una tarjeta de título de cuatro segundos con el nombre, la edad, el distrito, el segmento objetivo, la fecha y la duración, y durante la sesión se mantiene un rótulo con esos datos.
+**Publicación en YouTube.** El [video consolidado de 08:07](https://youtu.be/Rl5lxHJrn0I), publicado con el título «Validacion Roxana Limo», contiene ambas sesiones: Roxana en 00:04–04:13 y Cristhian en 04:17–08:07. La [grabación individual de Cristhian, de 03:50](https://youtu.be/-ZoxXsdgvMo), también está disponible. Se comprobó su reproducción el 30/11/2026.
+
+**Video consolidado en Stream.** Las dos sesiones se editaron en el archivo `upc-pre-202620-1asi0730-8088-blip-validation-sprint-3.mp4`, de 08:07 de duración, publicado en Microsoft Stream con enlace privado: [Video de entrevistas de validación en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQAG4NFGE1HEQ6XwkP07ms7fAWlyrtJJ2IVlb1Q-tNMH5p8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=5fJd2z). Cada sesión va precedida por una tarjeta de título de cuatro segundos con el nombre, la edad, el distrito, el segmento objetivo, la fecha y la duración, y durante la sesión se mantiene un rótulo con esos datos.
 
 ![Tarjeta de título de la primera entrevista en el video consolidado](assets/chapter-5/sprint-3/validacion-video-tarjeta.png)
 
@@ -795,17 +1004,21 @@ Figura 5.3-1. Tarjeta de título de la entrevista 1, en 00:00:02 del video conso
 | Fecha | 11/11/2026 |
 | Hora de inicio (estimada, UTC−5) | 11:00 |
 | Hora de fin (estimada, UTC−5) | 11:04 |
-| Video | [Video de entrevistas de validación en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQAG4NFGE1HEQ6XwkP07ms7fAWlyrtJJ2IVlb1Q-tNMH5p8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=5fJd2z) |
+| Video | [Validación de Roxana Limo en YouTube](https://youtu.be/Rl5lxHJrn0I?t=4) |
 | Inicio en el video consolidado | 00:00:04 (tarjeta de título en 00:00:00) |
 | Fin en el video consolidado | 00:04:13 |
 | Duración | 04:09 |
-| Grabación original | [Validación con Roxana](https://drive.google.com/file/d/1rnyaSSVS_42uR4PmsGFv6SOQrKGxjh5N/view?usp=sharing) |
+| YouTube: sesión de Roxana en el consolidado | [Validación con Roxana](https://youtu.be/Rl5lxHJrn0I?t=4) |
 | Screenshot | Figura 5.3-2 |
 | Resumen | Roxana recorrió el panel con los reportes recientes y, al preguntarle qué le llamaba la atención, señaló la columna de riesgo (00:50–00:54). Vio el detalle de un reporte con hallazgos de riesgo alto, los planes de suscripción semanal, mensual y anual, y el registro de una flota. Calificó la solución como «súper interesante» por reunir «toda la información en un clic» (02:00–02:05). Explicó que, como jefa de marca automotriz, supervisa alrededor de 25 vehículos de prueba de manejo en tres ciudades y que obtener su kilometraje, movimientos y papeletas la obliga a consultar a varias personas de distintas áreas, lo que le toma bastante tiempo (02:17–02:55). Consideró la plataforma muy amigable, indicó que sí la usaría y que se la recomendaría a clientes corporativos que compran flotas, como empresas de taxis y de transporte (03:32–03:59). |
 
 ![Roxana y la columna de riesgo en la interfaz de referencia](assets/chapter-5/sprint-3/validacion-video-roxana.png)
 
 Figura 5.3-2. Roxana, en 00:01:02 del video consolidado (00:58 de su sesión): listado de vehículos con el riesgo destacado.
+
+![Validación de Roxana reproducida en YouTube](assets/chapter-5/sprint-4/youtube-validacion-roxana.jpg)
+
+Figura 5.3-2a. Publicación de YouTube comprobada el 30/11/2026. La captura muestra a Roxana en el primer tramo del video consolidado, de 08:07.
 
 #### Entrevista 2: Cristhian Amaya
 
@@ -818,17 +1031,21 @@ Figura 5.3-2. Roxana, en 00:01:02 del video consolidado (00:58 de su sesión): l
 | Fecha | 11/11/2026 |
 | Hora de inicio (estimada, UTC−5) | 15:56 |
 | Hora de fin (estimada, UTC−5) | 16:00 |
-| Video | [Video de entrevistas de validación en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202221024_upc_edu_pe/IQAG4NFGE1HEQ6XwkP07ms7fAWlyrtJJ2IVlb1Q-tNMH5p8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=5fJd2z) |
+| Video | [Validación de Cristhian Amaya en YouTube](https://youtu.be/-ZoxXsdgvMo) |
 | Inicio en el video consolidado | 00:04:17 (tarjeta de título en 00:04:13) |
 | Fin en el video consolidado | 00:08:07 |
 | Duración | 03:50 |
-| Grabación original | [Validación con Cristhian](https://drive.google.com/file/d/1CtNP9LyLidYjLD7K_gaAsz1zfq1H0Lq8/view?usp=sharing) |
+| YouTube: grabación individual | [Validación con Cristhian](https://youtu.be/-ZoxXsdgvMo) |
 | Screenshot | Figura 5.3-3 |
 | Resumen | Ante el escenario de comprar un vehículo usado, Cristhian indicó que buscaría por placa en las distintas fuentes, una por una (00:18–00:36). Al ver el reporte por placa con la cobertura de sus fuentes, preguntó qué información podría mostrar la fuente registral; al conocer que incluiría asientos registrales, deudas o garantías, cantidad de dueños, modificaciones y embargos, comentó que es la información que se busca para decidir una compra (01:21–01:41). Preguntó si los datos se obtienen en el momento de la consulta o desde una base guardada (02:37–02:49) y qué ocurre si aparece una papeleta una semana después (02:57–03:02); el moderador respondió que depende de si se elige el reporte individual o una suscripción, una explicación que corresponde a una propuesta del producto y no a una prestación verificada de la demo local. Sobre su intención de uso, dijo que le interesa una opción para comprar el vehículo y otra para su monitoreo (03:24–03:34). |
 
 ![Cristhian y el detalle de cobertura de fuentes en la interfaz de referencia](assets/chapter-5/sprint-3/validacion-video-cristhian.png)
 
 Figura 5.3-3. Cristhian, en 00:05:59 del video consolidado (01:42 de su sesión): revisión guiada de las fuentes en la interfaz de referencia.
+
+![Validación individual de Cristhian reproducida en YouTube](assets/chapter-5/sprint-4/youtube-validacion-cristhian.jpg)
+
+Figura 5.3-3a. Publicación individual de Cristhian en YouTube, de 03:50, comprobada el 30/11/2026.
 
 La edad y el distrito de cada persona coinciden con los registrados en el [Capítulo II](03-chapter-2-requirements-elicitation-analysis.md), donde ambas participaron antes en una entrevista de levantamiento (14/09/2026). La fecha de las sesiones se tomó de los metadatos de las grabaciones originales y de la fecha visible en la pantalla compartida. Las duraciones se redondean al segundo, y los tiempos entre paréntesis en cada resumen corresponden a la grabación original de la persona.
 
@@ -896,7 +1113,7 @@ Las tomas de la aplicación se grabaron con la Web Application (rama `develop`, 
 
 | Participante | Segmento | Fragmento de la sesión de validación | Frase que aparece en el video |
 |---|---|---|---|
-| Roxana Limo | Empresas con flota | [Validación con Roxana](https://drive.google.com/file/d/1rnyaSSVS_42uR4PmsGFv6SOQrKGxjh5N/view?usp=sharing), 03:40–03:49 | «Claro que sí, sí, me parece súper interesante. Es más, se lo recomendaría a los clientes corporativos que tenemos que compren flotas.» |
-| Cristhian Amaya | Propietarios y compradores | [Validación con Cristhian](https://drive.google.com/file/d/1CtNP9LyLidYjLD7K_gaAsz1zfq1H0Lq8/view?usp=sharing), 03:24–03:34 | «Sí, sí, me interesa: uno para comprar el carro y otro para el monitoreo del carro, pero todo con el tema de las fotopapeletas.» |
+| Roxana Limo | Empresas con flota | [Validación con Roxana](https://youtu.be/Rl5lxHJrn0I?t=224), 03:44–03:53 del consolidado | «Claro que sí, sí, me parece súper interesante. Es más, se lo recomendaría a los clientes corporativos que tenemos que compren flotas.» |
+| Cristhian Amaya | Propietarios y compradores | [Validación con Cristhian](https://youtu.be/-ZoxXsdgvMo), 03:24–03:34 | «Sí, sí, me interesa: uno para comprar el carro y otro para el monitoreo del carro, pero todo con el tema de las fotopapeletas.» |
 
 Los dos testimonios expresan interés en usar la solución. El de Roxana incluye además la intención de recomendarla a clientes corporativos. Los subtítulos en español y en inglés se entregan junto con el video en el archivo .zip de complementarios.

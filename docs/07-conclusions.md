@@ -32,10 +32,18 @@ En el Sprint 3 se integró la aplicación Vue con los servicios ASP.NET Core y P
 
 Las sesiones guiadas aportaron dos prioridades: hacer visible la vigencia y cobertura de los datos por fuente, y distinguir el reporte puntual del seguimiento recurrente. Para la siguiente revisión se recomienda validar ambos recorridos en Vue sin asistencia, ampliar la muestra por segmento y medir si localizar el riesgo y revisar una placa requieren menos pasos.
 
+### Avance de cierre TB2
+
+El incremento local mejoró la separación entre Flotas y Suscripciones en Vue mediante un ACL, incorporó documentación interactiva y ejemplos de las 29 operaciones, y agregó pruebas de permisos e idioma. Las 11 pruebas unitarias C#, las ocho pruebas de frontend y el smoke con PostgreSQL desechable se superaron. Esto acredita comprobaciones técnicas locales; no valida por sí solo las hipótesis de valor o usabilidad con personas de los segmentos.
+
+Las fotografías de reuniones se integraron como evidencia del trabajo presencial. Para cerrar TB2 siguen siendo necesarios los resultados de validación por segmento, las correcciones de arquitectura delegadas y las versiones finales de los videos y publicaciones. La integración con un tercero continúa en investigación: vPIC permite consultar especificaciones y catálogos, pero no representa una fuente legal peruana ni está incorporado en el producto.
+
 ## Video About-the-Team
 
 
 Esta versión reúne cinco testimonios sobre el trabajo en FleetProof. El equipo explica cómo coordinó la integración entre la aplicación y el backend, revisó la arquitectura, preparó material audiovisual y organizó las correcciones de la entrega. Los testimonios relacionan esas actividades con el Student Outcome ABET 5: distribución del liderazgo, colaboración y verificación de objetivos compartidos.
+
+El registro fotográfico complementario de los encuentros presenciales se encuentra en el [Anexo F: Evidencias de reuniones presenciales](09-annexes.md#evidencias-de-reuniones-presenciales).
 
 **Archivo:** `upc-pre-202620-1asi0730-8088-blip-about-the-team-sprint-3.mp4`. **Duración:** 00:06:09.
 

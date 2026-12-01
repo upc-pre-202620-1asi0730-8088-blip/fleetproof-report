@@ -11,6 +11,8 @@
 | v3.0.0 | 2026-11-25 | BLIP | Normalización administrativa del número de versión del informe acumulado AV1, TB1 y AV2; sin cambios de contenido entre v1.0.0 y v4.0.0. |
 | v4.0.0 | 2026-11-25 | BLIP | Normalización administrativa del número de versión del informe acumulado AV1, TB1 y AV2; sin cambios de contenido entre v1.0.0 y v4.0.0. |
 
+**Avance de TB2 en develop — 30/11/2026:** incorporación de Sprint 4, reuniones presenciales, comprobaciones técnicas y cuentas de demostración locales. Se conserva la versión publicada v4.0.0; no se ha creado una etiqueta ni release nueva.
+
 # Project Report Collaboration Insights
 
 ## Repositorio
@@ -29,6 +31,8 @@ El equipo BLIP elabora el informe en Markdown usando GitHub como sistema de cont
 | TB1 | Desarrollo de la aplicación y revisión de artefactos del Sprint 2. | Capítulo V, Sprint 2, y commits de octubre de los cinco integrantes; Student Outcome TB1 recuperado de `fae26fb`. |
 | AV2 | Evidencias ampliadas de colaboración, validación y mejoras. | PR #10 y #12 de evidencia audiovisual; PR #14 de arquitectura. PR #13, #15 y #16 integrados en develop durante la revisión del 25/11/2026, preservando los cambios de Rodrigo y el Student Outcome acumulado. |
 
+El avance de TB2 se registra en 5.2.4. Las capturas de estadísticas se tomaron antes de publicar este avance del informe; las mejoras técnicas de frontend y API descritas como locales todavía no están desplegadas.
+
 ## Analíticos de GitHub del informe
 
 ![Analíticos de colaboración del repositorio del informe](assets/chapter-5/sprint-3/analiticos-report-contributors.png)
@@ -40,6 +44,14 @@ Captura histórica del repositorio `fleetproof-report`, rama `develop`, con el p
 ![Contributors de GitHub del informe](assets/chapter-5/sprint-3/github-report-contributors-2026-11-25.jpg)
 
 Captura nativa realizada el 25/11/2026 en [GitHub Contributors](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-report/graphs/contributors), rama `develop`, período visible del 22 de agosto al 21 de noviembre de 2026, excluyendo commits de fusión. GitHub muestra Harrison1024 (20), sebasdev28 (16), llegastian11 (16), DanielPM23 (16) y rod670 (15). Es un corte acumulado calculado por GitHub; no atribuye los commits de las correcciones de hoy a las entregas anteriores.
+
+## Estadísticas de GitHub al 30/11/2026
+
+![Insights actuales del informe](assets/chapter-5/sprint-4/github-report-insights.jpg)
+
+![Contribuciones de los cinco integrantes en el informe](assets/chapter-5/sprint-4/github-report-insights-members.jpg)
+
+Capturas de Contributors sobre `develop`, filtro «Last 3 months», sin commits de fusión. GitHub muestra llegastian11 (29), Harrison1024 (21), sebasdev28 (16), DanielPM23 (16) y rod670 (15). El gráfico agregado indica semanas del 29 de agosto al 28 de noviembre de 2026. Son estadísticas acumuladas del período, no aportes exclusivos de TB2. La auditoría de los cinco repositorios está en [5.2.4.8](06-chapter-5-implementation-validation-deployment.md#5248-team-collaboration-insights-during-sprint) y las capturas completas en el [Anexo H](09-annexes.md#anexo-h-auditoría-de-github).
 
 ## Convenciones de GitFlow
 
