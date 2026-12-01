@@ -784,11 +784,11 @@ La asignación L/C del Sprint 4 debe acordarse con los cinco integrantes. Las re
 
 | Team Member | GitHub Username | Integración y permisos | Pruebas y documentación | Validación y videos | Informe y publicación |
 |---|---|---|---|---|---|
-| Reyes Limo, Sebastian Eduardo | llegastian11 | — | — | — | — |
-| Payesa Torres, Harrison Hubert | Harrison1024 | — | — | — | — |
-| Palomino Murga, Daniel Stalin | DanielPM23 | — | — | — | — |
-| Becerra Durand, Sebastian Uriel | sebasdev28 | — | — | — | — |
-| Gómez De La Torre Huertas, Rodrigo Fernando | rod670 | — | — | — | — |
+| Reyes Limo, Sebastian Eduardo | llegastian11 | **L** | C | C | C |
+| Payesa Torres, Harrison Hubert | Harrison1024 | C | C | **L** | C |
+| Palomino Murga, Daniel Stalin | DanielPM23 | C | C | C | **L** |
+| Becerra Durand, Sebastian Uriel | sebasdev28 | C | **L** | C | C |
+| Gómez De La Torre Huertas, Rodrigo Fernando | rod670 | C | C | C | C |
 
 #### 5.2.4.3 Sprint Backlog 4
 
