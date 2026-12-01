@@ -32,10 +32,24 @@ En el Sprint 3 se integró la aplicación Vue con los servicios ASP.NET Core y P
 
 Las sesiones guiadas aportaron dos prioridades: hacer visible la vigencia y cobertura de los datos por fuente, y distinguir el reporte puntual del seguimiento recurrente. Para la siguiente revisión se recomienda validar ambos recorridos en Vue sin asistencia, ampliar la muestra por segmento y medir si localizar el riesgo y revisar una placa requieren menos pasos.
 
+### Resultados técnicos y cierre documental TB2
+
+El incremento incorpora un ACL de Suscripciones a Flotas y un adaptador para el catálogo NHTSA vPIC. La API del tercero entrega marcas y modelos de referencia; no sustituye SUNARP, SAT, certificados ni consultas legales por placa. El contrato propio conserva proveedor y fecha de recuperación y presenta errores explícitos cuando el servicio externo falla.
+
+La verificación C# supera 17 pruebas. El código integrado en develop supera 19 pruebas frontend y el smoke con PostgreSQL desechable; la feature de Daniel superó 13 pruebas específicas antes de integrarse. Estos resultados no se suman entre sí. El reporte/PDF respeta el idioma activo para las frases simuladas conocidas y conserva texto externo sin inventar traducciones. CSV e historial cuentan con evidencia local de errores y cambios detectados.
+
+Los PR de la base se integraron en develop, pero la comprobación pública del 01/12/2026 todavía observa la API anterior y no el catálogo nuevo. La disponibilidad HTTP 200 de landing, acceso web y health no demuestra que el incremento completo esté publicado. La aceptación final debe contrastar las URLs públicas, cuentas por segmento, versiones y artefactos del mismo corte.
+
+Las fotografías, Insights, commits y PR aportan trazabilidad al trabajo del equipo. La revisión final debe mantener coherentes reporte, diagramas a cargo de su responsable, evidencias audiovisuales y código. Se recomienda cerrar primero integración y publicación, verificar los recorridos públicos y conservar las pruebas reproducibles antes de ampliar funciones o afirmar mejoras de tiempo que no se midieron.
+
 ## Video About-the-Team
+
+El equipo decidió reutilizar para TB2 la versión completa preparada en AV2/Sprint 3, de 06:09. Se conserva su archivo y enlace originales; no se presenta como una grabación nueva. Las evidencias fotográficas de colaboración se amplían en el Anexo F.
 
 
 Esta versión reúne cinco testimonios sobre el trabajo en FleetProof. El equipo explica cómo coordinó la integración entre la aplicación y el backend, revisó la arquitectura, preparó material audiovisual y organizó las correcciones de la entrega. Los testimonios relacionan esas actividades con el Student Outcome ABET 5: distribución del liderazgo, colaboración y verificación de objetivos compartidos.
+
+El registro fotográfico complementario de los encuentros presenciales se encuentra en el [Anexo F: Evidencias de reuniones presenciales](09-annexes.md#evidencias-de-reuniones-presenciales).
 
 **Archivo:** `upc-pre-202620-1asi0730-8088-blip-about-the-team-sprint-3.mp4`. **Duración:** 00:06:09.
 

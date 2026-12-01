@@ -28,7 +28,7 @@
   </table>
 
   <p class="period"><strong>Período 202620</strong></p>
-  <p class="month"><strong>Noviembre 2026</strong></p>
+  <p class="month"><strong>Diciembre 2026</strong></p>
 
 </div>
 <!-- report-cover:end -->
@@ -44,8 +44,10 @@
   - [Evidencias por entrega](docs/00-report-control.md#evidencias-por-entrega)
   - [Analíticos de GitHub del informe](docs/00-report-control.md#analíticos-de-github-del-informe)
   - [Analíticos acumulados y correcciones](docs/00-report-control.md#analíticos-acumulados-y-correcciones)
+  - [Estadísticas de GitHub al 30/11/2026](docs/00-report-control.md#estadísticas-de-github-al-30112026)
   - [Convenciones de GitFlow](docs/00-report-control.md#convenciones-de-gitflow)
   - [Versiones requeridas por producto](docs/00-report-control.md#versiones-requeridas-por-producto)
+  - [Evidencia del incremento TB2 al 01/12/2026](docs/00-report-control.md#evidencia-del-incremento-tb2-al-01122026)
 - [Student Outcome](docs/01-student-outcome.md#student-outcome)
 - [Capítulo I: Introducción](docs/02-chapter-1-introduction.md#capítulo-i-introducción)
   - [1.1. Startup Profile](docs/02-chapter-1-introduction.md#11-startup-profile)
@@ -108,6 +110,7 @@
   - [3.1 User Stories](docs/04-chapter-3-requirements-specification.md#31-user-stories)
   - [3.2 Impact Mapping](docs/04-chapter-3-requirements-specification.md#32-impact-mapping)
   - [3.3 Product Backlog](docs/04-chapter-3-requirements-specification.md#33-product-backlog)
+  - [Historias técnicas del incremento TB2](docs/04-chapter-3-requirements-specification.md#historias-técnicas-del-incremento-tb2)
 - [Capítulo IV: Product Design](docs/05-chapter-4-product-design.md#capítulo-iv-product-design)
   - [4.1 Style Guidelines](docs/05-chapter-4-product-design.md#41-style-guidelines)
     - [4.1.1 General Style Guidelines](docs/05-chapter-4-product-design.md#411-general-style-guidelines)
@@ -197,6 +200,16 @@
       - [5.2.3.6 Services Documentation Evidence for Sprint Review](docs/06-chapter-5-implementation-validation-deployment.md#5236-services-documentation-evidence-for-sprint-review)
       - [5.2.3.7 Software Deployment Evidence for Sprint Review](docs/06-chapter-5-implementation-validation-deployment.md#5237-software-deployment-evidence-for-sprint-review)
       - [5.2.3.8 Team Collaboration Insights during Sprint](docs/06-chapter-5-implementation-validation-deployment.md#5238-team-collaboration-insights-during-sprint)
+    - [5.2.4 Sprint 4](docs/06-chapter-5-implementation-validation-deployment.md#524-sprint-4)
+      - [5.2.4.1 Sprint Planning 4](docs/06-chapter-5-implementation-validation-deployment.md#5241-sprint-planning-4)
+      - [5.2.4.2 Aspect Leaders and Collaborators](docs/06-chapter-5-implementation-validation-deployment.md#5242-aspect-leaders-and-collaborators)
+      - [5.2.4.3 Sprint Backlog 4](docs/06-chapter-5-implementation-validation-deployment.md#5243-sprint-backlog-4)
+      - [5.2.4.4 Development Evidence for Sprint Review](docs/06-chapter-5-implementation-validation-deployment.md#5244-development-evidence-for-sprint-review)
+      - [5.2.4.5 Execution Evidence for Sprint Review](docs/06-chapter-5-implementation-validation-deployment.md#5245-execution-evidence-for-sprint-review)
+      - [5.2.4.6 Services Documentation Evidence for Sprint Review](docs/06-chapter-5-implementation-validation-deployment.md#5246-services-documentation-evidence-for-sprint-review)
+      - [5.2.4.7 Software Deployment Evidence for Sprint Review](docs/06-chapter-5-implementation-validation-deployment.md#5247-software-deployment-evidence-for-sprint-review)
+      - [5.2.4.8 Team Collaboration Insights during Sprint](docs/06-chapter-5-implementation-validation-deployment.md#5248-team-collaboration-insights-during-sprint)
+    - [Auditoría de colaboración y publicaciones](docs/06-chapter-5-implementation-validation-deployment.md#auditoría-de-colaboración-y-publicaciones)
   - [5.3 Validation Interviews](docs/06-chapter-5-implementation-validation-deployment.md#53-validation-interviews)
     - [5.3.1 Diseño de entrevistas](docs/06-chapter-5-implementation-validation-deployment.md#531-diseño-de-entrevistas)
     - [5.3.2 Registro de entrevistas](docs/06-chapter-5-implementation-validation-deployment.md#532-registro-de-entrevistas)
@@ -212,6 +225,7 @@
     - [Recomendaciones](docs/07-conclusions.md#recomendaciones)
     - [Conclusiones de TB1](docs/07-conclusions.md#conclusiones-de-tb1)
     - [Conclusiones de AV2](docs/07-conclusions.md#conclusiones-de-av2)
+    - [Resultados técnicos y cierre documental TB2](docs/07-conclusions.md#resultados-técnicos-y-cierre-documental-tb2)
   - [Video About-the-Team](docs/07-conclusions.md#video-about-the-team)
 - [Bibliografía](docs/08-bibliography.md#bibliografía)
 - [Anexos](docs/09-annexes.md#anexos)
@@ -221,3 +235,13 @@
   - [Anexo D: Validation Interviews](docs/09-annexes.md#anexo-d-validation-interviews)
   - [Anexo E: About the Product](docs/09-annexes.md#anexo-e-about-the-product)
   - [Anexo F: About the Team](docs/09-annexes.md#anexo-f-about-the-team)
+    - [Evidencias de reuniones presenciales](docs/09-annexes.md#evidencias-de-reuniones-presenciales)
+  - [Anexo G: Acceso de prueba por segmento](docs/09-annexes.md#anexo-g-acceso-de-prueba-por-segmento)
+  - [Anexo H: Auditoría de GitHub](docs/09-annexes.md#anexo-h-auditoría-de-github)
+    - [H.1 Informe — fleetproof-report](docs/09-annexes.md#h1-informe--fleetproof-report)
+    - [H.2 Frontend — fleetproof-webapp](docs/09-annexes.md#h2-frontend--fleetproof-webapp)
+    - [H.3 Backend — fleetproof-platform](docs/09-annexes.md#h3-backend--fleetproof-platform)
+    - [H.4 Landing — fleetproof-website](docs/09-annexes.md#h4-landing--fleetproof-website)
+    - [H.5 Mock API — fleetproof-mock-platform](docs/09-annexes.md#h5-mock-api--fleetproof-mock-platform)
+
+- [Evidencias GitHub actuales al 01/12/2026](docs/09-annexes.md#evidencias-actuales-al-01122026)

@@ -55,7 +55,7 @@ section[id="09-annexes"] > h2:not(:first-of-type){break-before:page}
 h1,h2,h3,h4,h5,h6{break-after:avoid}
 img,svg{max-width:100%;height:auto;max-height:235mm;object-fit:contain}
 table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:8pt;margin:0 0 9pt}
-thead{display:table-header-group}tr{break-inside:avoid}
+.media-block{margin:10pt 0;break-inside:avoid}.media-block p{margin:0 0 5pt}.media-block img{max-height:195mm}figure{break-inside:avoid}thead{display:table-header-group}tr{break-inside:avoid}
 th,td{border:1px solid #bccbd5;padding:4px;overflow-wrap:anywhere;vertical-align:top}
 th{background:#eaf1f6}a{color:#096478;overflow-wrap:anywhere}
 pre{white-space:pre-wrap;font-size:8pt}code{overflow-wrap:anywhere}
@@ -79,7 +79,7 @@ const temp = await fs.mkdtemp(path.join(os.tmpdir(), 'fleetproof-report-'));
 let browser;
 try {
   const documentPath = path.join(temp, 'report.html');
-  await fs.writeFile(documentPath, `<!doctype html><html lang="es"><meta charset="utf-8"><style>${css}</style>${sections.join('')}<script src="${pathToFileURL(mermaid).href}"></script><script>mermaid.initialize({startOnLoad:false});window.renderDone=mermaid.run();</script></html>`);
+  await fs.writeFile(documentPath, `<!doctype html><html lang="es"><meta charset="utf-8"><title>FleetProof — Informe TB2 — revisión local v4.0.1</title><style>${css}</style>${sections.join('')}<script src="${pathToFileURL(mermaid).href}"></script><script>mermaid.initialize({startOnLoad:false});window.renderDone=mermaid.run();</script></html>`);
   browser = await chromium.launch({ channel: process.env.REPORT_CHROME_CHANNEL || 'chrome', headless: true });
   const page = await browser.newPage();
   await page.goto(pathToFileURL(documentPath).href, { waitUntil: 'load', timeout: 120000 });
@@ -105,6 +105,16 @@ try {
       } else if(f==='10-av1-work-plan'||f==='11-rubric-quality-control'){
         l.setAttribute('href','https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-report/blob/develop/docs/'+f+'.md');
       }
+    }
+    // Keep short labels and their following diagram on the same page.
+    for (const paragraph of document.querySelectorAll('section[data-file] p')) {
+      if (paragraph.children.length !== 1 || paragraph.firstElementChild?.tagName !== 'IMG') continue;
+      const label = paragraph.previousElementSibling;
+      if (!label || label.tagName !== 'P' || label.querySelector('img,a') || label.textContent.length > 105) continue;
+      if (!/diagram|^step\s+\d|wireframe|mock.?up/i.test(label.textContent)) continue;
+      const block = document.createElement('figure');
+      block.className = 'media-block';
+      label.before(block); block.append(label, paragraph);
     }
     const cover = document.querySelector('.cover');
     const broken = [...document.images].filter(img => !img.naturalWidth).map(img => img.src);
