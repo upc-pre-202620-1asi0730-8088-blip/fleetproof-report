@@ -44,7 +44,7 @@ Las fotografías, Insights, commits y PR aportan trazabilidad al trabajo del equ
 
 ## Video About-the-Team
 
-El equipo decidió reutilizar para TB2 la versión completa preparada en AV2/Sprint 3, de 06:09. Se conserva su archivo y enlace originales; no se presenta como una grabación nueva. Las evidencias fotográficas de colaboración se amplían en el Anexo F.
+El equipo decidió reutilizar para TB2 la versión completa preparada en AV2/Sprint 3, de 06:09. Se conserva su archivo original y se publica en YouTube; no se presenta como una grabación nueva. Las evidencias fotográficas de colaboración se amplían en el Anexo F.
 
 
 Esta versión reúne cinco testimonios sobre el trabajo en FleetProof. El equipo explica cómo coordinó la integración entre la aplicación y el backend, revisó la arquitectura, preparó material audiovisual y organizó las correcciones de la entrega. Los testimonios relacionan esas actividades con el Student Outcome ABET 5: distribución del liderazgo, colaboración y verificación de objetivos compartidos.
@@ -64,4 +64,4 @@ El registro fotográfico complementario de los encuentros presenciales se encuen
 
 ![Portada del video About the Team de AV2](assets/team/about-the-team-av2.png)
 
-[Video About the Team AV2 en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202311656_upc_edu_pe/IQAbbm_PwsF9Sqe3-cD1YA9HAZaLuQEnaHpzU96VtGrvscY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=IXcbKr)
+[Video About the Team en YouTube](https://youtu.be/DF7XXntPBw4)

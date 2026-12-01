@@ -71,7 +71,7 @@ Videos en YouTube: [Roxana en el consolidado, 00:04–04:13](https://youtu.be/Rl
 
 | Elemento | Evidencia |
 |---|---|
-| Video en Microsoft Stream | [About the Team AV2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202311656_upc_edu_pe/IQAbbm_PwsF9Sqe3-cD1YA9HAZaLuQEnaHpzU96VtGrvscY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=IXcbKr) |
+| Video en YouTube | [About the Team](https://youtu.be/DF7XXntPBw4) |
 | Duración | 00:06:09 |
 | Pauta y fotograma | [Video About-the-Team](07-conclusions.md#video-about-the-team) |
 
