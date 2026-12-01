@@ -923,14 +923,14 @@ Figura 5.2.4-5. Swagger UI local con autenticación Bearer y descripciones por o
 
 #### 5.2.4.7 Software Deployment Evidence for Sprint Review
 
-Este incremento permanece local por instrucción del Team Leader: no se hizo push, no se publicaron releases y no se desplegaron cambios en Render, Netlify o GitHub Pages. La base utilizada para pruebas está en Docker local, independiente de PostgreSQL de producción. Las URLs y evidencias públicas del Sprint 3 se conservan como su corte histórico.
+El avance del informe y sus capturas se publican en develop. Las mejoras del frontend y de la API se probaron localmente y aún no se desplegaron en Netlify o Render. La base de pruebas está en Docker local, independiente de PostgreSQL de producción. Las URLs y evidencias públicas del Sprint 3 se conservan como su corte histórico; no se publicó una release nueva ni se modificó main.
 
 | Producto | Publicación vigente de referencia | Incremento local |
 |---|---|---|
 | Landing | GitHub Pages, v3.0.0 | Conservada; no se modificó su diseño ni se incrustó un video final inexistente. |
 | Frontend | Netlify, v2.0.0 | Inglés inicial, ACL y revisión responsive en desarrollo local. |
 | Backend | Render, v1.1.0 | Swagger, ejemplos y pruebas, sin cambios de esquema de producción. |
-| Informe | `main`/`develop` en `fc66844` al iniciar | Borrador local de TB2 y PDF nuevo; etiquetas públicas intactas. |
+| Informe | `main` en `fc66844`; avance TB2 en `develop` | Documentación y capturas publicadas en develop; etiquetas públicas intactas. |
 
 #### 5.2.4.8 Team Collaboration Insights during Sprint
 
