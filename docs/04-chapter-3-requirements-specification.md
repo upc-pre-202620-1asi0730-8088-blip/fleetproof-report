@@ -38,7 +38,14 @@ Las historias relacionadas con la Landing Page permiten comunicar la propuesta d
 | **EP07**            | **Monitoring**               | Monitoreo recurrente de vehículos y seguimiento de cambios, alertas y observaciones.                                                                                                   | -                                                                                                                                                                                                                                                                                                                              | -                   |
 | **US018**           | Monitor vehicle changes      | Como propietario o administrador, deseo monitorear un vehículo para detectar cambios relevantes posteriormente. | Given un vehículo se encuentra registrado para monitoreo, When se realiza una nueva revisión del vehículo, Then los resultados actuales son comparados con el estado previamente registrado para detectar cambios relevantes. <br> <br> Given un vehículo se encuentra registrado para monitoreo, When una nueva revisión presenta información diferente al estado anterior, Then el sistema registra el cambio detectado. | EP07 |
 | **US019**           | Resolve alerts with evidence | Como responsable, deseo cerrar una alerta con evidencia para registrar la resolución de una observación detectada. | Given existe una alerta asignada a un responsable, When el responsable registra la evidencia de resolución, Then la alerta queda registrada como resuelta junto con la evidencia correspondiente. <br> <br> Given existe una alerta asignada a un responsable, When el responsable intenta resolverla sin registrar evidencia, Then la alerta permanece sin resolver. | EP07                |
-| **US020**           | Provide vehicle report API   | Como Developer, deseo consultar la información de un reporte vehicular mediante un endpoint RESTful para permitir que los clientes de la API consuman los resultados de la evaluación. | Given el cliente envía una solicitud válida al endpoint de reportes, When el recurso solicitado existe, Then la API responde con la información del reporte y un estado HTTP exitoso. <br> <br> Given el reporte solicitado no existe, When la API procesa la solicitud, Then responde indicando que el recurso no fue encontrado.       |  |
+| **US020** | Provide vehicle report API | Como Developer, deseo consultar la información de un reporte vehicular mediante un endpoint RESTful para permitir que los clientes de la API consuman los resultados de la evaluación. | Given el cliente envía una solicitud válida al endpoint de reportes, When el recurso solicitado existe, Then la API responde con la información del reporte y un estado HTTP exitoso. <br> <br> Given el reporte solicitado no existe, When la API procesa la solicitud, Then responde indicando que el recurso no fue encontrado. | EP05 |
+| **TS-EXT** | Integrate vehicle catalog | Como Developer, deseo adaptar un catálogo externo de marcas y modelos para exponerlo mediante un contrato propio. | Given una cuenta autenticada, When consulta marcas o modelos válidos, Then recibe identificador, nombre, proveedor y fecha. Given que el proveedor falla, When se consulta el catálogo, Then la API responde 503 sin fabricar resultados. | EP04 |
+| **TS-UX** | Verify responsive navigation | Como usuario, deseo navegar con teclado y desde el móvil para completar mis tareas con los mismos controles. | Given una vista de 390 px, When se abre el menú, Then los enlaces reciben foco y Escape lo cierra. Given una tabla amplia, When se desplaza, Then el contenido no desborda la página. | EP02 |
+| **TS-DOC** | Maintain release documentation | Como Developer, deseo relacionar operaciones, pruebas y commits para reproducir el incremento. | Given un cambio integrado, When se consulta su evidencia, Then se identifican rama, hash, fecha, pruebas y alcance. | EP05 |
+| **TS-ARCH** | Align architecture artifacts | Como Developer, deseo mantener los diagramas coherentes con el sistema para documentar sus límites. | Given el corte de implementación, When se revisan los diagramas, Then tecnologías y componentes corresponden al código y las propuestas futuras están diferenciadas. | EP04 |
+| **TS-VIDEO** | Publish product communication | Como visitante, deseo ver el producto y conocer al equipo para comprender la solución y su proceso de trabajo. | Given el sitio publicado, When se consulta el material audiovisual, Then los enlaces corresponden al producto y al equipo y reproducen los videos de la entrega. | EP01 |
+| **TS-DEPLOY** | Verify final publication | Como Developer, deseo verificar el corte publicado para relacionar código, documentación y ejecución. | Given una versión aprobada, When se publica, Then commit, URL, documentación y pruebas de ejecución corresponden al mismo corte. | EP05 |
+| **T-ACL** | Fleet entitlement ACL | Como Developer, deseo traducir la cobertura de Suscripciones para autorizar operaciones de Flotas mediante un contrato propio. | Given una cobertura explícita de flota, When se traduce el permiso, Then Flotas recibe canManageFleet. Given una respuesta desconocida, When se evalúa el permiso, Then el acceso de escritura no se concede. | EP04 |
 
 ## 3.2 Impact Mapping
 
@@ -81,11 +88,22 @@ La priorización inicial busca que las funcionalidades que materializan la propu
 | 18 | US006 | Manage user access | Como usuario, deseo crear una cuenta e iniciar sesión para acceder a las funcionalidades correspondientes a mi perfil. | 3 |
 | 19 | US005 | View legal pages | Como visitante, deseo acceder a Terms and Conditions y Privacy Policy para conocer las condiciones de uso y protección de datos. | 2 |
 | 20 | US020 | Provide vehicle report API | Como Developer, deseo consultar la información de un reporte vehicular mediante un endpoint RESTful para permitir que los clientes de la API consuman los resultados de la evaluación. | 5 |
+| 21 | TS-EXT | Integrate vehicle catalog | Como Developer, deseo adaptar un catálogo externo de marcas y modelos para exponerlo mediante un contrato propio. | 5 |
+| 22 | TS-UX | Verify responsive navigation | Como usuario, deseo navegar con teclado y desde el móvil para completar mis tareas con los mismos controles. | 3 |
+| 23 | TS-DOC | Maintain release documentation | Como Developer, deseo relacionar operaciones, pruebas y commits para reproducir el incremento. | 3 |
+| 24 | TS-ARCH | Align architecture artifacts | Como Developer, deseo mantener los diagramas coherentes con el sistema para documentar sus límites. | 3 |
+| 25 | TS-VIDEO | Publish product communication | Como visitante, deseo ver el producto y conocer al equipo para comprender la solución y su proceso de trabajo. | 3 |
+| 26 | TS-DEPLOY | Verify final publication | Como Developer, deseo verificar el corte publicado para relacionar código, documentación y ejecución. | 3 |
+| 27 | T-ACL | Fleet entitlement ACL | Traducir la cobertura de Suscripciones para Flotas mediante el ACL. | 3 |
 
 ![Product Backlog de FleetProof](assets/chapter-3/fleet-proof-product-backlog.png)
 
-**Figura 3.X.** Product Backlog de FleetProof.  
-*Fuente: Elaboración propia mediante Trello.*
+**Figura 3.2.** Product Backlog de FleetProof.
+*Fuente: Elaboración propia mediante Trello. La captura corresponde al corte anterior; la tabla acumulada añade las historias técnicas del cierre TB2.*
 
 
 **Enlace al Product Backlog:**  [Enlace a Trello](https://trello.com/invite/b/6aaf37f3ba0667b98938027e/ATTIdd5511811035f97c0019ab4325f17976753C6CED/fleetproof-product-backlog)
+
+### Historias técnicas del incremento TB2
+
+Las siete historias técnicas del cierre están incluidas en las filas 21–27 de la tabla acumulada y en la tabla de Epics/Stories de 3.1. Su selección se relaciona con el Sprint 4; no modifica el compromiso histórico de sprints anteriores.

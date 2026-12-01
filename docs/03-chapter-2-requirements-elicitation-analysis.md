@@ -86,9 +86,9 @@ Para cumplir la rúbrica de la primera entrega, el equipo trabajó dos segmentos
 
 ### 2.2.2 Registro de entrevistas
 
-Las entrevistas fueron registradas en video y almacenadas en una carpeta compartida de Google Drive. El registro incluye datos del entrevistado, evidencia visual, enlace al video, inicio, fin, duración y resumen. Las horas de sesión son una reconstrucción aproximada, distribuida según el orden del registro dentro de la franja de 11:00 a. m. a 4:00 p. m. recordada por el entrevistador; no son horas exactas ni metadatos de grabación. Los tiempos dentro del video se presentan por separado y cubren la grabación completa.
+Las entrevistas fueron registradas en video y publicadas mediante enlaces individuales de YouTube. Las copias de trabajo se conservaron en Google Drive. El registro incluye datos del entrevistado, evidencia visual, enlace al video, inicio, fin, duración y resumen. Las horas de sesión son una reconstrucción aproximada, distribuida según el orden del registro dentro de la franja de 11:00 a. m. a 4:00 p. m. recordada por el entrevistador; no son horas exactas ni metadatos de grabación. Los tiempos dentro del video se presentan por separado y cubren la grabación completa.
 
-Las entrevistas de investigación están disponibles en YouTube mediante los enlaces de la tabla siguiente..
+Las entrevistas de investigación están disponibles en YouTube mediante los enlaces de la tabla siguiente.
 
 #### Entrevista 1: Cristhian Amaya
 
