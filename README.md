@@ -28,7 +28,7 @@
   </table>
 
   <p class="period"><strong>Período 202620</strong></p>
-  <p class="month"><strong>Noviembre 2026</strong></p>
+  <p class="month"><strong>Diciembre 2026</strong></p>
 
 </div>
 <!-- report-cover:end -->
@@ -47,6 +47,7 @@
   - [Estadísticas de GitHub al 30/11/2026](docs/00-report-control.md#estadísticas-de-github-al-30112026)
   - [Convenciones de GitFlow](docs/00-report-control.md#convenciones-de-gitflow)
   - [Versiones requeridas por producto](docs/00-report-control.md#versiones-requeridas-por-producto)
+  - [Evidencia del incremento TB2 al 01/12/2026](docs/00-report-control.md#evidencia-del-incremento-tb2-al-01122026)
 - [Student Outcome](docs/01-student-outcome.md#student-outcome)
 - [Capítulo I: Introducción](docs/02-chapter-1-introduction.md#capítulo-i-introducción)
   - [1.1. Startup Profile](docs/02-chapter-1-introduction.md#11-startup-profile)
@@ -109,6 +110,7 @@
   - [3.1 User Stories](docs/04-chapter-3-requirements-specification.md#31-user-stories)
   - [3.2 Impact Mapping](docs/04-chapter-3-requirements-specification.md#32-impact-mapping)
   - [3.3 Product Backlog](docs/04-chapter-3-requirements-specification.md#33-product-backlog)
+  - [Historias técnicas del incremento TB2](docs/04-chapter-3-requirements-specification.md#historias-técnicas-del-incremento-tb2)
 - [Capítulo IV: Product Design](docs/05-chapter-4-product-design.md#capítulo-iv-product-design)
   - [4.1 Style Guidelines](docs/05-chapter-4-product-design.md#41-style-guidelines)
     - [4.1.1 General Style Guidelines](docs/05-chapter-4-product-design.md#411-general-style-guidelines)
@@ -223,7 +225,7 @@
     - [Recomendaciones](docs/07-conclusions.md#recomendaciones)
     - [Conclusiones de TB1](docs/07-conclusions.md#conclusiones-de-tb1)
     - [Conclusiones de AV2](docs/07-conclusions.md#conclusiones-de-av2)
-    - [Avance de cierre TB2](docs/07-conclusions.md#avance-de-cierre-tb2)
+    - [Resultados técnicos y cierre documental TB2](docs/07-conclusions.md#resultados-técnicos-y-cierre-documental-tb2)
   - [Video About-the-Team](docs/07-conclusions.md#video-about-the-team)
 - [Bibliografía](docs/08-bibliography.md#bibliografía)
 - [Anexos](docs/09-annexes.md#anexos)
@@ -241,3 +243,5 @@
     - [H.3 Backend — fleetproof-platform](docs/09-annexes.md#h3-backend--fleetproof-platform)
     - [H.4 Landing — fleetproof-website](docs/09-annexes.md#h4-landing--fleetproof-website)
     - [H.5 Mock API — fleetproof-mock-platform](docs/09-annexes.md#h5-mock-api--fleetproof-mock-platform)
+
+- [Evidencias GitHub actuales al 01/12/2026](docs/09-annexes.md#evidencias-actuales-al-01122026)

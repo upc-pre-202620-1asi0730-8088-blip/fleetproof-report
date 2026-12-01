@@ -78,11 +78,16 @@ Videos en YouTube: [Roxana en el consolidado, 00:04–04:13](https://youtu.be/Rl
 
 ### Evidencias de reuniones presenciales
 
-| Reunión | Día | Hora | Modalidad |
-|---|---|---|---|
-| Última reunión | Miércoles | 7:00 p. m. | Presencial |
-| Reunión anterior 1 | Día de clases, una semana antes de la entrega | 7:00 p. m. | Presencial |
-| Reunión anterior 2 | Día de clases, una semana antes de la entrega | 7:00 p. m. | Presencial |
+La coordinación comunicó un calendario presencial de miércoles, de 07:00 PM a 10:00 PM (UTC−5), previo a cada entrega. El cuadro organiza esas sesiones para la documentación; las fechas de commits y de grabación se identifican por sus propias fuentes. No se atribuye una fecha de captura a cada fotografía sin un registro que la relacione con la sesión.
+
+| Entrega | Fecha del calendario de coordinación | Horario | Modalidad | Frente de trabajo |
+|---|---|---|---|---|
+| AV1 | 2026-09-16 | 07:00 PM–10:00 PM | Presencial | Revisión del informe, landing y distribución de tareas. |
+| TB1 | 2026-10-07 | 07:00 PM–10:00 PM | Presencial | Integración de la Web Application y servicios de demostración. |
+| AV2 | 2026-11-11 | 07:00 PM–10:00 PM | Presencial | Backend, conexión con frontend y evidencia del incremento. |
+| TB2 | 2026-11-25 | 07:00 PM–10:00 PM | Presencial | Correcciones de la evaluación y organización del cierre Sprint 4. |
+
+La coordinación indicó que los cinco miembros participaron en el Planning del Sprint 4. Las fotografías siguientes acreditan encuentros de trabajo y se identifican individualmente; no se presentan como prueba de que los cinco estuvieron visibles en cada imagen.
 
 El equipo BLIP aporta las siguientes fotografías como evidencia complementaria de sus encuentros presenciales de trabajo en una sala equipada con computadoras. El registro se vincula con la documentación del proceso colaborativo y con el material de apoyo para el video About-the-Team.
 
@@ -186,3 +191,73 @@ Rama consultada: `feature/sprint2-mock-api`.
 <figure style="margin:12pt 0;break-inside:avoid"><img src="assets/chapter-5/sprint-4/github-fleetproof-mock-platform-prs.jpg" alt="Pull requests de fleetproof-mock-platform el 30 de noviembre de 2026" style="display:block;width:100%;max-height:125mm;object-fit:contain"><figcaption>Pull requests de fleetproof-mock-platform, 30/11/2026. <a href="https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-mock-platform/pulls?q=is%3Apr">Fuente en GitHub</a>.</figcaption></figure>
 
 <figure style="margin:12pt 0;break-inside:avoid"><img src="assets/chapter-5/sprint-4/github-fleetproof-mock-platform-releases.jpg" alt="Releases de fleetproof-mock-platform el 30 de noviembre de 2026" style="display:block;width:100%;max-height:125mm;object-fit:contain"><figcaption>Releases de fleetproof-mock-platform, 30/11/2026. <a href="https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-mock-platform/releases">Fuente en GitHub</a>.</figcaption></figure>
+
+### Evidencias actuales al 01/12/2026
+
+Las capturas siguientes fueron tomadas en Brave, con la sesión GitHub del coordinador. Contributors muestra el acumulado y excluye merges; el último agregado semanal visible termina en noviembre. Los nuevos PR y el historial de develop complementan el gráfico. La captura no se interpreta como validación de todos los aportes o de una publicación final.
+
+![Figura H-N1. Informe: Contributors consultado el 01/12/2026, con rama y período visibles.](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-report-insights.jpg)
+
+Figura H-N1. Informe: Contributors consultado el 01/12/2026, con rama y período visibles.
+
+![Figura H-N2. Frontend: Contributors consultado el 01/12/2026, con rama y período visibles.](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-webapp-insights.jpg)
+
+Figura H-N2. Frontend: Contributors consultado el 01/12/2026, con rama y período visibles.
+
+![Figura H-N3. Backend: Contributors consultado el 01/12/2026, con rama y período visibles.](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-platform-insights.jpg)
+
+Figura H-N3. Backend: Contributors consultado el 01/12/2026, con rama y período visibles.
+
+![Figura H-N4. Landing: Contributors consultado el 01/12/2026, con rama y período visibles.](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-website-insights.jpg)
+
+Figura H-N4. Landing: Contributors consultado el 01/12/2026, con rama y período visibles.
+
+![Figura H-N5. Mock histórico: Contributors consultado el 01/12/2026, con rama y período visibles.](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-mock-platform-insights.jpg)
+
+Figura H-N5. Mock histórico: Contributors consultado el 01/12/2026, con rama y período visibles.
+
+![Evidencia GitHub — Historial del frontend en develop, con el incremento de catálogo y base compartida.](assets/chapter-5/sprint-4/cierre-2026-12-01/frontend-commits-develop.jpg)
+
+Evidencia GitHub — Historial del frontend en develop, con el incremento de catálogo y base compartida.
+
+![Evidencia GitHub — Frontend PR #1 integrado en develop.](assets/chapter-5/sprint-4/cierre-2026-12-01/frontend-pr-1-integrado.jpg)
+
+Evidencia GitHub — Frontend PR #1 integrado en develop.
+
+![Evidencia GitHub — Backend PR #2 integrado en develop.](assets/chapter-5/sprint-4/cierre-2026-12-01/backend-pr-2-integrado.jpg)
+
+Evidencia GitHub — Backend PR #2 integrado en develop.
+
+![Evidencia GitHub — Feature publicada por Daniel para reportes y PDF ES/EN.](assets/chapter-5/sprint-4/cierre-2026-12-01/daniel-feature-reportes.jpg)
+
+Evidencia GitHub — Feature publicada por Daniel para reportes y PDF ES/EN.
+
+![Evidencia GitHub — Releases públicas del informe; la revisión local no altera esas etiquetas.](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-report-releases.jpg)
+
+Evidencia GitHub — Releases públicas del informe; la revisión local no altera esas etiquetas.
+
+![Evidencia GitHub — Releases públicas del frontend.](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-webapp-releases.jpg)
+
+Evidencia GitHub — Releases públicas del frontend.
+
+![Evidencia GitHub — Releases públicas de la API.](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-platform-releases.jpg)
+
+Evidencia GitHub — Releases públicas de la API.
+
+### PR de los cuatro integrantes integrados
+
+![PR #2 de Harrison integrado](assets/chapter-5/sprint-4/cierre-2026-12-01/frontend-pr-2-integrado.jpg)
+
+PR #2, Harrison: [ver integración en GitHub](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/pull/2).
+
+![PR #3 de Rodrigo integrado](assets/chapter-5/sprint-4/cierre-2026-12-01/frontend-pr-3-integrado.jpg)
+
+PR #3, Rodrigo: [ver integración en GitHub](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/pull/3).
+
+![PR #4 de Becerra integrado](assets/chapter-5/sprint-4/cierre-2026-12-01/frontend-pr-4-integrado.jpg)
+
+PR #4, Becerra: [ver integración en GitHub](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/pull/4).
+
+![PR #5 de Daniel integrado](assets/chapter-5/sprint-4/cierre-2026-12-01/frontend-pr-5-integrado.jpg)
+
+PR #5, Daniel: [ver integración en GitHub](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/pull/5).

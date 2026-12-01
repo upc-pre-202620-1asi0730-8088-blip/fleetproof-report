@@ -12,6 +12,12 @@ En esta sección se detallan las herramientas y plataformas de software adoptada
 | **Figma** | SaaS (Nube) | Herramienta de diseño de interfaces vectoriales y prototipado empleada para definir la guía de estilos visuales, *wireframes*, *mock-ups* y los flujos de interacción del *Landing Page* y la aplicación web. | Product UX/UI Design | [https://figma.com/](https://figma.com/) |
 | **HackMD (HackMD.io)** | SaaS (Nube) | Entorno de edición colaborativa en tiempo real en formato Markdown, utilizado para redactar, revisar y sincronizar colectivamente el contenido de las secciones del informe de proyecto. | Project Documentation & Reporting | [https://hackmd.io/](https://hackmd.io/) |
 | **GitHub** | SaaS (Nube) | Plataforma de alojamiento de repositorios Git utilizada para la gestión centralizada del código fuente, aplicación del flujo *GitFlow*, seguimiento de *commits*, métricas de contribución y control de versiones del informe del proyecto. | Source Code Management & Collaboration | [https://github.com/](https://github.com/) |
+| **Trello** | SaaS | Organización del backlog y consulta de tableros. | Project Management | https://trello.com/ |
+| **UXPressia** | SaaS | User Personas, Journey Maps y mapas de experiencia. | UX Research | https://uxpressia.com/ |
+| **Node.js / npm** | Local | Ejecución de Vue/Vite y pruebas JavaScript; versión compatible con package.json. | Frontend Development | https://nodejs.org/ |
+| **.NET SDK / EF Core** | Local | Compilación ASP.NET Core, pruebas y migraciones. | Backend Development | https://dotnet.microsoft.com/download |
+| **PostgreSQL / Docker** | Local y nube | Persistencia y base desechable para pruebas; se distingue de producción. | Data / Integration Testing | https://www.postgresql.org/ / https://www.docker.com/ |
+| **Netlify / Render / GitHub Pages** | SaaS | Publicación de frontend, API y landing. | Deployment | https://www.netlify.com/ / https://render.com/ / https://pages.github.com/ |
 
 ### 5.1.2 Source Code Management
 
@@ -23,6 +29,10 @@ Para garantizar la integridad, trazabilidad y el trabajo colaborativo en el desa
 | :--- | :--- | :--- |
 | **Project Documentation Report** | Repositorio para la elaboración colaborativa del informe técnico del proyecto en formato Markdown. | [fleetproof-report](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-report) |
 | **Landing Page** | Repositorio del sitio web estático para la presentación comercial y conversión del modelo de negocio. | [fleetproof-website](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-website) |
+| **Frontend Web Application** | SPA Vue con pruebas y adaptadores de API. | [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) |
+| **Web Services** | ASP.NET Core, PostgreSQL, migraciones, pruebas unitarias y smoke de integración. | [fleetproof-platform](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-platform) |
+| **Fake Web Services (histórico)** | Contrato de demostración del Sprint 2; no es la API de producción actual. | [fleetproof-mock-platform](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-mock-platform) |
+
 ##### Flujo de Ramas: GitFlow Workflow
 
 El equipo implementa el modelo de flujo de trabajo **GitFlow**, estructurando el ciclo de desarrollo a través de ramas principales y ramas temporales de soporte:
@@ -33,8 +43,8 @@ El equipo implementa el modelo de flujo de trabajo **GitFlow**, estructurando el
 
 2. **Ramas de Soporte:**
    * `feature/<nombre-de-tarea>`: Se desprenden de `develop` para la construcción aislada de una historia de usuario, componente de interfaz o sección de documentación. Una vez completada y verificada la tarea, se integra nuevamente en `develop` a través de un *Pull Request* con revisión previa de pares.
-     * *Convención para desarrollo de software:* `feature/<US-ID>-<short-description>` (Ejemplo: `feature/US01-landing-hero`, `feature/US02-pricing-cards`).
-     * *Convención para informe de proyecto:* `feature/sprint<n>-capitulo-<id>` (Ejemplo: `feature/sprint1-capitulo-5`).
+     * *Convención para desarrollo de software:* `feature/sprint<n>/<short-description>` (Ejemplo: `feature/sprint4/reportes-es-en`, `feature/sprint4/importacion-csv`).
+     * *Convención para informe de proyecto:* `feature/sprint<n>/capitulo-<id>` (Ejemplo: `feature/sprint4/capitulo-5`); las ramas históricas mantienen su nombre.
    * `release/v<MAJOR.MINOR.PATCH>`: Se crean a partir de `develop` al alcanzar el congelamiento de características planeadas para un hito de entrega (Sprint Review). Sirven para realizar pruebas de aceptación finales, ajustes menores de documentación y preparar el despliegue. Se fusionan hacia `main` (etiquetando el lanzamiento) y de vuelta hacia `develop`.
    * `hotfix/v<MAJOR.MINOR.PATCH>`: Se desprenden directamente de `main` en caso de requerir la corrección crítica e inmediata de un defecto en el entorno de producción. Se fusionan simultáneamente a `main` y a `develop`.
 
@@ -120,6 +130,9 @@ A continuación, se describen las especificaciones técnicas y los procedimiento
 
 #### 5.2.1.1 Sprint Planning 1
 
+**Calendario presencial comunicado por la coordinación para esta entrega:** 2026-09-16, 07:00 PM–10:00 PM (UTC−5). Este calendario organiza la documentación del equipo y se distingue de las fechas de commits y de los registros históricos de trabajo.
+
+
 El equipo llevó a cabo la sesión de Sprint Planning con el propósito de definir el objetivo central de la iteración, establecer el alcance operativo para el hito AV1 y seleccionar del Product Backlog las historias de usuario orientadas a la implementación, estilizado y despliegue del sitio web estático (Landing Page).
 
 A continuación se presenta el resumen formal de la reunión de planificación del Sprint 1:
@@ -166,7 +179,7 @@ En esta sección se presenta el Sprint Backlog correspondiente al Sprint 1, deta
 
 ###### Tablero de Gestión del Sprint 1
 
-Para el control del flujo de trabajo y seguimiento ágil bajo Kanban/Scrum, el equipo utilizó la plataforma Trello:
+Para el control del flujo de trabajo y seguimiento ágil bajo Kanban/Scrum, el registro histórico enlaza un espacio de Miro:
 * **Enlace público al tablero de gestión:** https://miro.com/welcomeonboard/UGpPdEgzanRlS0RmMFBmWXpyclVZeHJiQVhRRjI0dTZpV0I0czlPeWNyUnVVdWJOcXF3eE8rTEZKMnNBaW1jb1hVYkptMmpacEpSWE0zMXBlcGVEQjNXS2xZSFczaFM3dnl6c3dmVnNJdlY5akRQMjhSZVFOanFHWGhnUVhycVN0R2lncW1vRmFBVnlLcVJzTmdFdlNRPT0hdjE=?share_link_id=821007824686
 
 ![image](https://hackmd.io/_uploads/SypwBBUFMx.png)
@@ -191,7 +204,7 @@ Para el control del flujo de trabajo y seguimiento ágil bajo Kanban/Scrum, el e
   * `[T08]` Diseño responsivo en cuadrícula (CSS Grid/Flexbox) de planes (US004) - DanielPM23
   * `[T09]` Redacción y estructura de Términos de Servicio y Privacidad (US005) - Harrison1024
   * `[T10]` Integración de navegación en el pie de página y metadatos SEO/a11y (US005) - Harrison1024
-  * `[T11]` Pipeline de despliegue continuo en Vercel y verificación HTTPS (Restricción) - rod670
+  * `[T11]` Publicación en GitHub Pages y verificación HTTPS (Restricción) - rod670
   * `[T12]` Documentación técnica del Capítulo V y preparación del informe (Restricción) - rod670
 
 ###### Tabla de Control de Estado de Tareas - Sprint 1
@@ -210,7 +223,7 @@ Para el control del flujo de trabajo y seguimiento ágil bajo Kanban/Scrum, el e
 | **US004** | Compare plans | T08 | **Pricing Grid Responsiveness** | Ajustar el diseño responsivo en cuadrícula (CSS Grid/Flexbox) para la visualización en móviles y escritorio. | 4 | DanielPM23 (Daniel) | Done |
 | **US005** | View legal pages | T09 | **Legal Content Views** | Redactar y maquetar los términos de servicio (Terms) y políticas de privacidad (Privacy Policy). | 4 | Harrison1024 (Harrison) | Done |
 | **US005** | View legal pages | T10 | **Footer Navigation Links** | Integrar los enlaces de navegación y metadatos de accesibilidad en el pie de página. | 4 | Harrison1024 (Harrison) | Done |
-| **General** | Sprint Constraint | T11 | **Deployment Pipeline Setup** | Configurar la integración continua en Vercel vinculada a la rama main de GitHub y validar disponibilidad HTTPS. | 4 | rod670 (Gómez De La Torre) | Done |
+| **General** | Sprint Constraint | T11 | **Deployment Pipeline Setup** | Configurar GitHub Pages vinculado a la rama main de GitHub y validar disponibilidad HTTPS. | 4 | rod670 (Gómez De La Torre) | Done |
 | **General** | Sprint Constraint | T12 | **Sprint Documentation & Verification** | Consolidar las evidencias técnicas, matrices y redacción del Capítulo V en el informe Markdown. | 6 | rod670 (Gómez De La Torre) | Done |
 
 **Revisión de estimaciones:** T03, T04, T05 y T06 se reestiman de 3 a 4 h; T10, de 2 a 4 h, para ajustarse al rango de 4–8 h. Son estimaciones revisadas el 25/11/2026, no horas consumidas ni una modificación de las fechas de ejecución. Las estimaciones originales permanecen en el historial Git.
@@ -219,16 +232,25 @@ Para el control del flujo de trabajo y seguimiento ágil bajo Kanban/Scrum, el e
 
 #### 5.2.1.4 Development Evidence for Sprint Review
 
-A continuación, se presentan las evidencias de desarrollo y registros de confirmación (*commits*) correspondientes al hito del Sprint 1, organizadas por integrante del equipo mediante capturas directas del historial de Git / GitHub:
+El historial de la release v1.0.0 permite identificar los commits del primer incremento. Las fechas se muestran en UTC−5; las capturas históricas se conservan como apoyo, no sustituyen los identificadores.
 
-| Integrante / Rol | Rama de trabajo | Descripción de aportes | Captura de commits (Git log / GitHub) |
-|---|---|---|---|
-| **Sebastián Becerra**<br>(Developer) | `implement hero and product benefits sections` | feat 2. | ![image](https://hackmd.io/_uploads/rJtIvi2Yfg.png)|
-| **Daniel Palomino**<br>(Developer) | ` implement landing page navigation and base layout` | feat 1. | ![image](https://hackmd.io/_uploads/Hy4ldjnKMg.png) |
-| **Rodrigo Gómez De La Torre**<br>(Developer) | `add localization and accessibility suppor` | feat 5. | ![image](https://hackmd.io/_uploads/BJcVus3tGe.png) |
-| **Sebastian Reyes**<br>(Developer) | `implement subscription plans section` | feat 4 | ![image](https://hackmd.io/_uploads/SJa2_o2tGg.png)|
-| **Harrison Payesa**<br>(Developer) | `implement product solutions and workflow` | feat 3 | ![image](https://hackmd.io/_uploads/BJo4Fontze.png)|
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| [fleetproof-website](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-website) | `main` / tag `v1.0.0` | [de9cf13](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-website/commit/de9cf1303288d1814acc27e6a555e9a3bc2962ca) | Merge pull request #5 from 1ASI0730-8088-Blit/feature/localization-accesibility-support | Feature/localization accesibility support | 2026-09-19 18:57 UTC−5 |
+| [fleetproof-website](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-website) | `main` / tag `v1.0.0` | [3ec6392](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-website/commit/3ec639211e154e0b8b39d644731a3beeef3d58a8) | Merge pull request #4 from 1ASI0730-8088-Blit/feature/landing-subscription-plans | feat: implement FleetProof subscription plans | 2026-09-18 19:24 UTC−5 |
+| [fleetproof-website](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-website) | `main` / tag `v1.0.0` | [fe9879b](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-website/commit/fe9879b02f2ea9981604f07b8a198761b70416fb) | Merge pull request #3 from 1ASI0730-8088-Blit/feature/landing-product-solutions | Feature/landing product solutions | 2026-09-16 22:55 UTC−5 |
+| [fleetproof-website](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-website) | `main` / tag `v1.0.0` | [1dd20a8](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-website/commit/1dd20a84a82bf307d504a3c248d8173beb039551) | Merge pull request #2 from 1ASI0730-8088-Blit/feature/landing-hero-benefits | feat: add hero and product benefits sections | 2026-09-16 21:17 UTC−5 |
+| [fleetproof-website](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-website) | `main` / tag `v1.0.0` | [3d031da](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-website/commit/3d031daa06892e702dc0a6a1934e4321ae293733) | Merge pull request #1 from 1ASI0730-8088-Blit/feature/landing-navigation | feat: implement landing page navigation and base layout | 2026-09-15 11:20 UTC−5 |
 
+![image](https://hackmd.io/_uploads/rJtIvi2Yfg.png)
+
+![image](https://hackmd.io/_uploads/Hy4ldjnKMg.png)
+
+![image](https://hackmd.io/_uploads/BJcVus3tGe.png)
+
+![image](https://hackmd.io/_uploads/SJa2_o2tGg.png)
+
+![image](https://hackmd.io/_uploads/BJo4Fontze.png)
 
 #### 5.2.1.5 Execution Evidence for Sprint Review
 
@@ -293,18 +315,22 @@ Esta iteración corresponde al hito **TB1** y se centra en una primera Web Appli
 
 #### 5.2.2.1 Sprint Planning 2
 
+**Calendario presencial comunicado por la coordinación para esta entrega:** 2026-10-07, 07:00 PM–10:00 PM (UTC−5). Este calendario organiza la documentación del equipo y se distingue de las fechas de commits y de los registros históricos de trabajo.
+
+
 El incremento permite al cliente acceder a su cuenta, solicitar un reporte individual por placa mediante pago simulado, descargar su PDF y gestionar vehículos y planes de flota. La información de Consulta Vehicular, SOAT y SBS Accidentes es ficticia: no se implementan extracción de fuentes, pagos reales ni envío de correos.
 
 | Sprint # | Sprint 2 |
 |---|---|
 | **Sprint Planning Background** | El Sprint 1 entregó el Landing Page de FleetProof para comunicar la propuesta de valor, los segmentos empresarial y particular, los planes y las condiciones legales. Se trabajaron US001-US005 del Epic EP01, con 11 Story Points, y se documentaron el diseño adaptable, la localización ES/EN y la publicación en GitHub Pages. Esta base de negocio, requisitos y diseño permite enfocar el Sprint 2 en la primera Web Application con Vue.js, integrada con una Fake RESTful API mediante JSON Server. El incremento pasa de presentar los servicios a permitir acceso de usuarios, solicitud de reportes por placa, descarga PDF y gestión de vehículos y suscripciones con datos de demostración. |
-| Date | 2026-10-07: sesión inicial de trabajo; 2026-10-08: continuación y revisión del incremento. |
-| Time | Sesiones realizadas en ambas fechas; hora de inicio y término no registrada en el repositorio. |
-| Location | Reuniones de trabajo del equipo; modalidad y plataforma no registradas. |
+| Date | 2026-10-07 — calendario de coordinación |
+| Time | 07:00 PM–10:00 PM (UTC−5) |
+| Location | Presencial; sala de trabajo con computadoras. |
 | Prepared By | Reyes Limo, Sebastian Eduardo; responsable del frontend y consolidación de este registro. |
 | Attendees (to planning meeting) | Participación del equipo comunicada por el Team Leader. La relación nominal de asistencia a cada sesión no consta en el registro disponible. |
 | Sprint 1 Review Summary | Durante el Sprint 1 se implementaron la propuesta de valor (US001), los CTA de flota y reporte individual (US002 y US003), la comparación de planes (US004) y las páginas legales (US005). El informe registra el Landing Page desplegado en GitHub Pages y evidencias de visualización adaptable, idioma ES/EN, diálogos legales y CTA de demostración. Estos entregables constituyen la base del Sprint 2: el cliente debe poder ejecutar los flujos del producto en una Web Application, no solamente conocer su propuesta comercial. |
 | Sprint 1 Retrospective Summary | A partir del trabajo del Sprint 1 se identifica la necesidad de mantener coherencia entre User Stories, wireframes e implementación, mejorar la legibilidad de diagramas y conservar trazabilidad de contribuciones y pruebas. Para la siguiente etapa se organiza el frontend por los seis bounded contexts del Capítulo IV, reutilizando componentes e infraestructura compartidos. También se diferencia el alcance de demostración de los servicios reales: pagos, fuentes oficiales y correos no se consideran integrados por disponer de una Fake API. Esta síntesis se basa en los artefactos y correcciones del repositorio. |
+| **Sprint Goal & User Stories** | |
 | **Sprint Goal & User Stories** | |
 | Sprint 2 Goal | Our focus is on enabling vehicle registration, vehicle reports and fleet monitoring in the web application with demonstration data.<br>We believe it delivers a connected way to review and organize vehicle information to individual users and fleet managers.<br>This will be confirmed when users can complete the documented user flows in the published web application connected to the Fake RESTful API. |
 | Sprint 2 Velocity | **31 Story Points como capacidad objetivo propuesta** para las nueve historias seleccionadas. Se diferencia de la velocidad lograda, que se calcula con historias aceptadas al cierre; los 11 SP del Sprint 1 no se extrapolan como medición de esta iteración. |
@@ -517,7 +543,7 @@ El historial permite comprobar implementación del frontend y mock por Sebastian
 
 ![Historial de integración del frontend en develop](assets/chapter-5/sprint-2/sprint2-team-collaboration.jpg)
 
-Figura 5.2.2-7. Historial de commits del frontend durante TB1. La [captura completa](assets/chapter-5/sprint-2/sprint2-team-commits-completo.jpg) muestra aportes de los cinco integrantes; no equivale a la pantalla de analíticos de GitHub. El gráfico del repositorio del informe está en [Project Report Collaboration Insights](00-report-control.md#distribución-de-commits-del-informe).
+Figura 5.2.2-7. Historial de commits del frontend durante TB1. La [captura completa](assets/chapter-5/sprint-2/sprint2-team-commits-completo.jpg) muestra aportes de los cinco integrantes; no equivale a la pantalla de analíticos de GitHub. El gráfico del repositorio del informe está en [Project Report Collaboration Insights](00-report-control.md#estadísticas-de-github-al-30112026).
 
 **S2-T16:** se adjuntaron la matriz de responsabilidades, la matriz de verificación técnica y la captura del historial. Para cerrar la tarea según su alcance faltan URL y captura del tablero original, video de navegación, capturas nativas de analíticos y constancia de horarios y aceptación del equipo. No se presentan reconstrucciones como evidencia histórica.
 
@@ -527,20 +553,24 @@ El incremento de AV2 conecta la Web Application Vue con los Web Services de Flee
 
 #### 5.2.3.1 Sprint Planning 3
 
+**Calendario presencial comunicado por la coordinación para esta entrega:** 2026-11-11, 07:00 PM–10:00 PM (UTC−5). Este calendario organiza la documentación del equipo y se distingue de las fechas de commits y de los registros históricos de trabajo.
+
+
 | Sprint # | Sprint 3 |
 |---|---|
 | **Sprint Planning Background** | Sprint 2 permitió demostrar Vue sobre una Fake RESTful API. Sprint 3 incorpora servicios con persistencia relacional y conserva el contrato de los recorridos principales. La validación ayuda a distinguir consulta puntual, gestión de flota y seguimiento. |
-| Date | 08/11/2026 |
-| Time | 20:00 - 22:00 |
+| Date | 2026-11-08 — registro histórico del Planning |
+| Time | 08:00 PM–10:00 PM — registro histórico |
 | Location | Via Discord |
 | Prepared By | Equipo BLIP; registro consolidado a partir del código y pruebas disponibles. |
 | Attendees (to planning meeting) | Todos los integrantes atendieron a la reunión |
 | Sprint 2 Review Summary | Quedaron verificados los recorridos del frontend y de la Mock API en escritorio y móvil. |
 | Sprint 2 Retrospective Summary | El historial del informe permite identificar oportunidades: registrar pruebas con su versión y ambiente, y distinguir evidencia de ejecución de evidencia de publicación. No se presenta como acta de retrospectiva. |
 | **Sprint Goal & User Stories** |• US006: Manage user access (3 SP) <br> • US007: View plan usage (2 SP) <br> •US008: Register vehicle (3 SP) <br> •US020: Provide vehicle report API (5 SP) <br> •T-ACL: Fleet Entitlement ACL & Persistence Integration (5 SP) |
+| **Sprint Goal & User Stories** | |
 | Sprint 3 Goal | Our focus is on enabling plan activation, vehicle registration and assignment to a fleet in FleetProof.<br>We believe it delivers persistent and account-isolated fleet management to users with an active subscription.<br>This will be confirmed when an assignment remains visible after reloading, cannot be accessed by another account and fleet writes are rejected without an active plan. |
-| Sprint 3 Velocity | **21 Story Points registrados en la planificación actualizada**. El backlog documenta 18 SP planificados; los 21 SP no se pueden conciliar con la aceptación de historias registrada, por lo que no se presentan como velocidad lograda verificada. |
-| Sum of Story Points | 18 Story Points |
+| Sprint 3 Velocity | 21 Story Points de capacidad consignada en el registro de planificación. |
+| Sum of Story Points | 18 Story Points comprometidos: 13 de historias de usuario y 5 del trabajo técnico identificado en el cuadro. La capacidad disponible no implica aceptación ni velocidad lograda. |
 
 Historias seleccionadas para el Sprint 3, con los mismos Story Id de la tabla de 5.2.3.3:
 
@@ -616,6 +646,12 @@ La descomposición se revisó el 25/11/2026: se conservaron los identificadores 
 - **S3-T12:** están el video About the Product (5.4 y Anexo E), el video de validación (5.3 y Anexo D), este tablero y las capturas de analíticos de 5.2.3.8.
 - **S3-T06:** la revisión de arquitectura queda a cargo del integrante responsable. **S3-T12:** el About-the-Team de AV2 figura en Conclusiones y Anexo F, y las releases se enlazan en 5.2.3.7; las grabaciones o evidencias que no estén incorporadas no se consideran verificadas. Las secciones 5.3 y el Anexo D registran solo las dos sesiones de validación publicadas.
 
+
+![Figura 5.2.3-B1. Tablero público de Sprint 3 consultado el 01/12/2026: 12 tarjetas en Done.](assets/chapter-5/sprint-4/cierre-2026-12-01/tablero-sprint-3-publico.jpg)
+
+Figura 5.2.3-B1. Tablero público de Sprint 3 consultado el 01/12/2026: 12 tarjetas en Done.
+
+La tabla de este informe conserva las 19 tareas tras el desglose documental del 25/11. El tablero mantiene las 12 tarjetas originales; esa captura no acredita movimientos históricos de las siete subtareas añadidas posteriormente. Los estados de la tabla se contrastan con la ejecución citada, no se deducen de la captura por equivalencia automática.
 #### 5.2.3.4 Development Evidence for Sprint Review
 
 El [repositorio del informe](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-report/branches) contiene correcciones por capítulo. Los commits de documentación no acreditan implementación ni despliegue. Los commits de código del backend y de Vue se vinculan con las publicaciones verificadas en 5.2.3.7.
@@ -666,6 +702,8 @@ El 14 de noviembre de 2026, desde la [aplicación pública](https://zesty-sorbet
   <figcaption>Figura 5.2.3-5. Catálogo de planes semanal, mensual y anual en la aplicación pública.</figcaption>
 </figure>
 
+
+**Video de navegación disponible:** [About the Product, 00:29–01:28](https://youtu.be/zLoyj8Rw4oA?t=29) muestra consulta individual, PDF, flotas y vistas desktop/móvil del corte Sprint 3. Se conserva como evidencia de ese incremento; no muestra el catálogo vPIC ni las correcciones añadidas posteriormente en Sprint 4.
 #### 5.2.3.6 Services Documentation Evidence for Sprint Review
 
 El backend publica el [documento OpenAPI](https://fleetproof-platform.onrender.com/openapi/v1.json) y el [endpoint de salud](https://fleetproof-platform.onrender.com/api/v1/health). Ambos respondieron HTTP 200. La Web App consume la base `https://fleetproof-platform.onrender.com/api/v1`; el servidor autentica con Bearer y limita los recursos a la cuenta correspondiente. Subscription Management decide la elegibilidad y el ACL traduce esa decisión al permiso que consume Fleet Management. No se requiere HTTP entre esos dos módulos.
@@ -761,28 +799,49 @@ Durante el Sprint 4 se trabaja en la versión final de FleetProof para TB2. Las 
 
 #### 5.2.4.1 Sprint Planning 4
 
+**Calendario presencial comunicado por la coordinación para esta entrega:** 2026-11-25, 07:00 PM–10:00 PM (UTC−5). Este calendario organiza la documentación del equipo y se distingue de las fechas de commits y de los registros históricos de trabajo.
+
+
 La preparación técnica prioriza que los dos segmentos puedan completar sus recorridos con información comprensible y permisos coherentes. El registro de las tres reuniones presenciales y sus horarios se encuentra en el Anexo F. La tabla siguiente distingue los datos de planificación que el equipo debe acordar de los resultados técnicos ya comprobados.
 
 | Sprint # | Sprint 4 |
 |---|---|
-| Date | Miércoles |
-| Time | 7:00 p. m. |
-| Location | Presencial |
+| **Sprint Planning Background** | |
+| Date | 2026-11-25 — calendario de coordinación |
+| Time | 07:00 PM–10:00 PM (UTC−5) |
+| Location | Presencial; sala de trabajo con computadoras. |
 | Prepared By | Reyes Limo, Sebastian Eduardo |
 | Attendees (to planning meeting) | Reyes Limo, Sebastian Eduardo; Palomino Murga, Daniel Stalin; Becerra Durand, Sebastian Uriel; Gómez De La Torre Huertas, Rodrigo Fernando; Payesa Torres, Harrison Hubert. |
 | Sprint 3 Review Summary | Aplicación Vue y API en Render integradas; dos validaciones documentadas, insuficientes para cubrir la muestra por segmento; arquitectura y evidencia audiovisual requieren cierre. |
 | Sprint 3 Retrospective Summary | Las observaciones del docente evidenciaron fallas en trazabilidad, formato y sincronización de ramas. El cierre separa ejecución técnica, aceptación por usuarios y publicación. |
-| Sprint 4 Goal | Our focus is on enabling both target segments to complete the FleetProof vehicle and report journeys with consistent account permissions. We believe it delivers confidence and clearer decisions to vehicle owners and fleet managers. This will be confirmed when the agreed journeys pass technical acceptance, at least three valid sessions per segment are documented, and the final products and evidence are publicly accessible. |
-| Sprint 4 Velocity | — |
-| Sum of Story Points | — |
+| **Sprint Goal & User Stories** | |
+| Sprint 4 Goal | Our focus is on enabling vehicle owners and fleet managers to consult the catalog, understand reports in their language and review vehicle changes. We believe it delivers clearer information and traceable operation to both target segments. This will be confirmed when the technical journeys pass, the API documentation matches the implemented operations and the approved versions are accessible from the published products. |
+| Sprint 4 Velocity | 43 Story Points de capacidad de organización para este corte. No es velocidad lograda. |
+| Sum of Story Points | 43 Story Points en la selección de trabajo siguiente. |
 
-El objetivo y la capacidad se revisan con el equipo antes de tratar esta sección como acta final. No se calculan Story Points convirtiendo automáticamente las horas del backlog.
+La selección organiza el trabajo restante del corte local. No se deriva de horas del backlog ni acredita una aceptación histórica del Planning. Las actividades y pruebas se registran por separado de su publicación.
 
+
+| Story Id | Story Title | Story Points | Responsable del frente |
+|---|---|---:|---|
+| US006 | Manage user access | 3 | Reyes Limo, Sebastian Eduardo |
+| US009 | Import vehicles | 5 | Gómez De La Torre Huertas, Rodrigo Fernando |
+| US015 | Download vehicle report | 2 | Palomino Murga, Daniel Stalin |
+| US018 | Monitor vehicle changes | 5 | Payesa Torres, Harrison Hubert |
+| TS-EXT | Integrate vehicle catalog | 5 | Reyes Limo, Sebastian Eduardo |
+| TS-UX | Verify responsive navigation | 3 | Becerra Durand, Sebastian Uriel |
+| TS-DOC | Maintain release documentation | 3 | Reyes Limo, Sebastian Eduardo |
+| TS-ARCH | Align architecture artifacts | 3 | Palomino Murga, Daniel Stalin |
+| TS-VIDEO | Publish product communication | 3 | Payesa Torres, Harrison Hubert |
+| TS-DEPLOY | Verify final publication | 3 | Reyes Limo, Sebastian Eduardo |
+| US020 | Provide vehicle report API | 5 | Reyes Limo, Sebastian Eduardo |
+| T-ACL | Fleet entitlement ACL | 3 | Reyes Limo, Sebastian Eduardo |
+| **Total** | | **43** | |
 #### 5.2.4.2 Aspect Leaders and Collaborators
 
-La asignación L/C del Sprint 4 debe acordarse con los cinco integrantes. Las responsabilidades de sprints anteriores se conservan en sus secciones; no se trasladan automáticamente como participación nueva.
+La distribución se corresponde con los cinco paquetes de implementación y con los frentes documentales del cierre. L identifica al responsable de coordinar el aspecto; C identifica apoyo y revisión. Esta matriz asigna trabajo, no declara terminadas las tareas.
 
-| Team Member | GitHub Username | Integración y permisos | Pruebas y documentación | Validación y videos | Informe y publicación |
+| Team Member | GitHub Username | Integración y permisos | Pruebas y documentación | Comunicación audiovisual | Informe y publicación |
 |---|---|---|---|---|---|
 | Reyes Limo, Sebastian Eduardo | llegastian11 | **L** | C | C | C |
 | Payesa Torres, Harrison Hubert | Harrison1024 | C | C | **L** | C |
@@ -792,53 +851,104 @@ La asignación L/C del Sprint 4 debe acordarse con los cinco integrantes. Las re
 
 #### 5.2.4.3 Sprint Backlog 4
 
-Se descompone el cierre en tareas de 4–8 horas por historia. Las horas corresponden a planificación, no a duración medida. Las tareas asignadas al equipo requieren distribución nominal. Los estados Done se limitan al resultado local descrito y no acreditan una publicación. El tablero público y su evolución deben acompañar esta tabla cuando el equipo los incorpore.
+Se descompone el cierre en tareas de 4–8 horas por historia. Las horas corresponden a planificación, no a duración medida. Las asignaciones nominales distinguen el frente de trabajo de la aceptación del incremento. Los estados Done se limitan al resultado local descrito y no acreditan una publicación. La tabla es el registro local del cierre. No se dispone de una captura de un tablero público de Sprint 4; el tablero de Sprint 3 se conserva en su propia sección y no se presenta como evidencia de este sprint.
 
 **Sprint #: Sprint 4**
 
 | Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
-|---|---|---|---|---|---:|---|---|
+| --- | --- | --- | --- | --- | ---: | --- | --- |
 | US006 | Manage user access | S4-T01 | Set default language and preference | Configurar inglés inicial, códigos en-US/es-419 y conservación de la selección de idioma. | 4 | Reyes Limo, Sebastian Eduardo | Done |
-| US006 | Manage user access | S4-T02 | Verify access and language | Probar acceso local con cuentas separadas, títulos, mensajes y catálogos ES/EN. | 4 | Reyes Limo, Sebastian Eduardo | To Review |
+| US006 | Manage user access | S4-T02 | Verify access and language | Probar acceso local con cuentas separadas, títulos, mensajes y catálogos ES/EN. | 4 | Reyes Limo, Sebastian Eduardo | Done |
 | US020 | Provide vehicle report API | S4-T03 | Document API operations | Documentar verbo, ruta, parámetros y respuestas de las 29 operaciones y habilitar Swagger. | 6 | Reyes Limo, Sebastian Eduardo | Done |
 | US020 | Provide vehicle report API | S4-T04 | Verify API behavior | Ejecutar unitarias y pruebas HTTP de integración sobre PostgreSQL local desechable. | 6 | Reyes Limo, Sebastian Eduardo | Done |
 | T-ACL | Context integration | S4-T05 | Isolate subscription access in Vue | Traducir la cobertura publicada por Suscripciones al permiso de Flotas mediante un adaptador. | 4 | Reyes Limo, Sebastian Eduardo | Done |
 | T-ACL | Context integration | S4-T06 | Verify the context boundary | Probar denegación, actualización de cobertura y creación de flota con plan autorizado. | 4 | Reyes Limo, Sebastian Eduardo | Done |
-| T-UX | Responsive and accessibility | S4-T07 | Correct mobile overflow | Contener el desplazamiento horizontal de las tablas y revisar navegación móvil. | 4 | Reyes Limo, Sebastian Eduardo | Done |
-| T-UX | Responsive and accessibility | S4-T08 | Verify keyboard and UI language | Completar la revisión de foco, etiquetas y ES/EN; corregir el idioma de los datos del reporte y de su PDF. | 6 | Equipo | To Review |
+| TS-UX | Responsive and accessibility | S4-T07 | Correct mobile overflow | Contener el desplazamiento horizontal de las tablas y revisar navegación móvil. | 4 | Becerra Durand, Sebastian Uriel | Done |
+| TS-UX | Responsive and accessibility | S4-T08 | Verify keyboard and UI language | Revisar teclado y foco del paquete móvil y la feature ES/EN de Daniel; 13 pruebas y build de esa rama superados. | 6 | Palomino Murga, Daniel Stalin / Becerra Durand, Sebastian Uriel | Done |
 | T-VALID | User validation | S4-T09 | Complete validation sessions | Obtener entre 3 y 5 sesiones válidas por segmento sobre landing y Vue. | 8 | Equipo | To Do |
 | T-VALID | User validation | S4-T10 | Evaluate findings and improve | Completar Anexo D, vincular problemas con evidencias, severidad, corrección y nueva comprobación. | 8 | Equipo | To Do |
-| T-VIDEO | Product and team videos | S4-T11 | Prepare final video material | Preparar guion y fotografías de reuniones para la edición final, conservando testimonios auténticos. | 4 | Equipo | In Process |
-| T-VIDEO | Product and team videos | S4-T12 | Publish final videos | Publicar las versiones finales en Stream/YouTube e incrustarlas en landing con enlaces verificados. | 6 | Equipo | To Do |
-| T-DOC | Final report | S4-T13 | Integrate TB2 evidence | Incorporar Sprint 4, pruebas, reuniones, acceso local de demostración y datos verificados. | 6 | Reyes Limo, Sebastian Eduardo | In Process |
-| T-DOC | Final report | S4-T14 | Audit final deliverables | Revisar PDF, Outcome de los cinco miembros, presentación, Performance y exposición antes de cerrar. | 6 | Equipo | To Do |
-| T-EXT | Third-party service | S4-T15 | Research a free service | Investigar vPIC, comprobar consultas públicas y documentar cobertura y limitaciones. | 4 | Reyes Limo, Sebastian Eduardo | Done |
-| T-EXT | Third-party service | S4-T16 | Integrate approved external service | Incorporar el servicio que acuerde el equipo, con manejo de errores y pruebas, sin confundirlo con fuentes peruanas. | 8 | Equipo | To Do |
-| T-ARCH | Architecture alignment | S4-T17 | Review C4 and SPA | Corrección A14 delegada al integrante responsable, conservando el formato original. | 6 | Responsable de A14/A15 | To Do |
-| T-ARCH | Architecture alignment | S4-T18 | Review implementation alignment | Corrección A15 delegada: coherencia de fuentes, persistencia, componentes y comportamiento. | 6 | Responsable de A14/A15 | To Do |
-| T-DEPLOY | Final publication | S4-T19 | Prepare release evidence | Acordar versión de cierre y reunir hashes, pruebas y artefactos consistentes. | 4 | Equipo | To Do |
-| T-DEPLOY | Final publication | S4-T20 | Publish and verify final products | Integrar a main y desplegar únicamente después de aprobación; verificar el incremento público. | 6 | Equipo | To Do |
+| TS-VIDEO | Product and team videos | S4-T11 | Prepare final video material | Preparar guion y fotografías de reuniones para la edición final, conservando testimonios auténticos. | 4 | Payesa Torres, Harrison Hubert | In Process |
+| TS-VIDEO | Product and team videos | S4-T12 | Publish final videos | Publicar las versiones finales en Stream/YouTube e incrustarlas en landing con enlaces verificados. | 6 | Payesa Torres, Harrison Hubert | To Do |
+| TS-DOC | Final report | S4-T13 | Integrate TB2 evidence | Incorporar Sprint 4, pruebas, reuniones, acceso local de demostración y datos verificados. | 6 | Reyes Limo, Sebastian Eduardo | In Process |
+| TS-DOC | Final report | S4-T14 | Audit final deliverables | Revisar PDF, Outcome de los cinco miembros, presentación, Performance y exposición antes de cerrar. | 6 | Reyes Limo, Sebastian Eduardo | To Do |
+| TS-EXT | Third-party service | S4-T15 | Research a free service | Investigar vPIC, comprobar consultas públicas y documentar cobertura y limitaciones. | 4 | Reyes Limo, Sebastian Eduardo | Done |
+| TS-EXT | Third-party service | S4-T16 | Integrate approved external service | Integrar el catálogo vPIC mediante ACL; pruebas de contrato, errores y caché superadas. Merge frontend PR #1 y backend PR #2; no equivale a publicación. | 8 | Reyes Limo, Sebastian Eduardo | Done |
+| TS-ARCH | Architecture alignment | S4-T17 | Review C4 and SPA | Corrección A14 delegada al integrante responsable, conservando el formato original. | 6 | Palomino Murga, Daniel Stalin | To Do |
+| TS-ARCH | Architecture alignment | S4-T18 | Review implementation alignment | Corrección A15 delegada: coherencia de fuentes, persistencia, componentes y comportamiento. | 6 | Palomino Murga, Daniel Stalin | To Do |
+| TS-DEPLOY | Final publication | S4-T19 | Prepare release evidence | Acordar versión de cierre y reunir hashes, pruebas y artefactos consistentes. | 4 | Reyes Limo, Sebastian Eduardo | To Do |
+| TS-DEPLOY | Final publication | S4-T20 | Publish and verify final products | Integrar a main y desplegar únicamente después de aprobación; verificar el incremento público. | 6 | Reyes Limo, Sebastian Eduardo | To Do |
+| US009 | Import vehicles | S4-T21 | Validate CSV preview | Validar estructura, placas, duplicados y errores por registro antes de guardar; paquete local probado. | 4 | Gómez De La Torre Huertas, Rodrigo Fernando | Done |
+| US009 | Import vehicles | S4-T22 | Persist accepted CSV rows | Guardar solo filas aceptadas, detener fallos de sesión/red y presentar resumen de resultados. | 4 | Gómez De La Torre Huertas, Rodrigo Fernando | Done |
+| US015 | Download vehicle report | S4-T23 | Localize report data | Aplicar el idioma activo a las frases simuladas conocidas sin alterar fuentes externas. Feature publicada de Daniel. | 4 | Palomino Murga, Daniel Stalin | Done |
+| US015 | Download vehicle report | S4-T24 | Verify PDF language | Generar y comprobar PDF ES/EN; pruebas de la feature de Daniel superadas. | 4 | Palomino Murga, Daniel Stalin | Done |
+| US018 | Monitor vehicle changes | S4-T25 | Consume persistent history | Consultar el historial público del monitoreo de la cuenta y ordenar las revisiones. | 4 | Payesa Torres, Harrison Hubert | Done |
+| US018 | Monitor vehicle changes | S4-T26 | Verify monitoring states | Mostrar vacío, error, sin cambios y cambio detectado; paquete local con evidencia. | 4 | Payesa Torres, Harrison Hubert | Done |
 
-**Esfuerzo de planificación: 110 horas, 20 tareas.** La tabla no reemplaza la aprobación de capacidad ni el historial de un tablero.
+**Esfuerzo de planificación: 134 horas, 26 tareas; 118 horas corresponden a las 24 tareas fuera de validaciones.**
+
+**Paquetes funcionales del cierre:** US009 se concreta en la importación CSV de Rodrigo; US015 en los reportes ES/EN de Daniel; US018 en la consulta de historial de Harrison; TS-UX en las correcciones móviles de Becerra; TS-EXT en el catálogo y ACL de Reyes. Sus ramas feature se revisan hacia develop antes de publicar. La integración se acredita mediante los PR #2–#5 y el código final de develop, no por la existencia de los ZIP. La tabla no reemplaza la aprobación de capacidad ni el historial de un tablero.
 
 #### 5.2.4.4 Development Evidence for Sprint Review
 
-| Producto | Archivos locales | Cambio comprobable | Commit del incremento |
-|---|---|---|---|
-| Frontend | `src/i18n.js`, `locale-preferences.js`, `primevue-language.js`, `router.js` | Inglés inicial, preferencia ES/EN persistente, idioma de documento y títulos; etiquetas de componentes localizadas. | Sin commit; cambios locales. |
-| Frontend | `subscription-management/interfaces/fleet-access.query.js`, `subscription-entitlements.adapter.js`, `fleet-entitlements.js`, `fleet.store.js` | ACL entre Suscripciones y Flotas. Flotas consume un permiso y no interpreta estados de pago. | Sin commit; cambios locales. |
-| API | `Program.cs`, `Shared/OpenApiDocumentation.cs`, `docs/api-contract-examples.json` | Swagger y contrato con descripciones, autenticación y ejemplos por operación. | Sin commit; cambios locales. |
-| API | `tests/FleetProof.UnitTests`, `scripts/capture-api-contract.mjs`, `scripts/seed-local-demo.mjs` | Pruebas unitarias, captura reproducible de ejemplos y cuentas locales por segmento. | Sin commit; cambios locales. |
-| Informe | Capítulo V, Conclusiones y Anexos F/G/H | Registros de reuniones, pruebas, acceso local, fotografías y auditoría de GitHub. | Avance incorporado en develop; consultar el historial del repositorio. |
+El incremento integrado en develop incorpora el catálogo vPIC mediante ACL, idioma persistente, permisos de flota y documentación de API. Los PR #2–#5 integraron historial, CSV, accesibilidad y reportes ES/EN en develop. La base de catálogo corresponde al PR #1. Fechas del historial Git en UTC−5.
 
-El ACL de Vue utiliza la consulta pública de Suscripciones, que devuelve cobertura. El adaptador de Flotas traduce únicamente la cobertura explícita al permiso `canManageFleet`; una respuesta desconocida o no disponible no concede permiso. El control de seguridad permanece en la API, cuyo `SubscriptionEntitlementsAdapter` y `IFleetEntitlements` verifican nuevamente la elegibilidad y la cuenta. Los assemblers mantienen la separación entre DTO HTTP y entidades del frontend.
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `develop` | [3e4c5fc](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/3e4c5fc77d369454804bf9ebdb37d9a671af5397) | Merge pull request #1 from upc-pre-202620-1asi0730-8088-blip/feature/tb2/servicio-externo | feat: integrar catálogo de vehículos y base compartida TB2 | 2026-11-30 22:21 UTC−5 |
+| [fleetproof-platform](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-platform) | `develop` | [9b6bbe0](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-platform/commit/9b6bbe053a0f1afe1daefe616df78c6733d5caaf) | Merge pull request #2 from upc-pre-202620-1asi0730-8088-blip/feature/tb2/servicio-externo | feat: integrar catálogo vPIC mediante ACL | 2026-11-30 22:21 UTC−5 |
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/reportes-es-en` | [3d23278](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/3d23278df6dde192a22a62fb1bc96962ca50b809) | fix: mark missing report sources explicitly and hide their actions | Missing sources were flagged as simulated to hide their links, which mislabelled them and still allowed opening a case on absent data. Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> | 2026-12-01 10:49 UTC−5 |
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/reportes-es-en` | [2682fdb](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/2682fdb755be7618d38c23ff0e3afc14c593d10b) | fix: translate full demo vehicle summary in English reports | The store builds summaries as 'Placa X. Marca ..., modelo ..., año ....', which the previous plate-only pattern left untranslated. Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> | 2026-12-01 10:49 UTC−5 |
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/reportes-es-en` | [7d08321](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/7d08321a4236505d79c628fedeb08d9153bc4f38) | test: cover report localization, missing sources and PDF language | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> | 2026-12-01 10:49 UTC−5 |
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/reportes-es-en` | [6e4ede0](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/6e4ede0453f68c5d7761b62498505b0f669340f2) | feat: pass active locale to report detail and PDF download | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> | 2026-12-01 10:49 UTC−5 |
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/reportes-es-en` | [0384a46](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/0384a46b570d686aad7e2b7dc2bfc8df70420ce3) | feat: generate report PDF in the selected language | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> | 2026-12-01 10:49 UTC−5 |
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/reportes-es-en` | [6a49b37](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/6a49b37031dfe1cc6e2afc9488973385a6bfc17d) | feat: localize report findings and flag missing sources as unavailable | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> | 2026-12-01 10:49 UTC−5 |
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/reportes-es-en` | [f21ccee](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/f21ccee7498920ee4d570ff93e48888325a50baa) | feat: add bilingual report copy and known demo translations | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> | 2026-12-01 10:49 UTC−5 |
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/responsive-accesibilidad` | [782b9b5](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/782b9b552f61725ce3afd81dbc373c8a3f7a7070) | feat(accessibility): improve dashboard labels and responsive layout | Sin cuerpo adicional. | 2026-12-01 17:58 UTC−5 |
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/responsive-accesibilidad` | [f0d7411](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/f0d7411290b3d11fc7c7f5f7b434de660c1e3afb) | feat(accessibility): improve mobile keyboard navigation | Sin cuerpo adicional. | 2026-12-01 17:58 UTC−5 |
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/historial-monitoring` | [f826cc4](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/f826cc4a94daa561f6e5e182ff288f56d4714955) | fix(monitoring): keep check history table inside the dialog on small screens | Sin cuerpo adicional. | 2026-12-01 17:40 UTC−5 |
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/importacion-csv` | [be5eb7b](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/be5eb7b514b3cf6c683700a059b3f48531bdbf8c) | feat(tests): add vehicle-csv.test | Sin cuerpo adicional. | 2026-12-01 16:10 UTC−5 |
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/historial-monitoring` | [6815585](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/6815585b41f28732a0ad2dc1757c3e4ad7c8cac1) | feat(monitoring): open check history from each monitoring row | Sin cuerpo adicional. | 2026-12-01 16:10 UTC−5 |
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/historial-monitoring` | [384c9bb](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/384c9bbb5b229cea56d74bbf6467674db41f8e2e) | feat(monitoring): add check history dialog with loading, empty and error states | Sin cuerpo adicional. | 2026-12-01 16:10 UTC−5 |
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/historial-monitoring` | [2aeccb0](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/2aeccb0d7bc3db0fae3ab3b38afcfabce73c0732) | feat(monitoring): add check history api client | Sin cuerpo adicional. | 2026-12-01 16:10 UTC−5 |
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/historial-monitoring` | [ede888f](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/ede888f418d434ca9669f22a3f787a740ea7376b) | feat(monitoring): add check history domain model and tests | Sin cuerpo adicional. | 2026-12-01 16:09 UTC−5 |
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/importacion-csv` | [5ede3a8](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/5ede3a870faab24a34a285e5d912645fc0379ee9) | feat(presentation): add vehicle-list | Sin cuerpo adicional. | 2026-12-01 16:09 UTC−5 |
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/importacion-csv` | [c4667a4](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/c4667a4a835afe36932e2649507b9fc92480051a) | feat(presentation): add vehicle-csv-import | Sin cuerpo adicional. | 2026-12-01 16:08 UTC−5 |
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/importacion-csv` | [adf8895](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/adf88951450ca8f0e463468ba5830db9893400f3) | feat(infrastructure): add vehicle-csv | Sin cuerpo adicional. | 2026-12-01 16:06 UTC−5 |
 
+![Figura 5.2.4-DEV1. Historial de develop del frontend consultado el 01/12/2026.](assets/chapter-5/sprint-4/cierre-2026-12-01/frontend-commits-develop.jpg)
+
+Figura 5.2.4-DEV1. Historial de develop del frontend consultado el 01/12/2026.
+
+![Figura 5.2.4-DEV2. Feature de Daniel con la localización del reporte; su PR #5 se integró en develop; no equivale a despliegue.](assets/chapter-5/sprint-4/cierre-2026-12-01/daniel-feature-reportes.jpg)
+
+Figura 5.2.4-DEV2. Feature de Daniel con la localización del reporte; su PR #5 se integró en develop; no equivale a despliegue.
+
+El ACL de Flotas consume la cobertura publicada por Suscripciones. Una respuesta desconocida no concede permiso. El servidor vuelve a comprobar la cuenta y elegibilidad; el control del navegador no sustituye esa autorización. El catálogo vPIC traduce campos de un tercero a identificadores y nombres propios, con caché, tiempo límite y respuesta 503 cuando el proveedor no está disponible.
+
+
+**Corte integrado:** frontend develop `1eea823`; PR #2 (Harrison), #3 (Rodrigo), #4 (Becerra) y #5 (Daniel), además del PR #1 de Reyes. Las ramas actuales usan feature/sprint4/; los PR conservan en su historial el nombre anterior feature/tb2/ con el que se abrieron.
+
+![PR #2 integrado — Harrison: historial](assets/chapter-5/sprint-4/cierre-2026-12-01/frontend-pr-2-integrado.jpg)
+
+Figura 5.2.4-PR2. Harrison: historial; PR #2 integrado en develop.
+
+![PR #3 integrado — Rodrigo: CSV](assets/chapter-5/sprint-4/cierre-2026-12-01/frontend-pr-3-integrado.jpg)
+
+Figura 5.2.4-PR3. Rodrigo: CSV; PR #3 integrado en develop.
+
+![PR #4 integrado — Becerra: accesibilidad y responsive](assets/chapter-5/sprint-4/cierre-2026-12-01/frontend-pr-4-integrado.jpg)
+
+Figura 5.2.4-PR4. Becerra: accesibilidad y responsive; PR #4 integrado en develop.
+
+![PR #5 integrado — Daniel: reportes ES/EN](assets/chapter-5/sprint-4/cierre-2026-12-01/frontend-pr-5-integrado.jpg)
+
+Figura 5.2.4-PR5. Daniel: reportes ES/EN; PR #5 integrado en develop.
 #### 5.2.4.5 Execution Evidence for Sprint Review
 
 | Comprobación local | Resultado |
 |---|---|
-| Unitarias C# | 11 casos superados: plan correcto, pago/estado requeridos, aislamiento y traducción del ACL. |
-| Pruebas de frontend | 8 casos superados: cobertura del ACL, actualización, idioma inicial, persistencia, almacenamiento bloqueado y paridad de catálogos. |
+| Unitarias C# | 17 casos superados: elegibilidad, aislamiento y ACL; traducción, entradas inválidas, caché y fallos del proveedor vPIC. |
+| Pruebas de frontend | 19 casos superados en el código integrado en develop, incluida la prueba adicional de Daniel sobre el resumen de demostración. Las 13 pruebas de su feature fueron una comprobación previa y no se suman al total. |
 | Smoke relacional | Superado contra PostgreSQL 17 desechable: seis contextos, pagos simulados, reportes, casos, monitoreo/historial, aislamiento y ciclo de cuenta. |
 | Contrato HTTP | 29 operaciones con una respuesta exitosa capturada; 36 ejemplos HTTP incluyendo errores y revocación. Datos sintéticos; tokens y contraseñas retirados de la captura. |
 | Build | API compilada sin advertencias ni errores. Frontend compilado; conserva la advertencia de tamaño de un bundle superior a 500 kB. |
@@ -861,7 +971,7 @@ Figura 5.2.4-3. Vista móvil de la flota en español e inglés, a 390 × 844 px.
 
 ![Reporte local generado desde el formulario y pago de demostración](assets/chapter-5/sprint-4/webapp-local-desktop-report.jpg)
 
-Figura 5.2.4-4. Reporte generado para TB2-301. La prueba identificó textos de las fuentes en español al seleccionar inglés; la traducción de esos datos y del PDF sigue en revisión (S4-T08).
+Figura 5.2.4-4. Reporte generado para TB2-301. La prueba identificó textos de las fuentes en español al seleccionar inglés; la corrección ES/EN fue implementada y probada en la feature de Daniel (S4-T08). La captura conserva el estado previo para mostrar el problema corregido.
 
 La pantalla de acceso publicada en Netlify también se comprobó en escritorio y a 390 × 844 px. Esta revisión del acceso público no acredita los recorridos autenticados del incremento local ni su despliegue.
 
@@ -877,9 +987,44 @@ Figura 5.2.4-4b. Pantalla de inicio de sesión de la aplicación publicada en Ne
 
 
 
+
+**Catálogo externo comprobado en local.** GET makes devolvió 195 marcas y GET models con Honda devolvió 362 modelos. Se comprobó la reutilización de la fecha de recuperación en caché, 401 sin sesión y 400 ante marca inválida. El catálogo es de referencia: puede incluir varias clases de vehículos y no consulta multas, propietarios ni registros de placas peruanas.
+
+![Figura 5.2.4-E1. Catálogo vPIC consumido a través de la API FleetProof, en escritorio local.](assets/chapter-5/sprint-4/cierre-2026-12-01/sebastian-catalog-desktop.jpg)
+
+Figura 5.2.4-E1. Catálogo vPIC consumido a través de la API FleetProof, en escritorio local.
+
+![Figura 5.2.4-E2. Reporte de demostración en inglés, en el entorno local.](assets/chapter-5/sprint-4/cierre-2026-12-01/daniel-report-en.jpg)
+
+Figura 5.2.4-E2. Reporte de demostración en inglés, en el entorno local.
+
+![Figura 5.2.4-E3. El mismo flujo de reporte en español, en el entorno local.](assets/chapter-5/sprint-4/cierre-2026-12-01/daniel-report-es.jpg)
+
+Figura 5.2.4-E3. El mismo flujo de reporte en español, en el entorno local.
+
+![Figura 5.2.4-E4. Vista previa CSV local con filas válidas y rechazos por registro.](assets/chapter-5/sprint-4/cierre-2026-12-01/rodrigo-csv-preview.jpg)
+
+Figura 5.2.4-E4. Vista previa CSV local con filas válidas y rechazos por registro.
+
+![Figura 5.2.4-E5. Resultado local de importación: dos altas y tres rechazos.](assets/chapter-5/sprint-4/cierre-2026-12-01/rodrigo-csv-result.jpg)
+
+Figura 5.2.4-E5. Resultado local de importación: dos altas y tres rechazos.
+
+![Figura 5.2.4-E6. Historial local con resultado sin cambios y cambio detectado.](assets/chapter-5/sprint-4/cierre-2026-12-01/harrison-history-change.jpg)
+
+Figura 5.2.4-E6. Historial local con resultado sin cambios y cambio detectado.
+
+![Figura 5.2.4-E7. Dashboard local a 320 px, con navegación adaptable.](assets/chapter-5/sprint-4/cierre-2026-12-01/becerra-dashboard-320.jpg)
+
+Figura 5.2.4-E7. Dashboard local a 320 px, con navegación adaptable.
+
+
+Las capturas locales acreditan el comportamiento probado, no la integración de todos los aportes en develop ni su publicación en Netlify.
+
+**Video de navegación disponible:** [About the Product, 00:29–01:28](https://youtu.be/zLoyj8Rw4oA?t=29) muestra consulta individual, PDF, flotas y vistas desktop/móvil del corte Sprint 3. Se conserva como evidencia de ese incremento; no muestra el catálogo vPIC ni las correcciones añadidas posteriormente en Sprint 4.
 #### 5.2.4.6 Services Documentation Evidence for Sprint Review
 
-La interfaz Swagger local está en `http://127.0.0.1:5081/swagger/index.html`, con el documento `http://127.0.0.1:5081/openapi/v1.json`. Incluye resumen y descripción de las 29 operaciones y esquema de autenticación Bearer. Las 28 operaciones con cuerpo de respuesta tienen un ejemplo; DELETE account responde 204 sin cuerpo. Los ejemplos completos reproducibles están en `docs/api-contract-tb2.md` y `docs/api-contract-examples.json` del backend.
+La interfaz Swagger local está en `http://127.0.0.1:5081/swagger/index.html`, con el documento `http://127.0.0.1:5081/openapi/v1.json`. Incluye las 29 operaciones capturadas inicialmente y las dos consultas del catálogo añadidas al incremento. El código integrado anuncia 1.1.0; las capturas históricas de Swagger con 1.0.0 pertenecen al corte anterior. Incluye resumen y descripción de las 29 operaciones y esquema de autenticación Bearer. Las 28 operaciones con cuerpo de respuesta tienen un ejemplo; DELETE account responde 204 sin cuerpo. Los ejemplos completos reproducibles están en `docs/api-contract-tb2.md` y `docs/api-contract-examples.json` del backend.
 
 En la tabla, los ejemplos muestran campos principales de respuestas reales de prueba. Los identificadores se reemplazan por `<id>` para facilitar lectura; no son identificadores para reutilizar en producción. Las rutas con `{id}` requieren un UUID de recurso de la cuenta actual.
 
@@ -919,22 +1064,53 @@ Se comprobaron respuestas 400 para entrada inválida, 401 sin sesión o después
 
 ![Documentación interactiva de la API local](assets/chapter-5/sprint-4/api-swagger-local.jpg)
 
-Figura 5.2.4-5. Swagger UI local con autenticación Bearer y descripciones por operación. El encabezado muestra 1.0.0: debe alinearse con la versión del servicio antes de publicar.
+Figura 5.2.4-5. Swagger UI local con autenticación Bearer y descripciones por operación. El encabezado 1.0.0 corresponde al corte inicial. El incremento integrado en develop actualiza la versión de la documentación; la instancia pública aún conserva el contrato anterior.
 
+
+**Contrato del catálogo añadido en TB2.** Repositorio: [fleetproof-platform](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-platform), commits `5b51fc2` y `7b50497`. Ambas operaciones requieren Bearer.
+
+| Operación | Parámetros | Respuesta y explicación | Errores |
+|---|---|---|---|
+| `GET /api/v1/vehicle-catalog/makes` | Sin cuerpo. | 200: objeto con proveedor, fecha de recuperación y elementos con identificador y nombre; traduce el catálogo del tercero. | 401 sin sesión; 503 ante fallo del proveedor. |
+| `GET /api/v1/vehicle-catalog/models?make=Honda` | `make`: nombre de marca. Sin cuerpo. | 200: mismo contrato de proveedor/fecha/elementos para los modelos de la marca. No identifica vehículos por placa. | 400 marca inválida; 401 sin sesión; 503 ante fallo del proveedor. |
+
+La URL pública de [OpenAPI](https://fleetproof-platform.onrender.com/openapi/v1.json) respondió 200 el 01/12/2026, pero no contiene todavía estas rutas. La API publicada devuelve 404 para el catálogo y para Swagger UI; la prueba exitosa del contrato nuevo corresponde al entorno local. Los errores 401 y 400 citados arriba se comprobaron en ese entorno.
 #### 5.2.4.7 Software Deployment Evidence for Sprint Review
 
-El avance del informe y sus capturas se publican en develop. Las mejoras del frontend y de la API se probaron localmente y aún no se desplegaron en Netlify o Render. La base de pruebas está en Docker local, independiente de PostgreSQL de producción. Las URLs y evidencias públicas del Sprint 3 se conservan como su corte histórico; no se publicó una release nueva ni se modificó main.
+La comprobación del 01/12/2026 distingue disponibilidad pública de incorporación del incremento. No se realizó un despliegue durante esta revisión del informe.
 
-| Producto | Publicación vigente de referencia | Incremento local |
+| Producto | URL pública y resultado | Código / alcance comprobado |
 |---|---|---|
-| Landing | GitHub Pages, v3.0.0 | Conservada; no se modificó su diseño ni se incrustó un video final inexistente. |
-| Frontend | Netlify, v2.0.0 | Inglés inicial, ACL y revisión responsive en desarrollo local. |
-| Backend | Render, v1.1.0 | Swagger, ejemplos y pruebas, sin cambios de esquema de producción. |
-| Informe | `main` en `fc66844`; avance TB2 en `develop` | Documentación y capturas publicadas en develop; etiquetas públicas intactas. |
+| Landing Page | [GitHub Pages](https://upc-pre-202620-1asi0730-8088-blip.github.io/fleetproof-website/), HTTP 200. | Incluye About the Product y acceso a la app de Netlify. No incluye About the Team. |
+| Web Application | [Netlify](https://zesty-sorbet-f6d433.netlify.app/login), HTTP 200. | Inicio de sesión comprobado en escritorio y móvil. El bundle apunta a Render, no al mock; no incorpora la nueva vista de catálogo. |
+| Web Services | [Health](https://fleetproof-platform.onrender.com/api/v1/health), HTTP 200, respuesta `{"status":"ok"}`. [OpenAPI](https://fleetproof-platform.onrender.com/openapi/v1.json), HTTP 200. | Contrato público 1.0.0; `/swagger/index.html` y `/api/v1/vehicle-catalog/makes` responden 404. Backend develop en `9b6bbe0`; main en `34a2e70`. |
+| Informe | Revisión local v4.0.1. | Base develop `980b445`; main `fc66844`. El PDF de revisión no es una release publicada. |
+
+Las URLs públicas fueron abiertas desde Brave. Un health correcto comprueba disponibilidad de API/base, no los recorridos autenticados de los dos segmentos. Las cuentas del Anexo G siguen limitadas al entorno local.
+
+![Figura 5.2.4-P1. Landing pública accesible el 01/12/2026.](assets/chapter-5/sprint-4/cierre-2026-12-01/landing-publica.jpg)
+
+Figura 5.2.4-P1. Landing pública accesible el 01/12/2026.
+
+![Figura 5.2.4-P2. Acceso publicado de Netlify en escritorio.](assets/chapter-5/sprint-4/cierre-2026-12-01/webapp-publica-desktop.jpg)
+
+Figura 5.2.4-P2. Acceso publicado de Netlify en escritorio.
+
+![Figura 5.2.4-P3. Acceso publicado de Netlify a 390 × 844 px.](assets/chapter-5/sprint-4/cierre-2026-12-01/webapp-publica-mobile.jpg)
+
+Figura 5.2.4-P3. Acceso publicado de Netlify a 390 × 844 px.
+
+![Figura 5.2.4-P4. Respuesta del health público de Render.](assets/chapter-5/sprint-4/cierre-2026-12-01/render-health-publico.jpg)
+
+Figura 5.2.4-P4. Respuesta del health público de Render.
+
+![Figura 5.2.4-P5. Contrato OpenAPI de la API pública; mantiene la versión anterior al incremento.](assets/chapter-5/sprint-4/cierre-2026-12-01/render-openapi-publico.jpg)
+
+Figura 5.2.4-P5. Contrato OpenAPI de la API pública; mantiene la versión anterior al incremento.
 
 #### 5.2.4.8 Team Collaboration Insights during Sprint
 
-Las reuniones presenciales se documentan con sus fotografías en el Anexo F. El informe y las capturas se incorporan en develop. Las mejoras técnicas de la aplicación y la API siguen locales; las evidencias de trabajo de cada integrante se completarán con sus cambios y revisiones verificables.
+Las reuniones presenciales se documentan con sus fotografías en el Anexo F. El informe y las capturas se incorporan en develop. La base de idioma, permisos, catálogo y documentación ya está integrada en develop. Los cambios de historial, CSV, accesibilidad y reportes ES/EN también están integrados mediante los PR #2–#5. Se conserva la matriz L/C publicada por Rodrigo.
 
 | Repositorio | Rama consultada el 30/11/2026, antes de publicar este avance | Commits públicos |
 |---|---|---:|
@@ -954,14 +1130,24 @@ Se revisaron los cinco repositorios en la sesión de GitHub del Team Leader el 3
 |---|---|---|---|---|
 | Informe | develop | llegastian11: 29; Harrison1024: 21; sebasdev28: 16; DanielPM23: 16; rod670: 16. | 0 / 16 | v4.0.0 |
 | Frontend | main | rod670: 5; sebasdev28: 5; DanielPM23: 5; Harrison1024: 4; llegastian11: 4. | 0 / 0 | v2.0.0 |
-| Backend | main |rod670: 4; llegastian11: 2; DanielPM23: 1; Harrison1024: 1. | 0 / 1 | v1.1.0 |
+| Backend | main | llegastian11: 2; DanielPM23: 1; Harrison1024: 1. | 0 / 1 | v1.1.0 |
 | Landing | main | rod670: 5; DanielPM23: 4; Harrison1024: 4; sebasdev28: 3; llegastian11: 3. | 0 / 9 | v3.0.0 |
 | Mock API | feature/sprint2-mock-api | DanielPM23: 2. | 0 / 0 | Sin releases |
 
-El usuario `claude` figura como autor en el historial del mock y no corresponde a un sexto integrante. Las cifras son acumuladas: no se atribuyen íntegramente al Sprint 4. Tampoco se interpreta «Closed» como sinónimo de «Merged»; por ejemplo, el PR #8 del informe fue cerrado sin integrarse. El frontend y el mock no muestran PR: sus commits no acreditan por sí solos una revisión por pull request.
+El corte de Contributors del mock muestra DanielPM23; los autores del historial y los usuarios vinculados al gráfico no son necesariamente equivalentes. Las cifras son acumuladas: no se atribuyen íntegramente al Sprint 4. Tampoco se interpreta «Closed» como sinónimo de «Merged»; por ejemplo, el PR #8 del informe fue cerrado sin integrarse. El corte histórico no mostraba PR del frontend; el cierre añade los PR #1–#5. El mock conserva su registro histórico.
 
 El [PR #1 del backend](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-platform/pull/1), de Harrison1024, aparece integrado en develop con el commit `57652db`. La página no registra una revisión formal de GitHub («No reviews»). Las pruebas técnicas del historial se documentan por separado. En el informe, los PR #12–#16 figuran integrados; #13 conserva la planificación y los aportes anteriores del equipo.
 
+
+**Actualización al 01/12/2026.** El frontend PR #1 y backend PR #2 están integrados en develop. La rama `feature/sprint4/reportes-es-en` de Daniel contiene siete commits de la mejora de reportes y su PR #5 se integró en develop. No se registró una revisión formal de GitHub en esos dos PR de la base; el merge no equivale por sí mismo a una aprobación independiente. Las capturas nuevas están en el Anexo H.
+
+![Figura 5.2.4-C1. Merge del frontend hacia develop.](assets/chapter-5/sprint-4/cierre-2026-12-01/frontend-pr-1-integrado.jpg)
+
+Figura 5.2.4-C1. Merge del frontend hacia develop.
+
+![Figura 5.2.4-C2. Merge de la API hacia develop.](assets/chapter-5/sprint-4/cierre-2026-12-01/backend-pr-2-integrado.jpg)
+
+Figura 5.2.4-C2. Merge de la API hacia develop.
 ## 5.3 Validation Interviews
 
 Se registran las entrevistas de validación de AV2, separadas de las entrevistas de levantamiento del Capítulo II. Las dos sesiones se editaron en un único video consolidado, publicado en Microsoft Stream, en el que cada sesión aparece completa y precedida por una tarjeta de título con los datos de la persona, su segmento objetivo y la fecha de la entrevista.
