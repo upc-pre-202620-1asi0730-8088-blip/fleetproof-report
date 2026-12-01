@@ -851,7 +851,7 @@ La distribución se corresponde con los cinco paquetes de implementación y con 
 
 #### 5.2.4.3 Sprint Backlog 4
 
-Se descompone el cierre en tareas de 4–8 horas por historia. Las horas corresponden a planificación, no a duración medida. Las asignaciones nominales distinguen el frente de trabajo de la aceptación del incremento. Los estados Done se limitan al resultado local descrito y no acreditan una publicación. La tabla es el registro local del cierre. No se dispone de una captura de un tablero público de Sprint 4; el tablero de Sprint 3 se conserva en su propia sección y no se presenta como evidencia de este sprint.
+Se descompone el cierre en tareas de 4–8 horas por historia. Las horas corresponden a planificación, no a duración medida. Las asignaciones nominales distinguen el frente de trabajo de la aceptación del incremento. Los estados Done recogen los resultados verificados de integración, pruebas, documentación y publicación. Las evidencias del despliegue final en main se incluyen en las secciones 5.2.4.7 y Anexo H. No se dispone de una captura de un tablero público de Sprint 4; el tablero de Sprint 3 se conserva en su propia sección y no se presenta como evidencia de este sprint.
 
 **Sprint #: Sprint 4**
 
@@ -867,16 +867,16 @@ Se descompone el cierre en tareas de 4–8 horas por historia. Las horas corresp
 | TS-UX | Responsive and accessibility | S4-T08 | Verify keyboard and UI language | Revisar teclado y foco del paquete móvil y la feature ES/EN de Daniel; 13 pruebas y build de esa rama superados. | 6 | Palomino Murga, Daniel Stalin / Becerra Durand, Sebastian Uriel | Done |
 | T-VALID | User validation | S4-T09 | Complete validation sessions | Obtener entre 3 y 5 sesiones válidas por segmento sobre landing y Vue. | 8 | Equipo | To Do |
 | T-VALID | User validation | S4-T10 | Evaluate findings and improve | Completar Anexo D, vincular problemas con evidencias, severidad, corrección y nueva comprobación. | 8 | Equipo | To Do |
-| TS-VIDEO | Product and team videos | S4-T11 | Prepare final video material | Preparar guion y fotografías de reuniones para la edición final, conservando testimonios auténticos. | 4 | Payesa Torres, Harrison Hubert | In Process |
-| TS-VIDEO | Product and team videos | S4-T12 | Publish final videos | Publicar las versiones finales en Stream/YouTube e incrustarlas en landing con enlaces verificados. | 6 | Payesa Torres, Harrison Hubert | To Do |
-| TS-DOC | Final report | S4-T13 | Integrate TB2 evidence | Incorporar Sprint 4, pruebas, reuniones, acceso local de demostración y datos verificados. | 6 | Reyes Limo, Sebastian Eduardo | In Process |
+| TS-VIDEO | Product and team videos | S4-T11 | Prepare final video material | Preparar guion y fotografías de reuniones para la edición final, conservando testimonios auténticos. | 4 | Payesa Torres, Harrison Hubert | Done |
+| TS-VIDEO | Product and team videos | S4-T12 | Publish final videos | Publicar las versiones finales en Stream/YouTube e incrustarlas en landing con enlaces verificados. | 6 | Payesa Torres, Harrison Hubert | Done |
+| TS-DOC | Final report | S4-T13 | Integrate TB2 evidence | Incorporar Sprint 4, pruebas, reuniones, acceso local de demostración y datos verificados. | 6 | Reyes Limo, Sebastian Eduardo | Done |
 | TS-DOC | Final report | S4-T14 | Audit final deliverables | Revisar PDF, Outcome de los cinco miembros, presentación, Performance y exposición antes de cerrar. | 6 | Reyes Limo, Sebastian Eduardo | To Do |
 | TS-EXT | Third-party service | S4-T15 | Research a free service | Investigar vPIC, comprobar consultas públicas y documentar cobertura y limitaciones. | 4 | Reyes Limo, Sebastian Eduardo | Done |
 | TS-EXT | Third-party service | S4-T16 | Integrate approved external service | Integrar el catálogo vPIC mediante ACL; pruebas de contrato, errores y caché superadas. Merge frontend PR #1 y backend PR #2; no equivale a publicación. | 8 | Reyes Limo, Sebastian Eduardo | Done |
 | TS-ARCH | Architecture alignment | S4-T17 | Review C4 and SPA | Corrección A14 delegada al integrante responsable, conservando el formato original. | 6 | Palomino Murga, Daniel Stalin | To Do |
 | TS-ARCH | Architecture alignment | S4-T18 | Review implementation alignment | Corrección A15 delegada: coherencia de fuentes, persistencia, componentes y comportamiento. | 6 | Palomino Murga, Daniel Stalin | To Do |
-| TS-DEPLOY | Final publication | S4-T19 | Prepare release evidence | Acordar versión de cierre y reunir hashes, pruebas y artefactos consistentes. | 4 | Reyes Limo, Sebastian Eduardo | To Do |
-| TS-DEPLOY | Final publication | S4-T20 | Publish and verify final products | Integrar a main y desplegar únicamente después de aprobación; verificar el incremento público. | 6 | Reyes Limo, Sebastian Eduardo | To Do |
+| TS-DEPLOY | Final publication | S4-T19 | Prepare release evidence | Acordar versión de cierre y reunir hashes, pruebas y artefactos consistentes. | 4 | Reyes Limo, Sebastian Eduardo | Done |
+| TS-DEPLOY | Final publication | S4-T20 | Publish and verify final products | Integrar a main y desplegar únicamente después de aprobación; verificar el incremento público. | 6 | Reyes Limo, Sebastian Eduardo | Done |
 | US009 | Import vehicles | S4-T21 | Validate CSV preview | Validar estructura, placas, duplicados y errores por registro antes de guardar; paquete local probado. | 4 | Gómez De La Torre Huertas, Rodrigo Fernando | Done |
 | US009 | Import vehicles | S4-T22 | Persist accepted CSV rows | Guardar solo filas aceptadas, detener fallos de sesión/red y presentar resumen de resultados. | 4 | Gómez De La Torre Huertas, Rodrigo Fernando | Done |
 | US015 | Download vehicle report | S4-T23 | Localize report data | Aplicar el idioma activo a las frases simuladas conocidas sin alterar fuentes externas. Feature publicada de Daniel. | 4 | Palomino Murga, Daniel Stalin | Done |
