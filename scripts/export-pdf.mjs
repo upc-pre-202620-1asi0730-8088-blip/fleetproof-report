@@ -79,7 +79,7 @@ const temp = await fs.mkdtemp(path.join(os.tmpdir(), 'fleetproof-report-'));
 let browser;
 try {
   const documentPath = path.join(temp, 'report.html');
-  await fs.writeFile(documentPath, `<!doctype html><html lang="es"><meta charset="utf-8"><title>FleetProof — Informe TB2 — v4.0.1</title><style>${css}</style>${sections.join('')}<script src="${pathToFileURL(mermaid).href}"></script><script>mermaid.initialize({startOnLoad:false});window.renderDone=mermaid.run();</script></html>`);
+  await fs.writeFile(documentPath, `<!doctype html><html lang="es"><meta charset="utf-8"><title>FleetProof — Informe TB2 — v4.0.0</title><style>${css}</style>${sections.join('')}<script src="${pathToFileURL(mermaid).href}"></script><script>mermaid.initialize({startOnLoad:false});window.renderDone=mermaid.run();</script></html>`);
   browser = await chromium.launch({ channel: process.env.REPORT_CHROME_CHANNEL || 'chrome', headless: true });
   const page = await browser.newPage();
   await page.goto(pathToFileURL(documentPath).href, { waitUntil: 'load', timeout: 120000 });

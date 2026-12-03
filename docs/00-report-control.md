@@ -9,8 +9,7 @@
 | v1.0.0 | 2026-11-25 | BLIP | Normalización administrativa del número de versión del informe acumulado AV1, TB1 y AV2; sin cambios de contenido entre v1.0.0 y v4.0.0. |
 | v2.0.0 | 2026-11-25 | BLIP | Normalización administrativa del número de versión del informe acumulado AV1, TB1 y AV2; sin cambios de contenido entre v1.0.0 y v4.0.0. |
 | v3.0.0 | 2026-11-25 | BLIP | Normalización administrativa del número de versión del informe acumulado AV1, TB1 y AV2; sin cambios de contenido entre v1.0.0 y v4.0.0. |
-| v4.0.0 | 2026-11-25 | BLIP | Normalización administrativa del número de versión del informe acumulado AV1, TB1 y AV2; sin cambios de contenido entre v1.0.0 y v4.0.0. |
-| v4.0.1 | 2026-12-01 | Reyes Limo, Sebastian Eduardo | Revisión de TB2: actualización de evidencia Git/PR, contrato del catálogo, resultados técnicos, responsables, Student Outcome, formato y enlaces. Fuentes y PDF incorporados a main; sin crear una etiqueta release adicional. |
+| v4.0.0 | 2026-12-03 | BLIP | Versión final del informe TB2: consolida los capítulos, evidencias y correcciones documentales incorporadas por el equipo. |
 
 # Project Report Collaboration Insights
 
