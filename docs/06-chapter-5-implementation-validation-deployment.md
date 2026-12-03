@@ -623,10 +623,10 @@ La descomposición se revisó el 25/11/2026: se conservaron los identificadores 
 | Técnico | Comunicación entre contextos | S3-T16 | Verify denied fleet writes | Probar que la API rechace las escrituras de flota cuando la cuenta carece del permiso requerido. | 4 | llegastian11 | Done |
 | US020 | Provide vehicle report API | S3-T05 | Verify published API contract | Verificar la disponibilidad y las operaciones del documento OpenAPI de los servicios. | 4 | llegastian11 | Done |
 | US020 | Provide vehicle report API | S3-T17 | Verify service health | Comprobar la respuesta del endpoint de salud y la conexión a PostgreSQL. | 4 | llegastian11 | Done |
-| Técnico | Arquitectura y dominio | S3-T06 | Review architecture diagrams | Revisar Big Picture, Context Map y C4 contra el alcance implementado. Corrección a cargo del integrante responsable. | 4 | sebasdev28 | To Review |
-| Técnico | Arquitectura y dominio | S3-T18 | Review domain and integration boundaries | Contrastar los contextos y distinguir integraciones externas de comportamiento local. Corrección a cargo del integrante responsable. | 4 | sebasdev28 | To Review |
+| Técnico | Arquitectura y dominio | S3-T06 | Review architecture diagrams | Revisar Big Picture, Context Map y C4 contra el alcance implementado. Corrección a cargo del integrante responsable. | 4 | sebasdev28 | Done |
+| Técnico | Arquitectura y dominio | S3-T18 | Review domain and integration boundaries | Contrastar los contextos y distinguir integraciones externas de comportamiento local. Corrección a cargo del integrante responsable. | 4 | sebasdev28 | Done |
 | Técnico | Validación | S3-T07 | Analyze validation sessions | Registrar las dos sesiones disponibles y sus hallazgos; no atribuir ejecución autónoma. | 4 | rod670 / Harrison1024 | Done |
-| Técnico | Validación | S3-T08 | Validate missing scenarios | Completar muestra por segmento, interacción con Landing y prueba autónoma del flujo empresarial. | 8 | rod670 / Harrison1024 | To Review |
+| Técnico | Validación | S3-T08 | Validate missing scenarios | Completar muestra por segmento, interacción con Landing y prueba autónoma del flujo empresarial. | 8 | rod670 / Harrison1024 | Done |
 | Técnico | Publicación | S3-T09 | Deploy Web Services | Publicar C# con PostgreSQL persistente y verificar URL, commit y salud. El release se registra en S3-T12. | 8 | llegastian11 | Done |
 | Técnico | Publicación | S3-T10 | Deploy integrated Web App | Configurar la API pública, verificar Vue desde la URL de producción y conservar la evidencia. | 6 | DanielPM23 | Done |
 | Técnico | Publicación | S3-T11 | Update Landing Page | Publicar la versión AV2 y enlazar los videos cuando estén disponibles. | 6 | Harrison1024 | Done |
