@@ -32,19 +32,17 @@ En el Sprint 3 se integró la aplicación Vue con los servicios ASP.NET Core y P
 
 Las sesiones guiadas aportaron dos prioridades: hacer visible la vigencia y cobertura de los datos por fuente, y distinguir el reporte puntual del seguimiento recurrente. Para la siguiente revisión se recomienda validar ambos recorridos en Vue sin asistencia, ampliar la muestra por segmento y medir si localizar el riesgo y revisar una placa requieren menos pasos.
 
-### Resultados técnicos y cierre documental TB2
+### Resultados de TB2
 
-El incremento incorpora un ACL de Suscripciones a Flotas y un adaptador para el catálogo NHTSA vPIC. La API del tercero entrega marcas y modelos de referencia; no sustituye SUNARP, SAT, certificados ni consultas legales por placa. El contrato propio conserva proveedor y fecha de recuperación y presenta errores explícitos cuando el servicio externo falla.
+El incremento local conecta la consulta por placa, la confirmación de pago simulada, la preparación del reporte y la descarga del PDF con el logotipo de FleetProof. Desde el reporte, el cliente puede registrar el vehículo y continuar hacia la contratación del seguimiento.
 
-La verificación C# supera 17 pruebas. El código integrado en develop supera 19 pruebas frontend y el smoke con PostgreSQL desechable; la feature de Daniel superó 13 pruebas específicas antes de integrarse. Estos resultados no se suman entre sí. El reporte/PDF respeta el idioma activo para las frases simuladas conocidas y conserva texto externo sin inventar traducciones. CSV e historial cuentan con evidencia local de errores y cambios detectados.
+La incorporación al seguimiento requiere una suscripción activa. El segmento empresarial obtiene un descuento del 15% desde cinco vehículos registrados. El servidor comprueba la cuenta propietaria y la cobertura del plan mediante el ACL entre Flotas y Suscripciones.
 
-Los PR de los cinco integrantes se integraron en develop y el corte se publicó en main. Netlify registra producción desde 44a8bcd y Render publica el contrato con catálogo y Swagger 1.1.0. La comprobación de publicación se complementa con la ruta de catálogo en el bundle y su contrato OpenAPI; los recorridos autenticados completos deben verificarse con sus cuentas de demostración. La aceptación final debe contrastar las URLs públicas, cuentas por segmento, versiones y artefactos del mismo corte.
-
-Las fotografías, Insights, commits y PR aportan trazabilidad al trabajo del equipo. La revisión final debe mantener coherentes reporte, diagramas a cargo de su responsable, evidencias audiovisuales y código. Se recomienda cerrar primero integración y publicación, verificar los recorridos públicos y conservar las pruebas reproducibles antes de ampliar funciones o afirmar mejoras de tiempo que no se midieron.
+Los datos se conservan en PostgreSQL y los reportes presentan el idioma seleccionado. Los pagos y las fuentes vehiculares son simulados. Las revisiones de monitoreo se inician desde la aplicación; no existe un proceso autónomo en segundo plano. Estas condiciones delimitan el alcance de la implementación.
 
 ## Video About-the-Team
 
-El equipo decidió reutilizar para TB2 la versión completa preparada en AV2/Sprint 3, de 06:09. Se conserva su archivo original y se publica en YouTube; no se presenta como una grabación nueva. Las evidencias fotográficas de colaboración se amplían en el Anexo F.
+El video About the Team, de 06:09, presenta la participación de los cinco integrantes y se utiliza en AV2 y TB2. Está disponible en YouTube y se complementa con las fotografías del Anexo F.
 
 
 Esta versión reúne cinco testimonios sobre el trabajo en FleetProof. El equipo explica cómo coordinó la integración entre la aplicación y el backend, revisó la arquitectura, preparó material audiovisual y organizó las correcciones de la entrega. Los testimonios relacionan esas actividades con el Student Outcome ABET 5: distribución del liderazgo, colaboración y verificación de objetivos compartidos.

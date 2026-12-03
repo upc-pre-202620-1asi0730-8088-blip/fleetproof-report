@@ -80,7 +80,7 @@ Videos en YouTube: [Roxana en el consolidado, 00:04–04:13](https://youtu.be/Rl
 
 La coordinación comunicó un calendario presencial de miércoles, de 07:00 PM a 10:00 PM (UTC−5), previo a cada entrega. El cuadro organiza esas sesiones para la documentación; las fechas de commits y de grabación se identifican por sus propias fuentes. No se atribuye una fecha de captura a cada fotografía sin un registro que la relacione con la sesión.
 
-| Entrega | Fecha del calendario de coordinación | Horario | Modalidad | Frente de trabajo |
+| Entrega | Fecha de reunión | Horario | Modalidad | Frente de trabajo |
 |---|---|---|---|---|
 | AV1 | 2026-09-16 | 07:00 PM–10:00 PM | Presencial | Revisión del informe, landing y distribución de tareas. |
 | TB1 | 2026-10-07 | 07:00 PM–10:00 PM | Presencial | Integración de la Web Application y servicios de demostración. |
@@ -262,7 +262,7 @@ PR #4, Becerra: [ver integración en GitHub](https://github.com/upc-pre-202620-1
 
 PR #5, Daniel: [ver integración en GitHub](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/pull/5).
 
-### Corte de publicación en main — 01/12/2026
+### Evidencias de publicación — 01/12/2026
 
 Las capturas siguientes muestran Contributors y el historial de main de los cinco repositorios después de normalizar las ramas. Contributors es acumulado, excluye merges y puede actualizarse después que el historial. La fecha real del último commit se toma de GitHub, no de la fecha de captura.
 
@@ -314,4 +314,3 @@ Figura H-M5a. fleetproof-mock-platform: Contributors de main, captura del 01/12/
 
 Figura H-M5b. Historial de main; permite distinguir actividad reciente y acumulados.
 
-La landing conserva actividad del 14/11/2026 (17 días al corte), no un mes sin actualizar. El mock era el único repositorio con último cambio de octubre; se documentó su condición histórica y se normalizaron main/develop conservando sus commits. No se añadieron commits vacíos ni se atribuyó trabajo nuevo a entregas anteriores.
