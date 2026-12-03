@@ -28,21 +28,32 @@ function html(markdown, file) {
       token.text = '<div class="mermaid">' + escape(token.text) + '</div>';
     }
   });
-  return marked.parser(tokens).replace(/\b(src|href)=(["'])([^"']+)\2/g, (match, attr, quote, url) => {
+  const sectionId = path.basename(file, '.md');
+  const slug = text => text.toLowerCase().replace(/<[^>]*>/g, '').replace(/[^\p{L}\p{N}_\-\s]/gu, '').replace(/\s/g, '-');
+  const seenHeadings = new Map();
+  return marked.parser(tokens).replace(/<h([1-6])>([\s\S]*?)<\/h\1>/g, (match, level, text) => {
+    const base = slug(text); const occurrence = seenHeadings.get(base) || 0; seenHeadings.set(base, occurrence + 1);
+    return `<h${level} id="${sectionId}--${base}${occurrence ? '-' + occurrence : ''}">${text}</h${level}>`;
+  }).replace(/\b(src|href)=(["'])([^"']+)\2/g, (match, attr, quote, url) => {
     if (/^(?:[a-z]+:|#|\/\/)/i.test(url)) return match;
     const [target, fragment] = url.split('#', 2);
+    if (attr === 'href' && target.endsWith('.md')) {
+      const destination = path.basename(target, '.md');
+      return `${attr}=${quote}#${destination}${fragment ? '--' + fragment : ''}${quote}`;
+    }
+
     return `${attr}=${quote}${pathToFileURL(path.resolve(repo, path.dirname(file), target)).href}${fragment ? '#' + fragment : ''}${quote}`;
   });
 }
 
 const sections = [
   '<section class="cover">' + html(coverMatch[1], 'README.md') + '</section>',
-  '<section data-file="00-report-control">' + html(await read('docs/00-report-control.md'), 'docs/00-report-control.md') + '</section>',
+  '<section id="00-report-control" data-file="00-report-control">' + html(await read('docs/00-report-control.md'), 'docs/00-report-control.md') + '</section>',
   '<section class="toc">' + html(readme.slice(coverMatch.index + coverMatch[0].length).replace(/^\s*---\s*/, ''), 'README.md') + '</section>',
 ];
 for (const name of files.filter(name => !name.startsWith('00-'))) {
   const file = 'docs/' + name;
-  sections.push('<section data-file="' + name.replace(/\.md$/, '') + '">' + html(await read(file), file) + '</section>');
+  sections.push('<section id="' + name.replace(/\.md$/, '') + '" data-file="' + name.replace(/\.md$/, '') + '">' + html(await read(file), file) + '</section>');
 }
 
 const css = `
@@ -94,7 +105,7 @@ try {
       const seen = {};
       for(const h of current.querySelectorAll('h1,h2,h3,h4,h5,h6')) {
         const base = slug(h.textContent), count = seen[base] || 0; seen[base] = count + 1;
-        if(!h.id) h.id=f+'--'+base+(count ? '-'+count : '');
+        h.id=f+'--'+base+(count ? '-'+count : '');
       }
     }
     for(const l of document.querySelectorAll('a[href^="file:"]')){
@@ -106,6 +117,7 @@ try {
         l.setAttribute('href','https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-report/blob/develop/docs/'+f+'.md');
       }
     }
+    for (const link of document.querySelectorAll('a[href^="#"]')) link.setAttribute('href', decodeURIComponent(link.getAttribute('href')));
     // Keep short labels and their following diagram on the same page.
     for (const paragraph of document.querySelectorAll('section[data-file] p')) {
       if (paragraph.children.length !== 1 || paragraph.firstElementChild?.tagName !== 'IMG') continue;

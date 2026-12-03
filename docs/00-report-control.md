@@ -26,23 +26,22 @@ El equipo BLIP elabora el informe en Markdown usando GitHub como sistema de cont
 | Entrega | Evidencia requerida | Estado |
 |---|---|---|
 | AV1 | Organización del informe, capítulos iniciales y aportes por integrante. | Historial de septiembre y seis PR integrados; la exposición AV1 se referencia en el Anexo A y no se presenta como About-the-Team. |
-| TB1 | Desarrollo de la aplicación y revisión de artefactos del Sprint 2. | Capítulo V, Sprint 2, y commits de octubre de los cinco integrantes; Student Outcome TB1 recuperado de `fae26fb`. |
+| TB1 | Desarrollo de la aplicación y revisión de artefactos del Sprint 2. | Capítulo V, Sprint 2, y commits de octubre de los cinco integrantes; Student Outcome TB1 en la sección correspondiente. |
 | AV2 | Evidencias ampliadas de colaboración, validación y mejoras. | PR #10 y #12 de evidencia audiovisual; PR #14 de arquitectura. PR #13, #15 y #16 integrados en develop durante la revisión del 25/11/2026, preservando los cambios de Rodrigo y el Student Outcome acumulado. |
-| TB2 | Catálogo externo con ACL, pruebas, idioma, revisión de documentación y evidencia del cierre. | Backend PR #2 y frontend PR #1 integrados en develop; PR #2–#5 del frontend integrados, con contribuciones de los cuatro integrantes. Las evidencias de publicación distinguen el incremento integrado del servicio público. |
+| TB2 | Reportes, control de suscripciones, pruebas, idiomas y evidencias de implementación. | Backend PR #2 y frontend PR #1 integrados en develop; PR #2–#5 del frontend integrados, con contribuciones de los cuatro integrantes. Las evidencias de publicación distinguen el incremento integrado del servicio público. |
 
-El avance de TB2 se registra en 5.2.4. Las capturas de estadísticas se tomaron antes de publicar este avance del informe; las mejoras técnicas de frontend y API descritas como locales todavía no están desplegadas.
 
 ## Analíticos de GitHub del informe
 
 ![Analíticos de colaboración del repositorio del informe](assets/chapter-5/sprint-3/analiticos-report-contributors.png)
 
-Captura histórica del repositorio `fleetproof-report`, rama `develop`, con el período del 10 de octubre al 14 de noviembre de 2026. Esta evidencia corresponde al corte registrado para AV2; no representa los commits de corrección posteriores a la evaluación.
+Captura histórica del repositorio `fleetproof-report`, rama `develop`, con el período del 10 de octubre al 14 de noviembre de 2026. Esta evidencia corresponde a AV2.
 
-## Analíticos acumulados y correcciones
+## Analíticos al 25/11/2026
 
 ![Contributors de GitHub del informe](assets/chapter-5/sprint-3/github-report-contributors-2026-11-25.jpg)
 
-Captura nativa realizada el 25/11/2026 en [GitHub Contributors](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-report/graphs/contributors), rama `develop`, período visible del 22 de agosto al 21 de noviembre de 2026, excluyendo commits de fusión. GitHub muestra Harrison1024 (20), sebasdev28 (16), llegastian11 (16), DanielPM23 (16) y rod670 (15). Es un corte acumulado calculado por GitHub; no atribuye los commits de las correcciones de hoy a las entregas anteriores.
+Captura nativa realizada el 25/11/2026 en [GitHub Contributors](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-report/graphs/contributors), rama `develop`, período visible del 22 de agosto al 21 de noviembre de 2026, excluyendo commits de fusión. GitHub muestra Harrison1024 (20), sebasdev28 (16), llegastian11 (16), DanielPM23 (16) y rod670 (15).
 
 ## Estadísticas de GitHub al 30/11/2026
 
@@ -85,8 +84,7 @@ Figura CI-2. PR #2 de la API integrado en develop, con el catálogo y las prueba
 
 Los gráficos de Contributors se conservan como estadísticas acumuladas. El Anexo H añade las capturas del 01/12/2026; las tablas de commits y los PR identifican el trabajo concreto del incremento.
 
-**Cierre de integración del 01/12/2026:** Harrison PR #2 (`295e299`), Rodrigo PR #3 (`dd5018b`), Becerra PR #4 (`6fa20c3`) y Daniel PR #5 (`1eea823`) están integrados en develop. El código conjunto supera 19 pruebas y build. Las ramas actuales utilizan `feature/sprint4/`; el historial de los PR conserva su nombre original.
 
 ## Publicación de main y actividad de repositorios
 
-El corte del 01/12/2026 incorpora los aportes de los cinco integrantes en main. API PR #3, frontend PR #6 e informe PR #19 publican los respectivos develop. Contributors y commits actuales se incluyen para los cinco repositorios en el Anexo H. La landing ya estaba sincronizada y el mock se documenta como histórico, conservando sus contribuciones originales.
+La publicación del 01/12/2026 incorpora los aportes de los cinco integrantes en main. API PR #3, frontend PR #6 e informe PR #19 publican los respectivos develop. Contributors y commits actuales se incluyen para los cinco repositorios en el Anexo H. La landing ya estaba sincronizada y el mock se documenta como histórico, conservando sus contribuciones originales.
