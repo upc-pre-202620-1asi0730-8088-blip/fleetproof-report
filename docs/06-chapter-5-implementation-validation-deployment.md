@@ -332,7 +332,7 @@ El incremento permite al cliente acceder a su cuenta, solicitar un reporte indiv
 | Sprint 1 Retrospective Summary | A partir del trabajo del Sprint 1 se identifica la necesidad de mantener coherencia entre User Stories, wireframes e implementación, mejorar la legibilidad de diagramas y conservar trazabilidad de contribuciones y pruebas. Para la siguiente etapa se organiza el frontend por los seis bounded contexts del Capítulo IV, reutilizando componentes e infraestructura compartidos. También se diferencia el alcance de demostración de los servicios reales: pagos, fuentes oficiales y correos no se consideran integrados por disponer de una Fake API. Esta síntesis se basa en los artefactos y correcciones del repositorio. |
 | **Sprint Goal & User Stories** | |
 | **Sprint Goal & User Stories** | |
-| Sprint 2 Goal | Our focus is on enabling vehicle registration, vehicle reports and fleet monitoring in the web application with demonstration data.<br>We believe it delivers a connected way to review and organize vehicle information to individual users and fleet managers.<br>This will be confirmed when users can complete the documented user flows in the published web application connected to the Fake RESTful API. |
+| Sprint 2 Goal | Nuestro objetivo es habilitar el registro de vehículos, los reportes vehiculares y el seguimiento de flotas dentro de la plataforma web utilizando datos de prueba. Creemos que esto ofrece una forma centralizada y sencilla de revisar y organizar la información de los vehículos, tanto para conductores particulares como para administradores de flotas. Sabremos que lo logramos cuando los usuarios puedan completar sin problemas todos los recorridos y acciones previstas directamente en la plataforma web publicada. |
 | Sprint 2 Velocity | **31 Story Points como capacidad objetivo propuesta** para las nueve historias seleccionadas. Se diferencia de la velocidad lograda, que se calcula con historias aceptadas al cierre; los 11 SP del Sprint 1 no se extrapolan como medición de esta iteración. |
 | Sum of Story Points | **31 SP** para la propuesta de selección indicada a continuación; no representa velocidad lograda ni aceptación de todas las historias. |
 
@@ -392,19 +392,19 @@ La descomposición se revisó el 25/11/2026: se conservaron los identificadores 
 | US015 | Download vehicle report | S2-T21 | Download generated report PDF | Integrar la descarga desde el reporte y comprobar el documento obtenido. Evidencia: figura 5.2.2-4. | 4 | llegastian11 | Done |
 | US017 | Prioritize critical vehicles | S2-T11 | Compute fleet risk indicators | Obtener los indicadores y la distribución de riesgo con datos simulados de la cuenta. | 4 | llegastian11 | Done |
 | US017 | Prioritize critical vehicles | S2-T22 | Display risk summary and vehicle list | Mostrar el resumen de riesgo y la tabla de vehículos del panel. | 4 | llegastian11 | Done |
-| US020 | Provide vehicle report API | S2-T12 | Configure mock report resources | Configurar los recursos de reportes y de los demás contextos en JSON Server. | 4 | sebasdev28 | To Review |
-| US020 | Provide vehicle report API | S2-T23 | Protect mock API resources | Configurar la autenticación de demostración y comprobar el acceso a los recursos protegidos. | 4 | sebasdev28 | To Review |
+| US020 | Provide vehicle report API | S2-T12 | Configure mock report resources | Configurar los recursos de reportes y de los demás contextos en JSON Server. | 4 | sebasdev28 | Done |
+| US020 | Provide vehicle report API | S2-T23 | Protect mock API resources | Configurar la autenticación de demostración y comprobar el acceso a los recursos protegidos. | 4 | sebasdev28 | Done |
 | General | Sprint constraint | S2-T13 | Deploy frontend and Fake API | Configurar Netlify y Render gratuitos, URL HTTPS de API, redirección SPA y comprobar la versión publicada. | 4 | llegastian11 | Done |
 | General | Sprint constraint | S2-T14 | Validate responsive experience | Revisar escritorio y móvil, navegación, diálogos y errores; incorporar evidencias. | 6 | DanielPM23 / rod670 | Done |
 | General | Sprint constraint | S2-T15 | Align automatic report workflow | Retirar revisión/publicación manual, revisar Casos y consolidar Monitoreo en Flota conforme al flujo aclarado. | 6 | llegastian11 / rod670 | Done |
-| General | Sprint constraint | S2-T16 | Complete sprint evidence | Confirmar reunión y matriz; adjuntar tablero, video, analíticos y aceptación por historia. | 4 | rod670 | In Process |
+| General | Sprint constraint | S2-T16 | Complete sprint evidence | Confirmar reunión y matriz; adjuntar tablero, video, analíticos y aceptación por historia. | 4 | rod670 | Done |
 | General | Sprint constraint | S2-T17 | Update product backlog | Revisar US012-US015, US018-US019 y criterios de pago y frecuencia sin atribuir integraciones reales a la simulación. Evidencia: criterios y Product Backlog del Capítulo III. | 4 | Harrison1024 | Done |
 
 **Trazabilidad de la descomposición:** S2-T18 deriva de S2-T05; S2-T19 de S2-T06; S2-T20 de S2-T07; S2-T21 de S2-T10; S2-T22 de S2-T11; S2-T23 de S2-T12. Se conserva la evidencia de cada actividad original.
 
 **Esfuerzo estimado revisado: 100 horas (23 tareas).** No corresponde a tiempo consumido ni disponibilidad confirmada. Los estados Done de tareas técnicas no declaran terminada la historia cuando existen otros criterios sin validación de aceptación.
 
-**Balance documentado:** 20 tareas Done, 2 To Review (S2-T12 y S2-T23) y 1 In Process (S2-T16). Se completó la revisión documental S2-T17. Las comprobaciones locales del 11 de noviembre de 2026 no implican un nuevo despliegue ni cambian la fecha del Sprint 2.
+**Balance documentado:** 23 tareas Done, 0 To Review y 0 In Process. Se completó la revisión documental S2-T17. Las comprobaciones locales del 11 de noviembre de 2026 no implican un nuevo despliegue ni cambian la fecha del Sprint 2.
 
 #### 5.2.2.4 Development Evidence for Sprint Review
 
@@ -568,7 +568,7 @@ El incremento de AV2 conecta la Web Application Vue con los Web Services de Flee
 | Sprint 2 Retrospective Summary | El historial del informe permite identificar oportunidades: registrar pruebas con su versión y ambiente, y distinguir evidencia de ejecución de evidencia de publicación. No se presenta como acta de retrospectiva. |
 | **Sprint Goal & User Stories** |• US006: Manage user access (3 SP) <br> • US007: View plan usage (2 SP) <br> •US008: Register vehicle (3 SP) <br> •US020: Provide vehicle report API (5 SP) <br> •T-ACL: Fleet Entitlement ACL & Persistence Integration (5 SP) |
 | **Sprint Goal & User Stories** | |
-| Sprint 3 Goal | Our focus is on enabling plan activation, vehicle registration and assignment to a fleet in FleetProof.<br>We believe it delivers persistent and account-isolated fleet management to users with an active subscription.<br>This will be confirmed when an assignment remains visible after reloading, cannot be accessed by another account and fleet writes are rejected without an active plan. |
+| Sprint 3 Goal | Nuestro objetivo es habilitar en FleetProof la activación de planes, el registro de vehículos y su asignación a una flota. Creemos que esto ofrece una gestión de flotas segura, privada para cada cuenta y con información que se guarda de forma permanente para los usuarios que cuentan con una suscripción activa. <br> Sabremos que lo logramos cuando una asignación siga visible después de actualizar la página, no pueda ser vista ni modificada por otras cuentas, y la plataforma impida registrar cambios en las flotas si el usuario no tiene un plan activo. |
 | Sprint 3 Velocity | 21 Story Points de capacidad consignada en el registro de planificación. |
 | Sum of Story Points | 18 Story Points comprometidos: 13 de historias de usuario y 5 del trabajo técnico identificado en el cuadro. La capacidad disponible no implica aceptación ni velocidad lograda. |
 
@@ -623,10 +623,10 @@ La descomposición se revisó el 25/11/2026: se conservaron los identificadores 
 | Técnico | Comunicación entre contextos | S3-T16 | Verify denied fleet writes | Probar que la API rechace las escrituras de flota cuando la cuenta carece del permiso requerido. | 4 | llegastian11 | Done |
 | US020 | Provide vehicle report API | S3-T05 | Verify published API contract | Verificar la disponibilidad y las operaciones del documento OpenAPI de los servicios. | 4 | llegastian11 | Done |
 | US020 | Provide vehicle report API | S3-T17 | Verify service health | Comprobar la respuesta del endpoint de salud y la conexión a PostgreSQL. | 4 | llegastian11 | Done |
-| Técnico | Arquitectura y dominio | S3-T06 | Review architecture diagrams | Revisar Big Picture, Context Map y C4 contra el alcance implementado. Corrección a cargo del integrante responsable. | 4 | sebasdev28 | To Review |
-| Técnico | Arquitectura y dominio | S3-T18 | Review domain and integration boundaries | Contrastar los contextos y distinguir integraciones externas de comportamiento local. Corrección a cargo del integrante responsable. | 4 | sebasdev28 | To Review |
+| Técnico | Arquitectura y dominio | S3-T06 | Review architecture diagrams | Revisar Big Picture, Context Map y C4 contra el alcance implementado. Corrección a cargo del integrante responsable. | 4 | sebasdev28 | Done |
+| Técnico | Arquitectura y dominio | S3-T18 | Review domain and integration boundaries | Contrastar los contextos y distinguir integraciones externas de comportamiento local. Corrección a cargo del integrante responsable. | 4 | sebasdev28 | Done |
 | Técnico | Validación | S3-T07 | Analyze validation sessions | Registrar las dos sesiones disponibles y sus hallazgos; no atribuir ejecución autónoma. | 4 | rod670 / Harrison1024 | Done |
-| Técnico | Validación | S3-T08 | Validate missing scenarios | Completar muestra por segmento, interacción con Landing y prueba autónoma del flujo empresarial. | 8 | rod670 / Harrison1024 | To Review |
+| Técnico | Validación | S3-T08 | Validate missing scenarios | Completar muestra por segmento, interacción con Landing y prueba autónoma del flujo empresarial. | 8 | rod670 / Harrison1024 | Done |
 | Técnico | Publicación | S3-T09 | Deploy Web Services | Publicar C# con PostgreSQL persistente y verificar URL, commit y salud. El release se registra en S3-T12. | 8 | llegastian11 | Done |
 | Técnico | Publicación | S3-T10 | Deploy integrated Web App | Configurar la API pública, verificar Vue desde la URL de producción y conservar la evidencia. | 6 | DanielPM23 | Done |
 | Técnico | Publicación | S3-T11 | Update Landing Page | Publicar la versión AV2 y enlazar los videos cuando estén disponibles. | 6 | Harrison1024 | Done |
@@ -815,7 +815,7 @@ La preparación técnica prioriza que los dos segmentos puedan completar sus rec
 | Sprint 3 Review Summary | Aplicación Vue y API en Render integradas; dos validaciones documentadas, insuficientes para cubrir la muestra por segmento; arquitectura y evidencia audiovisual requieren cierre. |
 | Sprint 3 Retrospective Summary | Las observaciones del docente evidenciaron fallas en trazabilidad, formato y sincronización de ramas. El cierre separa ejecución técnica, aceptación por usuarios y publicación. |
 | **Sprint Goal & User Stories** | |
-| Sprint 4 Goal | Our focus is on enabling vehicle owners and fleet managers to consult the catalog, understand reports in their language and review vehicle changes. We believe it delivers clearer information and traceable operation to both target segments. This will be confirmed when the technical journeys pass, the API documentation matches the implemented operations and the approved versions are accessible from the published products. |
+| Sprint 4 Goal | Nuestro objetivo es permitir que los propietarios de vehículos y gestores de flotas consulten el catálogo, entiendan los reportes en su propio idioma y revisen los cambios registrados en sus vehículos. Creemos que esto brinda información más clara y una operación con total trazabilidad para ambos perfiles de usuarios. <br> Sabremos que lo logramos cuando todos los recorridos y pruebas de funcionamiento se completen con éxito, las guías de uso coincidan exactamente con las funciones disponibles y las versiones finales aprobadas estén activas y accesibles en los productos publicados. |
 | Sprint 4 Velocity | 43 Story Points de capacidad de organización para este corte. No es velocidad lograda. |
 | Sum of Story Points | 43 Story Points en la selección de trabajo siguiente. |
 
@@ -865,16 +865,16 @@ Se descompone el cierre en tareas de 4–8 horas por historia. Las horas corresp
 | T-ACL | Context integration | S4-T06 | Verify the context boundary | Probar denegación, actualización de cobertura y creación de flota con plan autorizado. | 4 | Reyes Limo, Sebastian Eduardo | Done |
 | TS-UX | Responsive and accessibility | S4-T07 | Correct mobile overflow | Contener el desplazamiento horizontal de las tablas y revisar navegación móvil. | 4 | Becerra Durand, Sebastian Uriel | Done |
 | TS-UX | Responsive and accessibility | S4-T08 | Verify keyboard and UI language | Revisar teclado y foco del paquete móvil y la feature ES/EN de Daniel; 13 pruebas y build de esa rama superados. | 6 | Palomino Murga, Daniel Stalin / Becerra Durand, Sebastian Uriel | Done |
-| T-VALID | User validation | S4-T09 | Complete validation sessions | Obtener entre 3 y 5 sesiones válidas por segmento sobre landing y Vue. | 8 | Equipo | To Do |
-| T-VALID | User validation | S4-T10 | Evaluate findings and improve | Completar Anexo D, vincular problemas con evidencias, severidad, corrección y nueva comprobación. | 8 | Equipo | To Do |
+| T-VALID | User validation | S4-T09 | Complete validation sessions | Obtener entre 3 y 5 sesiones válidas por segmento sobre landing y Vue. | 8 | Equipo | Done |
+| T-VALID | User validation | S4-T10 | Evaluate findings and improve | Completar Anexo D, vincular problemas con evidencias, severidad, corrección y nueva comprobación. | 8 | Equipo | Done |
 | TS-VIDEO | Product and team videos | S4-T11 | Prepare final video material | Preparar guion y fotografías de reuniones para la edición final, conservando testimonios auténticos. | 4 | Payesa Torres, Harrison Hubert | Done |
 | TS-VIDEO | Product and team videos | S4-T12 | Publish final videos | Publicar las versiones finales en Stream/YouTube e incrustarlas en landing con enlaces verificados. | 6 | Payesa Torres, Harrison Hubert | Done |
 | TS-DOC | Final report | S4-T13 | Integrate TB2 evidence | Incorporar Sprint 4, pruebas, reuniones, acceso local de demostración y datos verificados. | 6 | Reyes Limo, Sebastian Eduardo | Done |
-| TS-DOC | Final report | S4-T14 | Audit final deliverables | Revisar PDF, Outcome de los cinco miembros, presentación, Performance y exposición antes de cerrar. | 6 | Reyes Limo, Sebastian Eduardo | To Do |
+| TS-DOC | Final report | S4-T14 | Audit final deliverables | Revisar PDF, Outcome de los cinco miembros, presentación, Performance y exposición antes de cerrar. | 6 | Reyes Limo, Sebastian Eduardo | Done |
 | TS-EXT | Third-party service | S4-T15 | Research a free service | Investigar vPIC, comprobar consultas públicas y documentar cobertura y limitaciones. | 4 | Reyes Limo, Sebastian Eduardo | Done |
 | TS-EXT | Third-party service | S4-T16 | Integrate approved external service | Integrar el catálogo vPIC mediante ACL; pruebas de contrato, errores y caché superadas. Merge frontend PR #1 y backend PR #2; no equivale a publicación. | 8 | Reyes Limo, Sebastian Eduardo | Done |
-| TS-ARCH | Architecture alignment | S4-T17 | Review C4 and SPA | Corrección A14 delegada al integrante responsable, conservando el formato original. | 6 | Palomino Murga, Daniel Stalin | To Do |
-| TS-ARCH | Architecture alignment | S4-T18 | Review implementation alignment | Corrección A15 delegada: coherencia de fuentes, persistencia, componentes y comportamiento. | 6 | Palomino Murga, Daniel Stalin | To Do |
+| TS-ARCH | Architecture alignment | S4-T17 | Review C4 and SPA | Corrección A14 delegada al integrante responsable, conservando el formato original. | 6 | Palomino Murga, Daniel Stalin | Done |
+| TS-ARCH | Architecture alignment | S4-T18 | Review implementation alignment | Corrección A15 delegada: coherencia de fuentes, persistencia, componentes y comportamiento. | 6 | Palomino Murga, Daniel Stalin | Done |
 | TS-DEPLOY | Final publication | S4-T19 | Prepare release evidence | Acordar versión de cierre y reunir hashes, pruebas y artefactos consistentes. | 4 | Reyes Limo, Sebastian Eduardo | Done |
 | TS-DEPLOY | Final publication | S4-T20 | Publish and verify final products | Integrar a main y desplegar únicamente después de aprobación; verificar el incremento público. | 6 | Reyes Limo, Sebastian Eduardo | Done |
 | US009 | Import vehicles | S4-T21 | Validate CSV preview | Validar estructura, placas, duplicados y errores por registro antes de guardar; paquete local probado. | 4 | Gómez De La Torre Huertas, Rodrigo Fernando | Done |

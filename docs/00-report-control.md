@@ -9,10 +9,7 @@
 | v1.0.0 | 2026-11-25 | BLIP | Normalización administrativa del número de versión del informe acumulado AV1, TB1 y AV2; sin cambios de contenido entre v1.0.0 y v4.0.0. |
 | v2.0.0 | 2026-11-25 | BLIP | Normalización administrativa del número de versión del informe acumulado AV1, TB1 y AV2; sin cambios de contenido entre v1.0.0 y v4.0.0. |
 | v3.0.0 | 2026-11-25 | BLIP | Normalización administrativa del número de versión del informe acumulado AV1, TB1 y AV2; sin cambios de contenido entre v1.0.0 y v4.0.0. |
-| v4.0.0 | 2026-11-25 | BLIP | Normalización administrativa del número de versión del informe acumulado AV1, TB1 y AV2; sin cambios de contenido entre v1.0.0 y v4.0.0. |
-| v4.0.1 | 2026-12-01 | Reyes Limo, Sebastian Eduardo | Revisión de TB2: actualización de evidencia Git/PR, contrato del catálogo, resultados técnicos, responsables, Student Outcome, formato y enlaces. Fuentes y PDF incorporados a main; sin crear una etiqueta release adicional. |
-
-**Corte TB2 — 01/12/2026:** v4.0.1 identifica esta revisión documental publicada en main. La última release etiquetada continúa en v4.0.0; integrar el documento a main no mueve esa etiqueta histórica.
+| v4.0.0 | 2026-12-03 | BLIP | Versión final del informe TB2: consolida los capítulos, evidencias y correcciones documentales incorporadas por el equipo. |
 
 # Project Report Collaboration Insights
 
@@ -30,8 +27,8 @@ El equipo BLIP elabora el informe en Markdown usando GitHub como sistema de cont
 |---|---|---|
 | AV1 | Organización del informe, capítulos iniciales y aportes por integrante. | Historial de septiembre y seis PR integrados; la exposición AV1 se referencia en el Anexo A y no se presenta como About-the-Team. |
 | TB1 | Desarrollo de la aplicación y revisión de artefactos del Sprint 2. | Capítulo V, Sprint 2, y commits de octubre de los cinco integrantes; Student Outcome TB1 recuperado de `fae26fb`. |
-| TB2 | Catálogo externo con ACL, pruebas, idioma, revisión de documentación y evidencia del cierre. | Backend PR #2 y frontend PR #1 integrados en develop; PR #2–#5 del frontend integrados, con contribuciones de los cuatro integrantes. Las evidencias de publicación distinguen el incremento integrado del servicio público. |
 | AV2 | Evidencias ampliadas de colaboración, validación y mejoras. | PR #10 y #12 de evidencia audiovisual; PR #14 de arquitectura. PR #13, #15 y #16 integrados en develop durante la revisión del 25/11/2026, preservando los cambios de Rodrigo y el Student Outcome acumulado. |
+| TB2 | Catálogo externo con ACL, pruebas, idioma, revisión de documentación y evidencia del cierre. | Backend PR #2 y frontend PR #1 integrados en develop; PR #2–#5 del frontend integrados, con contribuciones de los cuatro integrantes. Las evidencias de publicación distinguen el incremento integrado del servicio público. |
 
 El avance de TB2 se registra en 5.2.4. Las capturas de estadísticas se tomaron antes de publicar este avance del informe; las mejoras técnicas de frontend y API descritas como locales todavía no están desplegadas.
 
