@@ -282,7 +282,6 @@ Para esta entrega se consideran dos perfiles principales de análisis:
 
 Figura 2.X. User Persona de Cristhian Amaya.
 
-Fuente y enlace al artefacto: UXPressia. URL: [COMPLETAR].
 
 Cristhian evidencia la necesidad de contar con información vehicular confiable, trazable y fácil de explicar. Su trabajo depende de revisar datos antes de brindar recomendaciones, por lo que FleetProof debe permitir consultar un vehículo por placa, consolidar hallazgos relevantes y presentar un resumen comprensible para personas que no dominan términos técnicos del sector automotor.
 
@@ -292,7 +291,6 @@ Cristhian evidencia la necesidad de contar con información vehicular confiable,
 
 Figura 2.X. User Persona de Roxana Limo.
 
-Fuente y enlace al artefacto: UXPressia. URL: [COMPLETAR].
 
 Roxana evidencia una necesidad operativa vinculada a la gestión comercial de vehículos. Su principal dificultad es trabajar con información distribuida entre sedes, registros internos y consultas independientes. Para este perfil, FleetProof debe ofrecer una vista centralizada del estado del vehículo, evidencia de la fuente revisada, historial de consultas y soporte para decisiones comerciales con menor riesgo de información incompleta.
 
@@ -324,7 +322,6 @@ Los User Journey Maps representan la experiencia actual de cada perfil antes de 
 
 Figura 2.X. User Journey Map de Cristhian Amaya.
 
-Fuente y enlace al artefacto: UXPressia. URL: [COMPLETAR].
 
 El recorrido de Cristhian inicia cuando recibe consultas de usuarios interesados en conocer información de un vehículo. Luego busca datos en fuentes disponibles, interpreta hallazgos, comunica recomendaciones y mantiene relación con su comunidad. El punto más crítico aparece durante el análisis, debido a la dificultad para comprobar origen, fecha y confiabilidad de los datos. Esto justifica que FleetProof priorice trazabilidad, resumen entendible y soporte para generar evidencia antes de emitir recomendaciones.
 
@@ -334,7 +331,6 @@ El recorrido de Cristhian inicia cuando recibe consultas de usuarios interesados
 
 Figura 2.X. User Journey Map de Roxana Limo.
 
-Fuente y enlace al artefacto: UXPressia. URL: [COMPLETAR].
 
 El recorrido de Roxana inicia con la recepción de información de un vehículo disponible para venta o evaluación. Después coordina con distintas áreas, revisa documentos, valida posibles riesgos y utiliza los datos para preparar información comercial. El mayor dolor ocurre cuando la información se encuentra distribuida o incompleta, ya que puede retrasar decisiones y afectar la confianza del cliente. Esto sustenta funcionalidades vinculadas a historial del vehículo, registro de observaciones, seguimiento entre sedes y reportes verificables.
 
@@ -348,7 +344,6 @@ Los Empathy Maps complementan los User Personas al describir lo que cada usuario
 
 Figura 2.X. Empathy Map de Cristhian Amaya.
 
-Fuente y enlace al artefacto: UXPressia. URL: [COMPLETAR].
 
 Cristhian percibe que muchas personas compran vehículos usados sin información suficiente o sin capacidad para interpretar datos técnicos. Sus principales dolores son la información dispersa, el tiempo invertido en verificación y la ausencia de una herramienta centralizada para organizar consultas. Sus beneficios esperados se relacionan con reducir tiempo de revisión, brindar respuestas más rápidas y fortalecer la confianza de su comunidad mediante información verificable.
 
@@ -358,7 +353,6 @@ Cristhian percibe que muchas personas compran vehículos usados sin información
 
 Figura 2.X. Empathy Map de Roxana Limo.
 
-Fuente y enlace al artefacto: UXPressia. URL: [COMPLETAR].
 
 Roxana percibe que la confianza del cliente depende de la claridad y confiabilidad de la información entregada durante el proceso comercial. Sus principales dolores son la información distribuida entre fuentes, la dificultad para validar antecedentes con rapidez y la falta de seguimiento histórico. Sus beneficios esperados se relacionan con coordinación entre sedes, evidencia verificable, reducción de tiempos de validación y toma de decisiones comerciales con mayor seguridad.
 
@@ -374,7 +368,6 @@ Los mapas enviados deben tratarse como evidencia visual de trabajo del equipo. A
 
 Figura 2.X. As-is Scenario Map para responsables de flotas pequeñas y medianas.
 
-Fuente y enlace al artefacto: tablero elaborado por el equipo en Miro. URL: [COMPLETAR].
 
 Este mapa representa el recorrido de un responsable que recibe la necesidad de revisar documentación vehicular, busca información en diversas fuentes, verifica datos y documentos, gestiona problemas encontrados y toma decisiones operativas. El principal dolor identificado es la dispersión de información y el seguimiento manual de por atender, lo que sustenta funciones como checklist por fuente, dashboard de riesgo, registro de evidencia y casos de resolución.
 
@@ -384,7 +377,6 @@ Este mapa representa el recorrido de un responsable que recibe la necesidad de r
 
 Figura 2.X. As-is Scenario Map para propietarios o compradores particulares.
 
-Fuente y enlace al artefacto: tablero elaborado por el equipo en Miro. URL: [COMPLETAR].
 
 Este mapa muestra el proceso de una persona que identifica interés por un vehículo, busca información mediante la placa, evalúa los datos encontrados, decide si continúa con la compra y realiza seguimiento posterior. Los puntos de dolor principales se relacionan con incertidumbre, exceso de información disponible e interpretación de datos. Esto sustenta la necesidad de un reporte claro, riesgo explicable, PDF compartible y monitoreo básico posterior.
 
@@ -404,7 +396,7 @@ Este mapa describe el trabajo de un vendedor o equipo comercial que recibe infor
 
 Figura 2.X. As-is Scenario Map para asesor o generador de contenido automotor.
 
-Fuente y enlace al artefacto: tablero elaborado por el equipo en Miro. URL: [COMPLETAR].
+
 
 Este mapa representa a un actor que recibe consultas de usuarios, investiga información vehicular, analiza datos, comunica resultados y mantiene confianza con su comunidad. Debe utilizarse como actor complementario, no como segmento principal, salvo que el equipo decida ampliar formalmente el alcance. Su aporte principal para FleetProof es reforzar la importancia de comunicar resultados de manera clara, verificable y útil para la toma de decisiones.
 
