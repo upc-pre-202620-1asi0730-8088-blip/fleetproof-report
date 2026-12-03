@@ -794,7 +794,7 @@ Durante el Sprint 4 se trabaja en la versión final de FleetProof para TB2. Las 
 
 
 
-La preparación técnica prioriza que los dos segmentos puedan completar sus recorridos con información comprensible y permisos coherentes. El registro de las tres reuniones presenciales y sus horarios se encuentra en el Anexo F. La tabla siguiente distingue los datos de planificación que el equipo debe acordar de los resultados técnicos ya comprobados.
+La preparación técnica prioriza que los dos segmentos puedan completar sus recorridos con información comprensible y permisos coherentes. El registro de las cuatro reuniones presenciales y sus horarios se encuentra en el Anexo F.
 
 | Sprint # | Sprint 4 |
 |---|---|
