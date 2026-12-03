@@ -404,7 +404,7 @@ La descomposición se revisó el 25/11/2026: se conservaron los identificadores 
 
 **Esfuerzo estimado revisado: 100 horas (23 tareas).** No corresponde a tiempo consumido ni disponibilidad confirmada. Los estados Done de tareas técnicas no declaran terminada la historia cuando existen otros criterios sin validación de aceptación.
 
-**Balance documentado:** 20 tareas Done, 2 To Review (S2-T12 y S2-T23) y 1 In Process (S2-T16). Se completó la revisión documental S2-T17. Las comprobaciones locales del 11 de noviembre de 2026 no implican un nuevo despliegue ni cambian la fecha del Sprint 2.
+**Balance documentado:** 23 tareas Done, 0 To Review y 0 In Process. Se completó la revisión documental S2-T17. Las comprobaciones locales del 11 de noviembre de 2026 no implican un nuevo despliegue ni cambian la fecha del Sprint 2.
 
 #### 5.2.2.4 Development Evidence for Sprint Review
 
