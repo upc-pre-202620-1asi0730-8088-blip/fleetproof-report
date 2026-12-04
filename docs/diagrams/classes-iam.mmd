@@ -1,0 +1,16 @@
+classDiagram
+class Account {
+ +Guid Id
+ +string Username
+ +string NormalizedUsername
+ +string PasswordHash
+ +int SessionVersion
+}
+class AccountEndpoints {
++MapAccounts(RouteGroupBuilder)
+~CheckSession(HttpContext, RequestDelegate)
+-SignUp()
+-SignIn()
+}
+AccountEndpoints ..> Account : registra y autentica
+note for Account "PasswordHash nunca contiene contrasena en texto plano. SessionVersion permite invalidar sesiones."

@@ -1,0 +1,18 @@
+classDiagram
+class Vehicle {
+ +Guid Id
+ +Guid AccountId
+ +string Plate
+ +string Type
+ +string Site
+ +string Owner
+ +string Risk
+ +bool Monitored
+}
+class ReportVehicleRegistration
+class IReportVehicleRegistration {
+<<interface>>
++Register(Guid, string, string, string, string, CancellationToken) Task~Guid~
+}
+ReportVehicleRegistration ..|> IReportVehicleRegistration : implementa
+ReportVehicleRegistration ..> Vehicle : registra o reutiliza

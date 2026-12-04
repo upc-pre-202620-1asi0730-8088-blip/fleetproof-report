@@ -1,0 +1,13 @@
+C4Component
+ title FleetProof — Landing Page estatica
+ Container_Boundary(landing, "Landing HTML5 / CSS3 / JavaScript") {
+ Component(page, "index.html", "HTML5", "Beneficios, planes y videos")
+ Component(style, "css", "CSS3", "Estilos y adaptacion responsive")
+ Component(script, "js", "JavaScript", "Idioma, eventos y destino Web App")
+ }
+ Container_Ext(spa, "FleetProof SPA", "Vue", "Registro y acceso a servicios")
+ System_Ext(youtube, "YouTube", "Videos About the Team y Product")
+ Rel(page, style, "Carga estilos")
+ Rel(page, script, "Carga interacciones")
+ Rel(script, spa, "Redirige por URL")
+ Rel(page, youtube, "Embebe videos", "HTTPS")

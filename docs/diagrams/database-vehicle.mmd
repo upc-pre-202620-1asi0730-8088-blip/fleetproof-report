@@ -1,0 +1,19 @@
+erDiagram
+vehicles {
+ uuid id PK
+ uuid user_id FK
+ varchar plate "UQ compuesto con user_id"
+ varchar type
+ varchar site
+ varchar owner
+ varchar risk
+ boolean monitored
+}
+users {
+ uuid id PK
+ varchar username
+ varchar normalized_username UK
+ text password_hash
+ int session_version
+}
+users ||--o{ vehicles : posee

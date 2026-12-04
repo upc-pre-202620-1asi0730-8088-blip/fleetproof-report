@@ -534,73 +534,9 @@ Su incorporación contribuye a establecer una base visual para evaluar la clarid
 *Fuente: Elaboración propia del equipo FleetProof.*
 ### 4.4.2 Web Applications Wireflow Diagrams
 
-El siguiente wireflow presenta la navegación de la aplicación web de FleetProof para la gestión de flotas. Se muestran las conexiones entre el dashboard, el detalle de vehículos, la comparación de reportes y la creación de casos de regularización.
+El wireflow conecta las pantallas implementadas: cuenta nueva, consulta por placa, pago simulado, progreso del reporte y PDF. La incorporación al monitoreo exige una suscripción vigente; pagar una consulta no activa por sí mismo el seguimiento.
 
-```mermaid
-flowchart TD
-    classDef screen fill:#f8fafc,stroke:#334155,stroke-width:2px,color:#0f172a,stroke-dasharray: 0;
-    classDef modal fill:#ffffff,stroke:#2563eb,stroke-width:2px,stroke-dasharray: 4 4,color:#0f172a;
-    classDef action fill:#e0e7ff,stroke:#4338ca,stroke-width:1px,color:#1e1b4b;
-
-    subgraph SCREEN_1 ["Pantalla 1: Dashboard General de Flota"]
-        direction TB
-        S1_Header["[Header] Logo FleetProof | Nav: Dashboard, Flota, Reportes, Alertas | Perfil"]
-        S1_KPIs["[Cards KPI] Total: 47 | Críticos: 3 | En Observación: 8 | Alertas: 12"]
-        S1_Actions["[Botones de Acción] '+ Solicitar Revisión' | 'Importar CSV'"]
-        S1_Table["[DataTable] Placa | Tipo | Semáforo Riesgo | Analista | Acciones ('Ver Detalle')"]
-        S1_Header --- S1_KPIs --- S1_Actions --- S1_Table
-    end
-    class SCREEN_1 screen;
-
-    subgraph MODAL_1 ["Modal 1.1: Carga Masiva CSV"]
-        direction TB
-        M1_Title["[Título] Importar Unidades Vehiculares"]
-        M1_Dropzone["[Dropzone] Arrastra tu archivo .csv aquí (Max 25/100 unidades)"]
-        M1_Buttons["[Botones] 'Cancelar' | 'Validar y Cargar'"]
-        M1_Title --- M1_Dropzone --- M1_Buttons
-    end
-    class MODAL_1 modal;
-
-    subgraph SCREEN_2 ["Pantalla 2: Vista Detalle del Vehículo / Historial"]
-        direction TB
-        S2_Header["[Header] Placa: ABC-123 | Estado: CRÍTICO | Botón 'Volver a Dashboard'"]
-        S2_Summary["[Resumen] Marca, Modelo, VIN, Propietario, Último Snapshot"]
-        S2_Actions["[Botones] 'Generar Nuevo Reporte' | 'Crear Caso de Regularización'"]
-        S2_History["[Timeline] Historial de Reportes v1.0, v2.0 | Alertas Pendientes"]
-        S2_Header --- S2_Summary --- S2_Actions --- S2_History
-    end
-    class SCREEN_2 screen;
-
-    subgraph SCREEN_3 ["Pantalla 3: Comparación de Snapshots (Side-by-Side Diff)"]
-        direction TB
-        S3_Header["[Header] Comparativo Histórico: Snapshot Ago-2026 vs Sep-2026"]
-        S3_Cols["[Diff View] Columna Base vs Columna Actual (Resalta nuevas papeletas SAT)"]
-        S3_Footer["[Botones] 'Descargar Reporte PDF' | 'Asignar a Analista'"]
-        S3_Header --- S3_Cols --- S3_Footer
-    end
-    class SCREEN_3 screen;
-
-    subgraph MODAL_2 ["Modal 2.1: Crear Caso de Regularización"]
-        direction TB
-        M2_Title["[Título] Apertura de Caso de Subsanación"]
-        M2_Form["[Formulario] Motivo: Papeleta SAT | Asignar a: Operador J. Pérez"]
-        M2_Action["[Botones] 'Cancelar' | 'Asignar y Notificar'"]
-        M2_Title --- M2_Form --- M2_Action
-    end
-    class MODAL_2 modal;
-
-    %% Conexiones y transiciones de interacción (Wireflow)
-    S1_Actions -- "Clic en 'Importar CSV'" --> MODAL_1
-    MODAL_1 -- "Éxito: Archivo persistido" --> S1_Table
-    
-    S1_Table -- "Clic en fila / botón 'Ver Detalle'" --> SCREEN_2
-    
-    S2_Actions -- "Clic en 'Generar Nuevo Reporte'" --> SCREEN_3
-    S2_Actions -- "Clic en 'Crear Caso'" --> MODAL_2
-    
-    MODAL_2 -- "Confirmar asignación" --> S1_KPIs
-    S3_Footer -- "Clic en 'Volver'" --> SCREEN_2
-```
+![Wireflow de consulta, reporte y monitoreo](assets/diagrams-current/wireflow.png)
 
 
 ### 4.4.3 Web Applications Mock-ups
@@ -614,36 +550,12 @@ Los siguientes mock-ups presentan el diseño visual de la aplicación web de Fle
 
 ### 4.4.4 Web Applications User Flow Diagrams
 
-El siguiente diagrama de flujo representa el proceso de importación masiva de vehículos en FleetProof. Se detallan las acciones del usuario y las validaciones del sistema, considerando el formato del archivo CSV, la verificación de placas y los límites del plan contratado, hasta completar el registro de la flota.
+El flujo de consulta conserva el identificador de la solicitud para recuperar su estado después de recargar. Los dos pagos representan operaciones distintas: consulta individual y suscripción de monitoreo. Para empresas, el beneficio del 15% se habilita solo desde cinco vehículos propios registrados.
 
-```mermaid
-flowchart TD
-    A([Inicio: Administrador en Módulo Flota]) --> B["Hacer clic en Importar CSV"]
-    B --> C["Seleccionar archivo local .csv"]
-    C --> D["Subir archivo a la plataforma"]
-    D --> E{"¿Formato y cabeceras<br/>del CSV correctos?"}
-    
-    E -- No --> F["Mostrar error de estructura"]
-    F --> C
-    
-    E -- Sí --> G{"¿Placas cumplen formato<br/>oficial peruano?"}
-    
-    G -- No --> H["Notificar filas con error"]
-    H --> I["Permitir omitir inválidos o corregir"]
-    I --> C
-    
-    G -- Sí --> J["Calcular: Vehículos Actuales + Nuevos"]
-    J --> K{"¿Total <= Límite<br/>del Plan Contratado?"}
-    
-    K -- No --> L["Bloquear importación masiva"]
-    L --> M["Mostrar modal de cuota excedida<br/>Sugerir Upgrade de Plan"]
-    M --> N([Fin: Operación Interrumpida])
-    
-    K -- Sí --> O[("Persistir vehículos en Base de Datos")]
-    O --> P["Actualizar métricas del Dashboard"]
-    P --> Q["Mostrar mensaje de importación exitosa"]
-    Q --> R([Fin: Flota Registrada y Monitoreada])
-```
+![User Flow de consulta y monitoreo](assets/diagrams-current/user-flow.png)
+
+
+La importación CSV incorpora vehículos al inventario. No confirma pagos ni activa monitoreo automáticamente; el servidor vuelve a comprobar la suscripción al solicitar seguimiento.
 
 ## 4.5 Web Applications Prototyping
 
@@ -653,179 +565,155 @@ https://www.figma.com/make/LkD3mKP9wjNjnOPTRRzoCt/Create-web-wireframes?p=f&full
 
 ## 4.6 Domain-Driven Software Architecture
 
-En esta sección se presenta la arquitectura de software de FleetProof, aplicando los principios de Domain-Driven Design (DDD). Mediante el Event Storming y los diagramas de arquitectura, se identifican los principales procesos del negocio, los componentes del sistema y sus interacciones, estableciendo una estructura organizada para el desarrollo de la plataforma.
+FleetProof separa sus responsabilidades en seis contextos dentro de una API monolítica modular. La SPA consume esa API y no accede directamente a PostgreSQL. Los diagramas representan la implementación local del incremento actual, incluyendo la consulta, los pagos simulados y las condiciones de suscripción. El catálogo NHTSA vPIC se retiró. No se representa como implementada una integración con registros oficiales, una pasarela bancaria ni un worker de monitoreo autónomo.
 
 ### 4.6.1 Design-Level Event Storming
 
-El Design-Level Event Storming de FleetProof permite representar los principales eventos, comandos y procesos del dominio vehicular. A través de diez etapas, se identifican los problemas, reglas de negocio, sistemas externos y contextos delimitados que intervienen en el funcionamiento de la plataforma.
+El modelo reúne los comandos, eventos, políticas y lecturas de consulta, suscripción y seguimiento. Los pagos y la preparación del reporte son simulados. Cada operación utiliza la cuenta autenticada; los agregados se referencian mediante identificadores.
 
-Step 1: Unstructured Exploration
+![Design-Level Event Storming](assets/diagrams-current/eventstorming-current.png)
 
-![image](https://hackmd.io/_uploads/r1PD-AFKzx.png)
-
-Step 2: Timelines
-
-![image](https://hackmd.io/_uploads/rJ3AWRtKGl.png)
-
-Step 3: Pain Points
-
-![image](https://hackmd.io/_uploads/SJaEzRtYfe.png)
-
-Step 4: Pivotal Points
-
-![image](https://hackmd.io/_uploads/B1NDz0KKGe.png)
-
-Step 5: Commands
-
-![image](https://hackmd.io/_uploads/rkhqGRtFzg.png)
-
-Step 6: Policies
-
-![image](https://hackmd.io/_uploads/rk62MAYKGg.png)
-
-Step 7: Read Models
-
-![image](https://hackmd.io/_uploads/HJGym0YFGg.png)
-
-Step 8: External Systems
-
-![image](https://hackmd.io/_uploads/ryegGm0YFfe.png)
-
-Step 9: Aggregates
-
-![Aggregates de FleetProof](assets/chapter-4/eventstorming/aggregates.png)
-
-Step 10: Bounded Contexts
-
-![Mapa de bounded contexts de FleetProof](assets/chapter-4/eventstorming/bounded-contexts.png)
 
 ### 4.6.2 Software Architecture Context Diagram
 
-El diagrama de contexto de FleetProof presenta una visión general del sistema y su relación con los usuarios y servicios externos. Se identifican las interacciones entre los usuarios finales, los responsables del monitoreo, los gestores de flota y los servicios de pagos, consultas oficiales y notificaciones.
+Los clientes particulares y gestores empresariales utilizan FleetProof para consultar placas, obtener reportes y contratar seguimiento. Los cobros y la extracción de información se simulan dentro del sistema; no hay comunicación actual con Taypi, SUNARP, SAT, CAPTCHA ni correo de alertas.
 
-![image](assets/chapter-4/c4-webapp/systemContext.png)
+![C4 Nivel 1: contexto del sistema](assets/diagrams-current/c4-context.png)
 
-**Explicación, decisiones y relación con otros artefactos:** A través del diagrama de contexto se definen las fronteras de la aplicación, mostrando cómo se conecta con tres perfiles de usuario clave y con cuatro integraciones de terceros: procesamiento de cobros, resolución de CAPTCHA, verificación en registros oficiales y despacho de notificaciones.
 
 ### 4.6.3 Software Architecture Container Diagrams
 
-En esta sección se presenta el Diagrama de Contenedores (C4 Nivel 2) de FleetProof. El diagrama ilustra las aplicaciones de alto nivel y almacenes de datos que componen el sistema, delimitando las interfaces web del cliente, los servicios backend en ASP.NET Core, la base de datos PostgreSQL y las interacciones con los servicios externos e integraciones oficiales.
+La Landing Page, la Web Application SPA, la API y PostgreSQL son unidades diferenciadas. La landing presenta el producto y dirige a la aplicación. La SPA Vue utiliza rutas del navegador, Pinia y Axios; genera el QR no pagable y el PDF con jsPDF. La API ASP.NET Core expone `/api/v1` y aplica autenticación y reglas de negocio. EF Core y Npgsql conectan exclusivamente la API con PostgreSQL.
 
-![image](assets/chapter-4/c4-webapp/01-container-diagram.png)
+Los seis bounded contexts son módulos internos de esa API; no se presentan como seis contenedores o microservicios. La SPA constituye la Web Application, no un servidor backend adicional.
 
-**Explicación, decisiones y relación con otros artefactos:**
-El diagrama C4 ilustra la arquitectura interna de la API en ASP.NET Core bajo DDD:
- * **VehicleQueryService y SourceConnectorAdapter:** Aseguran la resiliencia contra caídas de servicios externos aplicando reintentos exponenciales y resolviendo retos CAPTCHA antes de registrar los datos de cada placa.
-
-* **MonitoringBackgroundWorker y ChangeDetectionService:** Implementan workers desacoplados (IHostedService) que consultan fuentes a intervalos regulares, identifican cambios de estado y disparan notificaciones a través de NotificationAdapter.
-
-* **Persistencia con EF Core:** Utiliza Repository y Unit of Work para abstraer la base de datos relacional y salvaguardar la integridad transaccional al persistir reportes, auditorías de monitoreo y estados de suscripción.
+![C4 Nivel 2: landing, SPA, API y base de datos](assets/diagrams-current/c4-container.png)
 
 
 ### 4.6.4 Software Architecture Components Diagrams
 
-El siguiente diagrama de componentes (C4 Nivel 3) presenta la organización interna del backend de FleetProof desarrollado en ASP.NET Core. Se detalla la interacción entre los controladores de la capa de presentación, los servicios de aplicación y dominio, y la capa de infraestructura/persistencia con Entity Framework Core, así como su comunicación con la base de datos y proveedores externos.
+Los componentes se agrupan por el contenedor al que pertenecen. Para PostgreSQL, la descomposición interna y sus relaciones se detallan en los diagramas de base de datos de la sección 4.8.
 
-![image](assets/chapter-4/c4-webapp/02-single-page-application-component-diagram.png)
+#### Landing Page
 
+El HTML, los estilos y JavaScript componen la landing. Sus videos se embeben desde YouTube; esa integración de contenido no equivale a una consulta vehicular externa.
 
-Fleet management components diagram
-![image](assets/chapter-4/c4-webapp/08-fleet-management-component-diagram.png)
-
-Report management components diagram
-![image](assets/chapter-4/c4-webapp/06-report-management-component-diagram.png)
-
-Subscription management components diagram
-![image](assets/chapter-4/c4-webapp/04-subscription-management-component-diagram.png)
-
-User management components diagram
-![image](assets/chapter-4/c4-webapp/03-user-management-component-diagram.png)
-
-Vehicle information components diagram
-![image](assets/chapter-4/c4-webapp/05-vehicle-information-component-diagram.png)
-
-Vehicle monitoring components diagram
-![image](assets/chapter-4/c4-webapp/07-vehicle-monitoring-component-diagram.png)
-
-### Backend Component Diagram
-
-![image](assets/chapter-4/c4-platform/02-api-application-component-diagram.png)
+![Componentes de la Landing Page](assets/diagrams-current/c4-landing-components.png)
 
 
-El diagrama muestra cómo se organiza el despliegue de FleetProof, separando la interfaz web, la API y las tareas de monitoreo. La solución contempla servicios de alojamiento en la nube, una base de datos PostgreSQL y conexiones seguras con proveedores externos para consultas vehiculares, pagos, notificaciones y almacenamiento de archivos.
+#### Single-Page Application
+
+La consulta registra la placa, muestra el pago simulado, consulta el progreso y presenta el PDF. ReportToFleet coordina el pago de suscripción, el registro del vehículo y la activación del monitoreo. Las entidades y stores de los demás módulos se conservan.
+
+![C4 Nivel 3: SPA Vue](assets/diagrams-current/c4-spa-components.png)
+
+
+#### API Application
+
+ReportEndpoints conserva el estado de la consulta en JSONB. El plazo ReadyAt permite recuperar el procesamiento simulado tras recargar; no ejecuta extractores externos. MonitoringEndpoints valida cambios e historial, pero la SPA inicia las revisiones mientras la vista permanece abierta.
+
+![C4 Nivel 3: API ASP.NET Core](assets/diagrams-current/c4-api-components.png)
+
 
 ## 4.7 Software Object-Oriented Design
 
-En esta sección se presenta el diseño orientado a objetos de FleetProof mediante un diagrama de clases. Se identifican las principales entidades del sistema, sus atributos, operaciones y relaciones, estableciendo una estructura que representa las funcionalidades del dominio vehicular.
+El modelo distingue entidades persistidas, DTO, consultas publicadas y adaptadores de aplicación. No introduce clases de pagos bancarios, precios persistidos o conectores oficiales que no estén presentes en el código.
 
 ### 4.7.1 Class Diagrams
-Domain Overview Class Diagram
 
-![image](assets/chapter-4/class-diagram/07-domain-overview.png)
+#### Domain Overview Class Diagram
 
-Shared Class Diagram
+El resumen expone dependencias a interfaces. ReportEndpoints consume IReportVehicleRegistration y el permiso IFleetEntitlements. SubscriptionEntitlementsAdapter implementa ese permiso y traduce la cobertura de ISubscriptionAccessQuery. No se dibuja una asociación directa entre las raíces VehicleReport, Vehicle o Subscription. Los Guid utilizados como referencia no equivalen a propiedades de navegación.
 
-![image](assets/chapter-4/class-diagram/00-shared.png)
-
-User Management Class Diagram
-
-![image](assets/chapter-4/class-diagram/01-user-management.png)
-
-Subscription Management Class Diagram
-
-![image](assets/chapter-4/class-diagram/02-subscription-management.png)
-
-Vehicle Information Class Diagram
-
-![image](assets/chapter-4/class-diagram/03-vehicle-information.png)
-
-Fleet Management Class Diagram
-
-![image](assets/chapter-4/class-diagram/06-fleet-management.png)
-
-Diagram class completo:
-
-![image](assets/chapter-4/class-diagram/class-diagram-backend.png)
+![Domain Overview: entidades e identificadores](assets/diagrams-current/domain-overview.png)
 
 
-**Explicación, decisiones y relación con otros artefactos:**
+#### Frontend Web Application Class Diagram
 
-El diagrama de clases organiza las entidades y operaciones de FleetProof en seis Bounded Contexts, estableciendo las responsabilidades de cada módulo y sus relaciones dentro del sistema:
+Las entidades JavaScript encapsulan atributos con campos privados y publican getters. Los adaptadores HTTP y assemblers convierten el contrato de la API; los stores Pinia coordinan acciones sin convertirse en entidades del dominio.
 
-* **User Management:** La entidad `User` administra la identidad, las credenciales y los roles, permitiendo el registro y la autenticación de usuarios.
+![Entidades y adaptadores del frontend](assets/diagrams-current/classes-frontend.png)
 
-* **Subscription Management:** La clase `Subscription` gestiona la contratación de servicios, sus estados y la activación de suscripciones después de validar los pagos mediante Taypi.
 
-* **Vehicle Information:** La entidad `Vehicle` almacena los datos vehiculares, valida las placas y contempla reintentos cuando las fuentes oficiales no están disponibles.
+#### Report Management Class Diagram
 
-* **Report Management:** `VehicleReport` administra las consultas y la elaboración de reportes completos, de tránsito o SUNARP, generándolos cuando la información está consolidada.
+![Clases de Report Management](assets/diagrams-current/classes-report.png)
 
-* **Vehicle Monitoring:** `VehicleMonitoring` programa revisiones periódicas y detecta cambios en los vehículos, mientras que `MonitoringAlert` registra las alertas generadas.
 
-* **Fleet Management:** Las clases `Fleet` y `FleetVehicleAssignment` permiten organizar vehículos, asignar responsables, identificar riesgos y gestionar las notificaciones correspondientes.
+#### Vehicle Information Class Diagram
 
-Esta estructura conecta los procesos del negocio con las entidades del sistema y mantiene coherencia con los contextos identificados mediante Event Storming.
+![Clases de Vehicle Information](assets/diagrams-current/classes-vehicle.png)
+
+
+#### Fleet Management Class Diagram
+
+![Clases de Fleet Management](assets/diagrams-current/classes-fleet.png)
+
+
+#### Subscription Management Class Diagram
+
+![Clases de Subscription Management](assets/diagrams-current/classes-subscription.png)
+
+
+#### Vehicle Monitoring Class Diagram
+
+![Clases de Vehicle Monitoring](assets/diagrams-current/classes-monitoring.png)
+
+
+#### User Management / IAM Class Diagram
+
+![Clases de User Management / IAM](assets/diagrams-current/classes-iam.png)
+
 
 ## 4.8 Database Design
-En esta sección se presenta el diseño de la base de datos de FleetProof, definiendo la organización de la información necesaria para el funcionamiento de la plataforma. Se establece un modelo relacional que permite almacenar los datos de usuarios, vehículos, suscripciones, reportes, monitoreo y gestión de flotas.
+
+La persistencia utiliza PostgreSQL con EF Core. El modelo actual tiene diez tablas: users, vehicles, subscriptions, fleets, fleet_vehicle_assignments, vehicle_reports, resolution_cases, vehicle_monitorings, monitoring_alerts y monitoring_checks.
 
 ### 4.8.1 Database Diagrams
 
-El diagrama de base de datos muestra las tablas que conforman FleetProof y las relaciones establecidas mediante claves primarias y foráneas. Su estructura se organiza de acuerdo con los seis contextos del dominio, facilitando el almacenamiento y la vinculación de la información vehicular y administrativa.
+En los diagramas, PK identifica la clave primaria, FK una clave foránea y UK/UQ una restricción de unicidad. Las celdas vacías indican que el campo no tiene esa anotación.
 
-![image](assets/chapter-4/db-diagram/fleetproof-database-diagram.png)
+El diagrama general representa las columnas y relaciones físicas del modelo. Los hallazgos de reportes, detalles de casos y cambios de alertas se guardan en JSONB; no existen tablas PLANS, REPORT_FINDINGS o ALERT_CHANGES en esta implementación. Suscripciones calcula precios y descuento en el servidor y guarda precio unitario, total, capacidad y vigencia de cada contratación.
 
-**Explicación, decisiones y relación con otros artefactos:**
+**Constraints y relaciones:**
 
-El diagrama representa la estructura relacional de FleetProof en PostgreSQL y muestra cómo se distribuye la información entre las tablas del sistema, agrupadas por bounded context. Su diseño contempla los siguientes aspectos:
+- `users.normalized_username` es único. La contraseña se almacena como hash.
+- `vehicles` tiene una restricción única sobre `(user_id, plate)`.
+- `subscriptions` tiene una restricción única sobre `(user_id, service)`.
+- `fleet_vehicle_assignments` utiliza claves foráneas compuestas `(user_id, fleet_id)` y `(user_id, vehicle_id)` para mantener flota y vehículo dentro de la misma cuenta; `(user_id, vehicle_id)` es único.
+- `vehicle_monitorings` referencia al vehículo mediante `(user_id, vehicle_id)` y limita a un monitoreo activo por vehículo con un índice único filtrado por `active`.
+- `monitoring_checks` referencia a `(user_id, monitoring_id)` y tiene un índice único sobre `(monitoring_id, checked_at)`.
+- `ReportId` dentro de un caso y las referencias dentro de alertas se validan en la aplicación y se guardan en JSONB; no se dibujan como claves foráneas físicas inexistentes.
 
-* **Normalización de datos:** El modelo sigue la Tercera Forma Normal (3FN) para reducir la redundancia y mantener la consistencia de los registros. La información de los vehículos se centraliza en `VEHICLES`, mientras que los hallazgos de los reportes (`REPORT_FINDINGS`) y los cambios de las alertas (`ALERT_CHANGES`) se almacenan en tablas propias.
+Los ERD por contexto permiten revisar el detalle sin convertir los módulos en bases de datos independientes. Las tablas externas que aparecen en cada vista son referencias físicas del mismo esquema.
 
-* **Identificación de registros:** Las tablas utilizan identificadores UUID como claves primarias, permitiendo identificar cada registro y establecer relaciones mediante claves foráneas.
+#### Report Management Database Diagram
 
-* **Suscripciones y patrón Money:** La tabla `PLANS` define el catálogo de planes y `SUBSCRIPTIONS` registra el plan contratado por cada usuario. El precio se guarda como monto y moneda (`PRICE_AMOUNT`, `PRICE_CURRENCY`), siguiendo el patrón Money del diagrama de clases.
+![ERD de Report Management](assets/diagrams-current/database-report.png)
 
-* **Gestión de flotas y monitoreo:** La tabla `FLEET_VEHICLE_ASSIGNMENTS` relaciona los vehículos con sus flotas y responsables, y `RESOLUTION_CASES` registra los casos de riesgo vinculados a un reporte. Por otro lado, `VEHICLE_MONITORINGS` y `MONITORING_ALERTS` permiten registrar las actividades de supervisión y las alertas generadas ante cambios en la información vehicular.
 
-* **Relación con otros artefactos:** Cada tabla corresponde a una entidad del diagrama de clases del backend y la base de datos es el contenedor *Database (PostgreSQL)* del modelo C4, al que la Web API accede mediante Entity Framework Core.
+#### Vehicle Information Database Diagram
+
+![ERD de Vehicle Information](assets/diagrams-current/database-vehicle.png)
+
+
+#### Fleet Management Database Diagram
+
+![ERD de Fleet Management](assets/diagrams-current/database-fleet.png)
+
+
+#### Subscription Management Database Diagram
+
+![ERD de Subscription Management](assets/diagrams-current/database-subscription.png)
+
+
+#### Vehicle Monitoring Database Diagram
+
+![ERD de Vehicle Monitoring](assets/diagrams-current/database-monitoring.png)
+
+
+#### User Management / IAM Database Diagram
+
+![ERD de User Management / IAM](assets/diagrams-current/database-iam.png)
+
 

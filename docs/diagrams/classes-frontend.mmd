@@ -1,0 +1,104 @@
+classDiagram
+ class Vehicle {
+ -id
+ -plate
+ -type
+ -site
+ -owner
+ -risk
+ -monitored
+ +get id()
+ +get plate()
+ }
+ class Report {
+ -id
+ -vehicleId
+ -plate
+ -status
+ -findings
+ -paymentStatus
+ -expiresAt
+ -vehicleLimit
+ -unitPrice
+ -totalAmount
+ +get expiresAt()
+ +get vehicleLimit()
+ +get unitPrice()
+ +get totalAmount()
+ +get id()
+ +get findings()
+ }
+ class Subscription {
+ -id
+ -service
+ -plan
+ -audience
+ -status
+ -paymentStatus
+ -expiresAt
+ -vehicleLimit
+ -unitPrice
+ -totalAmount
+ +get expiresAt()
+ +get vehicleLimit()
+ +get unitPrice()
+ +get totalAmount()
+ +get audience()
+ +get plan()
+ }
+ class Fleet {
+ -id
+ -name
+ +get id()
+ +get name()
+ }
+ class FleetVehicleAssignment {
+ -id
+ -fleetId
+ -vehicleId
+ -responsible
+ +get vehicleId()
+ }
+ class VehicleMonitoring {
+ -id
+ -vehicleId
+ -intervalMinutes
+ -status
+ -snapshot
+ +get snapshot()
+ }
+ class MonitoringAlert {
+ -id
+ -monitoringId
+ -vehicleId
+ -changes
+ +get changes()
+ }
+ class ResolutionCase {
+ -id
+ -reportId
+ -plate
+ -title
+ -status
+ -evidence
+ -note
+ +get status()
+ }
+ class BaseApi {
+ -http
+ +get http()
+ }
+ class ReportingApi {
+ +getReports()
+ +createConsultation(plate)
+ +confirmPayment(id)
+ +processing(id)
+ +addVehicle(id,details)
+ }
+ class ReportAssembler {
+ +toEntityFromResource(resource)
+ +toResourceFromEntity(entity)
+ }
+ ReportingApi --|> BaseApi : hereda
+ ReportAssembler ..> Report : convierte DTO
+ note for FleetVehicleAssignment "Referencias a Fleet y Vehicle por identificador, sin navegacion entre entidades."
