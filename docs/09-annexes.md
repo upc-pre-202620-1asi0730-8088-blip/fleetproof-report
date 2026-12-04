@@ -192,29 +192,29 @@ Rama consultada: `feature/sprint2-mock-api`.
 
 <figure style="margin:12pt 0;break-inside:avoid"><img src="assets/chapter-5/sprint-4/github-fleetproof-mock-platform-releases.jpg" alt="Releases de fleetproof-mock-platform el 30 de noviembre de 2026" style="display:block;width:100%;max-height:125mm;object-fit:contain"><figcaption>Releases de fleetproof-mock-platform, 30/11/2026. <a href="https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-mock-platform/releases">Fuente en GitHub</a>.</figcaption></figure>
 
-### Evidencias actuales al 01/12/2026
+### Evidencias actuales al 03/12/2026
 
 Las capturas siguientes fueron tomadas en Brave, con la sesión GitHub del coordinador. Contributors muestra el acumulado y excluye merges; el último agregado semanal visible termina en noviembre. Los nuevos PR y el historial de develop complementan el gráfico. La captura no se interpreta como validación de todos los aportes o de una publicación final.
 
-![Figura H-N1. Informe: Contributors consultado el 01/12/2026, con rama y período visibles.](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-report-insights.jpg)
+![Figura H-N1. Informe: Contributors consultado el 03/12/2026, con rama y período visibles.](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-report-insights.jpg)
 
-Figura H-N1. Informe: Contributors consultado el 01/12/2026, con rama y período visibles.
+Figura H-N1. Informe: Contributors consultado el 03/12/2026, con rama y período visibles.
 
-![Figura H-N2. Frontend: Contributors consultado el 01/12/2026, con rama y período visibles.](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-webapp-insights.jpg)
+![Figura H-N2. Frontend: Contributors consultado el 03/12/2026, con rama y período visibles.](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-webapp-insights.jpg)
 
-Figura H-N2. Frontend: Contributors consultado el 01/12/2026, con rama y período visibles.
+Figura H-N2. Frontend: Contributors consultado el 03/12/2026, con rama y período visibles.
 
-![Figura H-N3. Backend: Contributors consultado el 01/12/2026, con rama y período visibles.](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-platform-insights.jpg)
+![Figura H-N3. Backend: Contributors consultado el 03/12/2026, con rama y período visibles.](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-platform-insights.jpg)
 
-Figura H-N3. Backend: Contributors consultado el 01/12/2026, con rama y período visibles.
+Figura H-N3. Backend: Contributors consultado el 03/12/2026, con rama y período visibles.
 
-![Figura H-N4. Landing: Contributors consultado el 01/12/2026, con rama y período visibles.](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-website-insights.jpg)
+![Figura H-N4. Landing: Contributors consultado el 03/12/2026, con rama y período visibles.](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-website-insights.jpg)
 
-Figura H-N4. Landing: Contributors consultado el 01/12/2026, con rama y período visibles.
+Figura H-N4. Landing: Contributors consultado el 03/12/2026, con rama y período visibles.
 
-![Figura H-N5. Mock histórico: Contributors consultado el 01/12/2026, con rama y período visibles.](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-mock-platform-insights.jpg)
+![Figura H-N5. Mock histórico: Contributors consultado el 03/12/2026, con rama y período visibles.](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-mock-platform-insights.jpg)
 
-Figura H-N5. Mock histórico: Contributors consultado el 01/12/2026, con rama y período visibles.
+Figura H-N5. Mock histórico: Contributors consultado el 03/12/2026, con rama y período visibles.
 
 ![Evidencia GitHub — Historial del frontend en develop, con el incremento de catálogo y base compartida.](assets/chapter-5/sprint-4/cierre-2026-12-01/frontend-commits-develop.jpg)
 
@@ -262,21 +262,21 @@ PR #4, Becerra: [ver integración en GitHub](https://github.com/upc-pre-202620-1
 
 PR #5, Daniel: [ver integración en GitHub](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/pull/5).
 
-### Corte de publicación en main — 01/12/2026
+### Corte de publicación en main — 03/12/2026
 
 Las capturas siguientes muestran Contributors y el historial de main de los cinco repositorios después de normalizar las ramas. Contributors es acumulado, excluye merges y puede actualizarse después que el historial. La fecha real del último commit se toma de GitHub, no de la fecha de captura.
 
 | Repositorio | Commit de main consultado | Fecha del commit (UTC−5) | Interpretación |
 |---|---|---|---|
-| fleetproof-report | `47a4209` | 2026-12-01 18:33 UTC−5 | Incremento del Sprint 4 integrado mediante PR. |
-| fleetproof-webapp | `44a8bcd` | 2026-12-01 18:33 UTC−5 | Incremento del Sprint 4 integrado mediante PR. |
-| fleetproof-platform | `a199f8e` | 2026-12-01 18:33 UTC−5 | Incremento del Sprint 4 integrado mediante PR. |
-| fleetproof-website | `6bd737c` | 2026-11-14 19:09 UTC−5 | Landing sin diferencias entre develop y main; se conserva el último cambio real. |
+| fleetproof-report | `ed99c3b` | 2026-12-03 02:09 UTC−5 | Release v4.0.0 publicada en main. |
+| fleetproof-webapp | `fe08890` | 2026-12-03 22:13 UTC−5 | Incremento del Sprint 4 integrado mediante PR #11. |
+| fleetproof-platform | `50342f8` | 2026-12-03 22:12 UTC−5 | Incremento del Sprint 4 integrado mediante PR #15. |
+| fleetproof-website | `1fe0aab` | 2026-12-03 22:13 UTC−5 | Integración de develop en main mediante PR #20. |
 | fleetproof-mock-platform | `30a790b` | 2026-12-01 18:36 UTC−5 | Mock histórico: documentación de su estado actualizada sin alterar el servicio simulado. |
 
 ![Insights de main de fleetproof-report](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-report-insights-main-final.jpg)
 
-Figura H-M1a. fleetproof-report: Contributors de main, captura del 01/12/2026.
+Figura H-M1a. fleetproof-report: Contributors de main, captura del 03/12/2026.
 
 ![Commits de main de fleetproof-report](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-report-commits-main-final.jpg)
 
@@ -284,7 +284,7 @@ Figura H-M1b. Historial de main; permite distinguir actividad reciente y acumula
 
 ![Insights de main de fleetproof-webapp](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-webapp-insights-main-final.jpg)
 
-Figura H-M2a. fleetproof-webapp: Contributors de main, captura del 01/12/2026.
+Figura H-M2a. fleetproof-webapp: Contributors de main, captura del 03/12/2026.
 
 ![Commits de main de fleetproof-webapp](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-webapp-commits-main-final.jpg)
 
@@ -292,7 +292,7 @@ Figura H-M2b. Historial de main; permite distinguir actividad reciente y acumula
 
 ![Insights de main de fleetproof-platform](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-platform-insights-main-final.jpg)
 
-Figura H-M3a. fleetproof-platform: Contributors de main, captura del 01/12/2026.
+Figura H-M3a. fleetproof-platform: Contributors de main, captura del 03/12/2026.
 
 ![Commits de main de fleetproof-platform](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-platform-commits-main-final.jpg)
 
@@ -300,7 +300,7 @@ Figura H-M3b. Historial de main; permite distinguir actividad reciente y acumula
 
 ![Insights de main de fleetproof-website](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-website-insights-main-final.jpg)
 
-Figura H-M4a. fleetproof-website: Contributors de main, captura del 01/12/2026.
+Figura H-M4a. fleetproof-website: Contributors de main, captura del 03/12/2026.
 
 ![Commits de main de fleetproof-website](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-website-commits-main-final.jpg)
 
@@ -308,10 +308,10 @@ Figura H-M4b. Historial de main; permite distinguir actividad reciente y acumula
 
 ![Insights de main de fleetproof-mock-platform](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-mock-platform-insights-main-final.jpg)
 
-Figura H-M5a. fleetproof-mock-platform: Contributors de main, captura del 01/12/2026.
+Figura H-M5a. fleetproof-mock-platform: Contributors de main, captura del 03/12/2026.
 
 ![Commits de main de fleetproof-mock-platform](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-mock-platform-commits-main-final.jpg)
 
 Figura H-M5b. Historial de main; permite distinguir actividad reciente y acumulados.
 
-La landing conserva actividad del 14/11/2026 (17 días al corte), no un mes sin actualizar. El mock era el único repositorio con último cambio de octubre; se documentó su condición histórica y se normalizaron main/develop conservando sus commits. No se añadieron commits vacíos ni se atribuyó trabajo nuevo a entregas anteriores.
+La landing conserva actividad del 14/11/2026 (19 días al corte), no un mes sin actualizar. El mock era el único repositorio con último cambio de octubre; se documentó su condición histórica y se normalizaron main/develop conservando sus commits. No se añadieron commits vacíos ni se atribuyó trabajo nuevo a entregas anteriores.
