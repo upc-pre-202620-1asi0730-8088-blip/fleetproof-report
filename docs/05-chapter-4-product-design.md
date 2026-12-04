@@ -571,7 +571,44 @@ FleetProof separa sus responsabilidades en seis contextos dentro de una API mono
 
 El modelo reúne los comandos, eventos, políticas y lecturas de consulta, suscripción y seguimiento. Los pagos y la preparación del reporte son simulados. Cada operación utiliza la cuenta autenticada; los agregados se referencian mediante identificadores.
 
-![Design-Level Event Storming](assets/diagrams-current/eventstorming-current.png)
+```mermaid
+flowchart LR
+ subgraph R[Report Management]
+ C1[Comando: solicitar consulta por placa] --> E1[Evento: consulta solicitada]
+ E1 --> C2[Comando: confirmar pago simulado]
+ C2 --> E2[Evento: pago de consulta confirmado]
+ E2 --> P1[Politica: preparar reporte]
+ P1 --> E3[Evento: reporte disponible]
+ E3 --> Q1[Lectura: reporte y PDF]
+ end
+ subgraph V[Vehicle Information]
+ C3[Comando: registrar vehiculo desde reporte] --> E4[Evento: vehiculo registrado]
+ end
+ Q1 --> C3
+ subgraph S[Subscription Management]
+ C4[Comando: contratar seguimiento] --> P2[Politica: 15 por ciento de descuento empresarial desde cinco vehiculos]
+ P2 --> C5[Comando: confirmar pago simulado de suscripcion]
+ C5 --> E5[Evento: suscripcion activada]
+ end
+ E4 --> C4
+ subgraph F[Fleet Management]
+ C6[Comando: asignar vehiculo a flota] --> E6[Evento: vehiculo asignado]
+ end
+ E4 --> C6
+ subgraph M[Vehicle Monitoring]
+ E5 --> P3[Politica: comprobar cobertura vigente]
+ P3 --> C7[Comando: activar monitoreo]
+ C7 --> E7[Evento: monitoreo activado]
+ E7 --> C8[Comando: revisar cambios]
+ C8 --> E8[Evento: alerta registrada]
+ E8 --> Q2[Lectura: alertas e historial]
+ C9[Comando: cerrar caso con evidencia] --> E9[Evento: caso cerrado]
+ end
+ subgraph I[User Management]
+ C10[Comando: iniciar sesion] --> E10[Evento: acceso autorizado]
+ E10 --> P4[Politica: operar solo con datos de la cuenta]
+ end
+```
 
 
 ### 4.6.2 Software Architecture Context Diagram

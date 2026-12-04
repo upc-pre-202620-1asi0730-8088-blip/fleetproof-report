@@ -569,7 +569,7 @@ El incremento de AV2 conecta la Web Application Vue con los Web Services de Flee
 | **Sprint Goal & User Stories** |• US006: Manage user access (3 SP) <br> • US007: View plan usage (2 SP) <br> •US008: Register vehicle (3 SP) <br> •US020: Provide vehicle report API (5 SP) <br> •T-ACL: Fleet Entitlement ACL & Persistence Integration (5 SP) |
 | **Sprint Goal & User Stories** | |
 | Sprint 3 Goal | Nuestro objetivo es habilitar en FleetProof la activación de planes, el registro de vehículos y su asignación a una flota. Creemos que esto ofrece una gestión de flotas segura, privada para cada cuenta y con información que se guarda de forma permanente para los usuarios que cuentan con una suscripción activa. <br> Sabremos que lo logramos cuando una asignación siga visible después de actualizar la página, no pueda ser vista ni modificada por otras cuentas, y la plataforma impida registrar cambios en las flotas si el usuario no tiene un plan activo. |
-| Sprint 3 Velocity | 21 Story Points de capacidad consignada en el registro de planificación. |
+| Sprint 3 Velocity | 18 Story Points de capacidad consignada en el registro de planificación. |
 | Sum of Story Points | 18 Story Points comprometidos: 13 de historias de usuario y 5 del trabajo técnico identificado en el cuadro. La capacidad disponible no implica aceptación ni velocidad lograda. |
 
 Historias seleccionadas para el Sprint 3, con los mismos Story Id de la tabla de 5.2.3.3:
@@ -936,13 +936,9 @@ Figura 5.2.4-PR2. Harrison: historial; PR #2 integrado en develop.
 
 Figura 5.2.4-PR3. Rodrigo: CSV; PR #3 integrado en develop.
 
-![PR #4 integrado — Becerra: accesibilidad y responsive](assets/chapter-5/sprint-4/cierre-2026-12-01/frontend-pr-4-integrado.jpg)
 
-Figura 5.2.4-PR4. Becerra: accesibilidad y responsive; PR #4 integrado en develop.
 
-![PR #5 integrado — Daniel: reportes ES/EN](assets/chapter-5/sprint-4/cierre-2026-12-01/frontend-pr-5-integrado.jpg)
 
-Figura 5.2.4-PR5. Daniel: reportes ES/EN; PR #5 integrado en develop.
 #### 5.2.4.5 Execution Evidence for Sprint Review
 
 | Comprobación local | Resultado |
@@ -1142,7 +1138,7 @@ Figura 5.2.4-C1. Merge del frontend hacia develop.
 
 Figura 5.2.4-C2. Merge de la API hacia develop.
 
-**Cierre de ramas y actividad.** Los avances de develop se publicaron en main por PR. Las capturas nuevas de Contributors y commits de los cinco repositorios están en el Anexo H, apartado Evidencias actuales al 03/12/2026. La landing no tuvo cambios nuevos; el mock recibió una aclaración documental real y conserva el comportamiento histórico.
+**Cierre de ramas y actividad.** Los avances de develop se publicaron en main por PR. Las capturas de Contributors, commits, PR y releases de los cinco repositorios están en el Anexo H. La landing no tuvo cambios nuevos; el mock recibió una aclaración documental real y conserva el comportamiento histórico.
 ## 5.3 Validation Interviews
 
 Se registran las entrevistas de validación de AV2, separadas de las entrevistas de levantamiento del Capítulo II. Las dos sesiones se editaron en un único video consolidado, publicado en Microsoft Stream, en el que cada sesión aparece completa y precedida por una tarjeta de título con los datos de la persona, su segmento objetivo y la fecha de la entrevista.
