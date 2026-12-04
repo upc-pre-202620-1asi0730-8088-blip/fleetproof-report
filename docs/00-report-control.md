@@ -15,7 +15,7 @@
 
 ## Repositorio
 
-URL del repositorio del informe: https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-report
+URL del repositorio del informe: [fleetproof-report](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-report)
 
 ## Estrategia de colaboración
 

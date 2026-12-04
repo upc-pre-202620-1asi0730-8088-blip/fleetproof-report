@@ -242,4 +242,3 @@
 
 - [Evidencias GitHub actuales al 03/12/2026](docs/09-annexes.md#evidencias-actuales-al-03122026)
 
-- [Corte de publicación en main](docs/09-annexes.md#corte-de-publicación-en-main--01122026)

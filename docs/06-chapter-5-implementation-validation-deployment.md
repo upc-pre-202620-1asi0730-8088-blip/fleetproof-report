@@ -12,12 +12,12 @@ En esta sección se detallan las herramientas y plataformas de software adoptada
 | **Figma** | SaaS (Nube) | Herramienta de diseño de interfaces vectoriales y prototipado empleada para definir la guía de estilos visuales, *wireframes*, *mock-ups* y los flujos de interacción del *Landing Page* y la aplicación web. | Product UX/UI Design | [https://figma.com/](https://figma.com/) |
 | **HackMD (HackMD.io)** | SaaS (Nube) | Entorno de edición colaborativa en tiempo real en formato Markdown, utilizado para redactar, revisar y sincronizar colectivamente el contenido de las secciones del informe de proyecto. | Project Documentation & Reporting | [https://hackmd.io/](https://hackmd.io/) |
 | **GitHub** | SaaS (Nube) | Plataforma de alojamiento de repositorios Git utilizada para la gestión centralizada del código fuente, aplicación del flujo *GitFlow*, seguimiento de *commits*, métricas de contribución y control de versiones del informe del proyecto. | Source Code Management & Collaboration | [https://github.com/](https://github.com/) |
-| **Trello** | SaaS | Organización del backlog y consulta de tableros. | Project Management | https://trello.com/ |
-| **UXPressia** | SaaS | User Personas, Journey Maps y mapas de experiencia. | UX Research | https://uxpressia.com/ |
-| **Node.js / npm** | Local | Ejecución de Vue/Vite y pruebas JavaScript; versión compatible con package.json. | Frontend Development | https://nodejs.org/ |
-| **.NET SDK / EF Core** | Local | Compilación ASP.NET Core, pruebas y migraciones. | Backend Development | https://dotnet.microsoft.com/download |
-| **PostgreSQL / Docker** | Local y nube | Persistencia y base desechable para pruebas; se distingue de producción. | Data / Integration Testing | https://www.postgresql.org/ / https://www.docker.com/ |
-| **Netlify / Render / GitHub Pages** | SaaS | Publicación de frontend, API y landing. | Deployment | https://www.netlify.com/ / https://render.com/ / https://pages.github.com/ |
+| **Trello** | SaaS | Organización del backlog y consulta de tableros. | Project Management | [Trello](https://trello.com/) |
+| **UXPressia** | SaaS | User Personas, Journey Maps y mapas de experiencia. | UX Research | [UXPressia](https://uxpressia.com/) |
+| **Node.js / npm** | Local | Ejecución de Vue/Vite y pruebas JavaScript; versión compatible con package.json. | Frontend Development | [Node.js](https://nodejs.org/) |
+| **.NET SDK / EF Core** | Local | Compilación ASP.NET Core, pruebas y migraciones. | Backend Development | [.NET](https://dotnet.microsoft.com/download) |
+| **PostgreSQL / Docker** | Local y nube | Persistencia y base desechable para pruebas; se distingue de producción. | Data / Integration Testing | [PostgreSQL](https://www.postgresql.org/) / [Docker](https://www.docker.com/) |
+| **Netlify / Render / GitHub Pages** | SaaS | Publicación de frontend, API y landing. | Deployment | [Netlify](https://www.netlify.com/) / [Render](https://render.com/) / [GitHub Pages](https://pages.github.com/) |
 
 ### 5.1.2 Source Code Management
 
@@ -180,7 +180,7 @@ En esta sección se presenta el Sprint Backlog correspondiente al Sprint 1, deta
 ###### Tablero de Gestión del Sprint 1
 
 Para el control del flujo de trabajo y seguimiento ágil bajo Kanban/Scrum, el registro histórico enlaza un espacio de Miro:
-* **Enlace público al tablero de gestión:** https://miro.com/welcomeonboard/UGpPdEgzanRlS0RmMFBmWXpyclVZeHJiQVhRRjI0dTZpV0I0czlPeWNyUnVVdWJOcXF3eE8rTEZKMnNBaW1jb1hVYkptMmpacEpSWE0zMXBlcGVEQjNXS2xZSFczaFM3dnl6c3dmVnNJdlY5akRQMjhSZVFOanFHWGhnUVhycVN0R2lncW1vRmFBVnlLcVJzTmdFdlNRPT0hdjE=?share_link_id=821007824686
+* **Enlace público al tablero de gestión:** [Tablero en Miro](https://miro.com/welcomeonboard/UGpPdEgzanRlS0RmMFBmWXpyclVZeHJiQVhRRjI0dTZpV0I0czlPeWNyUnVVdWJOcXF3eE8rTEZKMnNBaW1jb1hVYkptMmpacEpSWE0zMXBlcGVEQjNXS2xZSFczaFM3dnl6c3dmVnNJdlY5akRQMjhSZVFOanFHWGhnUVhycVN0R2lncW1vRmFBVnlLcVJzTmdFdlNRPT0hdjE=?share_link_id=821007824686)
 
 ![image](https://hackmd.io/_uploads/SypwBBUFMx.png)
 
@@ -1142,7 +1142,7 @@ Figura 5.2.4-C1. Merge del frontend hacia develop.
 
 Figura 5.2.4-C2. Merge de la API hacia develop.
 
-**Cierre de ramas y actividad.** Los avances de develop se publicaron en main por PR. Las capturas nuevas de Contributors y commits de los cinco repositorios están en el Anexo H, apartado Corte de publicación en main. La landing no tuvo cambios nuevos; el mock recibió una aclaración documental real y conserva el comportamiento histórico.
+**Cierre de ramas y actividad.** Los avances de develop se publicaron en main por PR. Las capturas nuevas de Contributors y commits de los cinco repositorios están en el Anexo H, apartado Evidencias actuales al 03/12/2026. La landing no tuvo cambios nuevos; el mock recibió una aclaración documental real y conserva el comportamiento histórico.
 ## 5.3 Validation Interviews
 
 Se registran las entrevistas de validación de AV2, separadas de las entrevistas de levantamiento del Capítulo II. Las dos sesiones se editaron en un único video consolidado, publicado en Microsoft Stream, en el que cada sesión aparece completa y precedida por una tarjeta de título con los datos de la persona, su segmento objetivo y la fecha de la entrevista.
