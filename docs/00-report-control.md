@@ -73,7 +73,7 @@ Capturas de Contributors sobre `develop`, filtro «Last 3 months», sin commits 
 
 ## Evidencia del incremento TB2 al 01/12/2026
 
-El frontend integró [PR #1](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/pull/1), commit `3e4c5fc`, y la API integró [PR #2](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-platform/pull/2), commit `9b6bbe0`, el 30/11/2026 a las 22:21 UTC−5. Las capturas se obtuvieron el 01/12/2026 desde la cuenta del coordinador. La fecha del merge se toma del historial Git, no del rótulo relativo del navegador.
+El frontend integró [PR #1](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/pull/1), commit `f790806`, y la API integró [PR #2](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-platform/pull/2), commit `9b6bbe0`, el 30/11/2026 a las 22:21 UTC−5. Las capturas se obtuvieron el 01/12/2026 desde la cuenta del coordinador. La fecha del merge se toma del historial Git, no del rótulo relativo del navegador.
 
 ![Figura CI-1. PR #1 del frontend integrado en develop; no acredita un despliegue de producción.](assets/chapter-5/sprint-4/cierre-2026-12-01/frontend-pr-1-integrado.jpg)
 
