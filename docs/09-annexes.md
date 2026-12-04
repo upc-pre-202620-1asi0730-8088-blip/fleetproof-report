@@ -194,7 +194,7 @@ Rama consultada: `feature/sprint2-mock-api`.
 
 ### Evidencias actuales al 03/12/2026
 
-Las capturas siguientes fueron tomadas en Brave, con la sesión GitHub del coordinador. Contributors muestra el acumulado y excluye merges; el último agregado semanal visible termina en noviembre. Los nuevos PR y el historial de develop complementan el gráfico. La captura no se interpreta como validación de todos los aportes o de una publicación final.
+Las capturas siguientes fueron tomadas en el navegador sobre la vista pública de GitHub. Contributors muestra el acumulado y excluye merges; el último agregado semanal visible termina en noviembre. Los nuevos PR y el historial de develop complementan el gráfico. La captura no se interpreta como validación de todos los aportes o de una publicación final.
 
 ![Figura H-N1. Informe: Contributors consultado el 03/12/2026, con rama y período visibles.](assets/chapter-5/sprint-4/cierre-2026-12-01/fleetproof-report-insights.jpg)
 
