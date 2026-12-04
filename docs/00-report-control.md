@@ -10,7 +10,6 @@
 | v2.0.0 | 2026-11-25 | BLIP | Normalización administrativa del número de versión del informe acumulado AV1, TB1 y AV2; sin cambios de contenido entre v1.0.0 y v4.0.0. |
 | v3.0.0 | 2026-11-25 | BLIP | Normalización administrativa del número de versión del informe acumulado AV1, TB1 y AV2; sin cambios de contenido entre v1.0.0 y v4.0.0. |
 | v4.0.0 | 2026-12-03 | BLIP | Versión final del informe TB2: consolida los capítulos, evidencias y correcciones documentales incorporadas por el equipo. |
-| v4.1.0 | 2026-12-03 | BLIP | Corrección de evidencias: capturas de GitHub del 03/12 sin coautor externo, Sprint 1 Goal en español, diagramas del capítulo IV restaurados, enlaces roto corregidos y PDF regenerado. |
 
 # Project Report Collaboration Insights
 
