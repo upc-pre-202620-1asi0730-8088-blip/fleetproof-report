@@ -360,7 +360,6 @@ Roxana percibe que la confianza del cliente depende de la claridad y confiabilid
 
 En esta sección se registran los As-is Scenario Maps elaborados para representar la situación actual de los actores vinculados al problema de FleetProof, antes de introducir la solución propuesta por BLIP. Los mapas se construyeron con una estructura de tres niveles: acciones realizadas, pensamientos del usuario y emociones experimentadas durante el proceso. Esta lectura permite identificar puntos de dolor, necesidades de información y oportunidades para el diseño posterior de requisitos, historias de usuario y flujos de la aplicación web.
 
-Los mapas enviados deben tratarse como evidencia visual de trabajo del equipo. Antes de la entrega final, se recomienda reemplazar o complementar las descripciones preliminares con hallazgos obtenidos en entrevistas reales, indicando fecha, herramienta utilizada, integrantes participantes y enlace al tablero original.
 
 #### Segmento 2: responsables de flotas pequeñas y medianas
 
@@ -386,7 +385,7 @@ Este mapa muestra el proceso de una persona que identifica interés por un vehí
 
 Figura 2.X. As-is Scenario Map para vendedor o equipo comercial.
 
-Fuente y enlace al artefacto: tablero elaborado por el equipo en Miro. URL: [COMPLETAR].
+Fuente: tablero elaborado por el equipo en Miro.
 
 Este mapa describe el trabajo de un vendedor o equipo comercial que recibe información del vehículo, revisa registros disponibles, valida antecedentes, prepara información comercial y atiende al cliente. Aunque este actor no necesariamente constituye un segmento independiente, ayuda a comprender el valor de la transparencia en procesos de compraventa y puede alimentar historias vinculadas a reportes compartibles y evidencia confiable.
 
