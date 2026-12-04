@@ -12,12 +12,12 @@ En esta sección se detallan las herramientas y plataformas de software adoptada
 | **Figma** | SaaS (Nube) | Herramienta de diseño de interfaces vectoriales y prototipado empleada para definir la guía de estilos visuales, *wireframes*, *mock-ups* y los flujos de interacción del *Landing Page* y la aplicación web. | Product UX/UI Design | [https://figma.com/](https://figma.com/) |
 | **HackMD (HackMD.io)** | SaaS (Nube) | Entorno de edición colaborativa en tiempo real en formato Markdown, utilizado para redactar, revisar y sincronizar colectivamente el contenido de las secciones del informe de proyecto. | Project Documentation & Reporting | [https://hackmd.io/](https://hackmd.io/) |
 | **GitHub** | SaaS (Nube) | Plataforma de alojamiento de repositorios Git utilizada para la gestión centralizada del código fuente, aplicación del flujo *GitFlow*, seguimiento de *commits*, métricas de contribución y control de versiones del informe del proyecto. | Source Code Management & Collaboration | [https://github.com/](https://github.com/) |
-| **Trello** | SaaS | Organización del backlog y consulta de tableros. | Project Management | https://trello.com/ |
-| **UXPressia** | SaaS | User Personas, Journey Maps y mapas de experiencia. | UX Research | https://uxpressia.com/ |
-| **Node.js / npm** | Local | Ejecución de Vue/Vite y pruebas JavaScript; versión compatible con package.json. | Frontend Development | https://nodejs.org/ |
-| **.NET SDK / EF Core** | Local | Compilación ASP.NET Core, pruebas y migraciones. | Backend Development | https://dotnet.microsoft.com/download |
-| **PostgreSQL / Docker** | Local y nube | Persistencia y base desechable para pruebas; se distingue de producción. | Data / Integration Testing | https://www.postgresql.org/ / https://www.docker.com/ |
-| **Netlify / Render / GitHub Pages** | SaaS | Publicación de frontend, API y landing. | Deployment | https://www.netlify.com/ / https://render.com/ / https://pages.github.com/ |
+| **Trello** | SaaS | Organización del backlog y consulta de tableros. | Project Management | [Trello](https://trello.com/) |
+| **UXPressia** | SaaS | User Personas, Journey Maps y mapas de experiencia. | UX Research | [UXPressia](https://uxpressia.com/) |
+| **Node.js / npm** | Local | Ejecución de Vue/Vite y pruebas JavaScript; versión compatible con package.json. | Frontend Development | [Node.js](https://nodejs.org/) |
+| **.NET SDK / EF Core** | Local | Compilación ASP.NET Core, pruebas y migraciones. | Backend Development | [.NET](https://dotnet.microsoft.com/download) |
+| **PostgreSQL / Docker** | Local y nube | Persistencia y base desechable para pruebas; se distingue de producción. | Data / Integration Testing | [PostgreSQL](https://www.postgresql.org/) / [Docker](https://www.docker.com/) |
+| **Netlify / Render / GitHub Pages** | SaaS | Publicación de frontend, API y landing. | Deployment | [Netlify](https://www.netlify.com/) / [Render](https://render.com/) / [GitHub Pages](https://pages.github.com/) |
 
 ### 5.1.2 Source Code Management
 
@@ -148,7 +148,7 @@ A continuación se presenta el resumen formal de la reunión de planificación d
 | **Sprint 0 Review Summary** | Al tratarse del primer sprint del ciclo de desarrollo, no existe un incremento de software previo sujeto a revisión formal. El equipo consolidó los requerimientos iniciales, los arquetipos de usuario y las directrices de diseño visual en Figma. |
 | **Sprint 0 Retrospective Summary** | Como retrospectiva previa, el equipo acordó estandarizar el flujo de trabajo mediante ramas GitFlow y Conventional Commits para evitar conflictos de integración en el repositorio del informe y del producto. |
 | **Sprint Goal & User Stories** | |
-| **Sprint 1 Goal** | Our focus is on presenting FleetProof and its service offering to potential users.<br>We believe it delivers a clear understanding of vehicle information and fleet monitoring services to individual and business visitors.<br>This will be confirmed when visitors can navigate the published landing page, identify the offering for their segment and access its call to action. |
+| **Sprint 1 Goal** | Nuestro objetivo es presentar FleetProof y su propuesta de valor a los usuarios potenciales.<br>Creemos que brinda una comprensión clara de los servicios de información vehicular y monitoreo de flotas para visitantes particulares y empresariales.<br>Sabremos que lo logramos cuando los visitantes puedan navegar por la landing page publicada, identificar la oferta para su segmento y acceder a su llamado a la acción. |
 | **Sprint 1 Velocity** | 11 Story Points |
 | **Sum of Story Points** | 11 Story Points |
 
@@ -180,7 +180,7 @@ En esta sección se presenta el Sprint Backlog correspondiente al Sprint 1, deta
 ###### Tablero de Gestión del Sprint 1
 
 Para el control del flujo de trabajo y seguimiento ágil bajo Kanban/Scrum, el registro histórico enlaza un espacio de Miro:
-* **Enlace público al tablero de gestión:** https://miro.com/welcomeonboard/UGpPdEgzanRlS0RmMFBmWXpyclVZeHJiQVhRRjI0dTZpV0I0czlPeWNyUnVVdWJOcXF3eE8rTEZKMnNBaW1jb1hVYkptMmpacEpSWE0zMXBlcGVEQjNXS2xZSFczaFM3dnl6c3dmVnNJdlY5akRQMjhSZVFOanFHWGhnUVhycVN0R2lncW1vRmFBVnlLcVJzTmdFdlNRPT0hdjE=?share_link_id=821007824686
+* **Enlace público al tablero de gestión:** [Tablero en Miro](https://miro.com/welcomeonboard/UGpPdEgzanRlS0RmMFBmWXpyclVZeHJiQVhRRjI0dTZpV0I0czlPeWNyUnVVdWJOcXF3eE8rTEZKMnNBaW1jb1hVYkptMmpacEpSWE0zMXBlcGVEQjNXS2xZSFczaFM3dnl6c3dmVnNJdlY5akRQMjhSZVFOanFHWGhnUVhycVN0R2lncW1vRmFBVnlLcVJzTmdFdlNRPT0hdjE=?share_link_id=821007824686)
 
 ![image](https://hackmd.io/_uploads/SypwBBUFMx.png)
 
@@ -569,7 +569,7 @@ El incremento de AV2 conecta la Web Application Vue con los Web Services de Flee
 | **Sprint Goal & User Stories** |• US006: Manage user access (3 SP) <br> • US007: View plan usage (2 SP) <br> •US008: Register vehicle (3 SP) <br> •US020: Provide vehicle report API (5 SP) <br> •T-ACL: Fleet Entitlement ACL & Persistence Integration (5 SP) |
 | **Sprint Goal & User Stories** | |
 | Sprint 3 Goal | Nuestro objetivo es habilitar en FleetProof la activación de planes, el registro de vehículos y su asignación a una flota. Creemos que esto ofrece una gestión de flotas segura, privada para cada cuenta y con información que se guarda de forma permanente para los usuarios que cuentan con una suscripción activa. <br> Sabremos que lo logramos cuando una asignación siga visible después de actualizar la página, no pueda ser vista ni modificada por otras cuentas, y la plataforma impida registrar cambios en las flotas si el usuario no tiene un plan activo. |
-| Sprint 3 Velocity | 21 Story Points de capacidad consignada en el registro de planificación. |
+| Sprint 3 Velocity | 18 Story Points de capacidad consignada en el registro de planificación. |
 | Sum of Story Points | 18 Story Points comprometidos: 13 de historias de usuario y 5 del trabajo técnico identificado en el cuadro. La capacidad disponible no implica aceptación ni velocidad lograda. |
 
 Historias seleccionadas para el Sprint 3, con los mismos Story Id de la tabla de 5.2.3.3:
@@ -894,15 +894,15 @@ El incremento integrado en develop incorpora el catálogo vPIC mediante ACL, idi
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |---|---|---|---|---|---|
-| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `develop` | [3e4c5fc](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/3e4c5fc77d369454804bf9ebdb37d9a671af5397) | Merge pull request #1 from upc-pre-202620-1asi0730-8088-blip/feature/tb2/servicio-externo | feat: integrar catálogo de vehículos y base compartida TB2 | 2026-11-30 22:21 UTC−5 |
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `develop` | [f790806](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/f790806526bbe2ea475a373ca6f815817d989da3) | Merge pull request #1 from upc-pre-202620-1asi0730-8088-blip/feature/tb2/servicio-externo | feat: integrar catálogo de vehículos y base compartida TB2 | 2026-11-30 22:21 UTC−5 |
 | [fleetproof-platform](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-platform) | `develop` | [9b6bbe0](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-platform/commit/9b6bbe053a0f1afe1daefe616df78c6733d5caaf) | Merge pull request #2 from upc-pre-202620-1asi0730-8088-blip/feature/tb2/servicio-externo | feat: integrar catálogo vPIC mediante ACL | 2026-11-30 22:21 UTC−5 |
-| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/reportes-es-en` | [3d23278](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/3d23278df6dde192a22a62fb1bc96962ca50b809) | fix: mark missing report sources explicitly and hide their actions | Missing sources were flagged as simulated to hide their links, which mislabelled them and still allowed opening a case on absent data. Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> | 2026-12-01 10:49 UTC−5 |
-| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/reportes-es-en` | [2682fdb](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/2682fdb755be7618d38c23ff0e3afc14c593d10b) | fix: translate full demo vehicle summary in English reports | The store builds summaries as 'Placa X. Marca ..., modelo ..., año ....', which the previous plate-only pattern left untranslated. Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> | 2026-12-01 10:49 UTC−5 |
-| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/reportes-es-en` | [7d08321](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/7d08321a4236505d79c628fedeb08d9153bc4f38) | test: cover report localization, missing sources and PDF language | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> | 2026-12-01 10:49 UTC−5 |
-| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/reportes-es-en` | [6e4ede0](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/6e4ede0453f68c5d7761b62498505b0f669340f2) | feat: pass active locale to report detail and PDF download | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> | 2026-12-01 10:49 UTC−5 |
-| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/reportes-es-en` | [0384a46](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/0384a46b570d686aad7e2b7dc2bfc8df70420ce3) | feat: generate report PDF in the selected language | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> | 2026-12-01 10:49 UTC−5 |
-| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/reportes-es-en` | [6a49b37](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/6a49b37031dfe1cc6e2afc9488973385a6bfc17d) | feat: localize report findings and flag missing sources as unavailable | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> | 2026-12-01 10:49 UTC−5 |
-| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/reportes-es-en` | [f21ccee](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/f21ccee7498920ee4d570ff93e48888325a50baa) | feat: add bilingual report copy and known demo translations | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> | 2026-12-01 10:49 UTC−5 |
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/reportes-es-en` | [000d07c](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/000d07c5eac621d94171662e733cd6f402ae1ab2) | fix: mark missing report sources explicitly and hide their actions | Missing sources were flagged as simulated to hide their links, which mislabelled them and still allowed opening a case on absent data. | 2026-12-01 10:49 UTC−5 |
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/reportes-es-en` | [1042253](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/1042253a42e010e47767944fb6c21e138fa59a52) | fix: translate full demo vehicle summary in English reports | The store builds summaries as 'Placa X. Marca ..., modelo ..., año ....', which the previous plate-only pattern left untranslated. | 2026-12-01 10:49 UTC−5 |
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/reportes-es-en` | [f526fa3](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/f526fa33b2e3ea70b86c14e7f73c29aa613ae940) | test: cover report localization, missing sources and PDF language | — | 2026-12-01 10:49 UTC−5 |
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/reportes-es-en` | [f678482](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/f67848224ca346d8a6af495192128c495d36cd46) | feat: pass active locale to report detail and PDF download | — | 2026-12-01 10:49 UTC−5 |
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/reportes-es-en` | [ccb1418](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/ccb1418ecdf69a8fde3b968873dccb45391c7857) | feat: generate report PDF in the selected language | — | 2026-12-01 10:49 UTC−5 |
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/reportes-es-en` | [9a777c7](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/9a777c7e418c7eaa1576d0da5006a629efe67b1e) | feat: localize report findings and flag missing sources as unavailable | — | 2026-12-01 10:49 UTC−5 |
+| [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/reportes-es-en` | [3e46207](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/3e4620717434a8e44ffbe752da61df8e29998da0) | feat: add bilingual report copy and known demo translations | — | 2026-12-01 10:49 UTC−5 |
 | [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/responsive-accesibilidad` | [782b9b5](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/782b9b552f61725ce3afd81dbc373c8a3f7a7070) | feat(accessibility): improve dashboard labels and responsive layout | Sin cuerpo adicional. | 2026-12-01 17:58 UTC−5 |
 | [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/responsive-accesibilidad` | [f0d7411](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/f0d7411290b3d11fc7c7f5f7b434de660c1e3afb) | feat(accessibility): improve mobile keyboard navigation | Sin cuerpo adicional. | 2026-12-01 17:58 UTC−5 |
 | [fleetproof-webapp](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp) | `feature/sprint4/historial-monitoring` | [f826cc4](https://github.com/upc-pre-202620-1asi0730-8088-blip/fleetproof-webapp/commit/f826cc4a94daa561f6e5e182ff288f56d4714955) | fix(monitoring): keep check history table inside the dialog on small screens | Sin cuerpo adicional. | 2026-12-01 17:40 UTC−5 |
@@ -936,13 +936,9 @@ Figura 5.2.4-PR2. Harrison: historial; PR #2 integrado en develop.
 
 Figura 5.2.4-PR3. Rodrigo: CSV; PR #3 integrado en develop.
 
-![PR #4 integrado — Becerra: accesibilidad y responsive](assets/chapter-5/sprint-4/cierre-2026-12-01/frontend-pr-4-integrado.jpg)
 
-Figura 5.2.4-PR4. Becerra: accesibilidad y responsive; PR #4 integrado en develop.
 
-![PR #5 integrado — Daniel: reportes ES/EN](assets/chapter-5/sprint-4/cierre-2026-12-01/frontend-pr-5-integrado.jpg)
 
-Figura 5.2.4-PR5. Daniel: reportes ES/EN; PR #5 integrado en develop.
 #### 5.2.4.5 Execution Evidence for Sprint Review
 
 | Comprobación local | Resultado |
@@ -1077,29 +1073,29 @@ Figura 5.2.4-5. Swagger UI local con autenticación Bearer y descripciones por o
 La URL pública de [OpenAPI](https://fleetproof-platform.onrender.com/openapi/v1.json) respondió 200 el 01/12/2026, y, después del despliegue de main, contiene estas rutas. La publicación posterior en main incorporó esas rutas: Swagger responde 200 y el catálogo requiere autenticación (401 sin sesión). El resultado 404 pertenece a la comprobación anterior al despliegue. Los resultados funcionales con sesión citados corresponden a la prueba local. Los errores 401 y 400 citados arriba se comprobaron en ese entorno.
 #### 5.2.4.7 Software Deployment Evidence for Sprint Review
 
-El 01/12/2026 se integró el corte probado de develop a main mediante los PR #3 de API, #6 de frontend y #19 del informe. Netlify y Render publicaron automáticamente el nuevo código. La actualización de la documentación de Swagger conserva las solicitudes en el origen HTTPS mediante un servidor relativo.
+El 01/12/2026 se integró el corte probado de develop a main mediante los PR #3 de API, #6 de frontend y #19 del informe. El 03/12/2026 se integró un nuevo corte mediante los PR #11 del frontend, #15 de la API y #20 del landing; Netlify y Render publicaron ese código. Netlify y Render publicaron automáticamente el nuevo código. La actualización de la documentación de Swagger conserva las solicitudes en el origen HTTPS mediante un servidor relativo.
 
 | Producto | Publicación y resultado | Código / evidencia |
 |---|---|---|
 | Landing Page | [GitHub Pages](https://upc-pre-202620-1asi0730-8088-blip.github.io/fleetproof-website/), HTTP 200. | Main y develop en `6bd737c`; no había cambios nuevos por integrar. About the Product está incrustado; About the Team aún requiere su enlace YouTube. |
-| Web Application | [Netlify](https://zesty-sorbet-f6d433.netlify.app/login), HTTP 200. | Producción `main @44a8bcd`, deploy [6b0f5958176ff3c7b8683583](https://app.netlify.com/projects/zesty-sorbet-f6d433/deploys/6b0f5958176ff3c7b8683583). El bundle contiene la ruta del catálogo y la base real de Render. |
-| Web Services | [Health](https://fleetproof-platform.onrender.com/api/v1/health), HTTP 200; [Swagger](https://fleetproof-platform.onrender.com/swagger/index.html), HTTP 200. | OpenAPI anuncia 1.1.0 e incluye las rutas del catálogo. Una solicitud anónima a makes responde 401; no 404. Publicación inicial del corte main `a199f8e`, seguida de corrección documental HTTPS. |
+| Web Application | [Netlify](https://zesty-sorbet-f6d433.netlify.app/login), HTTP 200. | Producción `main @fe08890`, deploy [6b122fc2a7c51c3cec3c481b](https://app.netlify.com/projects/zesty-sorbet-f6d433/deploys/6b122fc2a7c51c3cec3c481b). El bundle contiene la ruta del catálogo y la base real de Render. |
+| Web Services | [Health](https://fleetproof-platform.onrender.com/api/v1/health), HTTP 200; [Swagger](https://fleetproof-platform.onrender.com/swagger/index.html), HTTP 200. | OpenAPI anuncia 2.0.0 e incluye las rutas del catálogo. Una solicitud anónima a makes responde 401; no 404. Publicación inicial del corte main `a199f8e`, seguida de corrección documental HTTPS. |
 | Informe | PDF y fuentes en main. | PR #18 integra la revisión de Sprint 4 en develop y PR #19 publica ese corte en main. Este apartado añade las capturas de cierre por una feature de capítulo 5. |
 | Mock histórico | Main y develop normalizados mediante PR #1 y #2. | Conserva la simulación del Sprint 2. No es el backend que consume la Web App actual. |
 
 La disponibilidad pública y la publicación del código no equivalen a una prueba autenticada completa de ambos segmentos. Las cuentas del Anexo G se documentan todavía como locales; no se declaran públicas por el despliegue.
 
-![Producción de Netlify desde main, commit 44a8bcd.](assets/chapter-5/sprint-4/cierre-2026-12-01/netlify-main-publicado.jpg)
+![Producción de Netlify desde main, commit fe08890.](assets/chapter-5/sprint-4/cierre-2026-12-01/netlify-main-publicado.jpg)
 
-Producción de Netlify desde main, commit 44a8bcd.
+Producción de Netlify desde main, commit fe08890.
 
 ![Pantalla pública del frontend actualizado.](assets/chapter-5/sprint-4/cierre-2026-12-01/frontend-main-publicado.jpg)
 
 Pantalla pública del frontend actualizado.
 
-![Swagger público de la API actualizada, versión 1.1.0.](assets/chapter-5/sprint-4/cierre-2026-12-01/render-swagger-main-final.jpg)
+![Swagger público de la API actualizada, versión 2.0.0.](assets/chapter-5/sprint-4/cierre-2026-12-01/render-swagger-main-final.jpg)
 
-Swagger público de la API actualizada, versión 1.1.0.
+Swagger público de la API actualizada, versión 2.0.0.
 
 #### 5.2.4.8 Team Collaboration Insights during Sprint
 
@@ -1142,7 +1138,7 @@ Figura 5.2.4-C1. Merge del frontend hacia develop.
 
 Figura 5.2.4-C2. Merge de la API hacia develop.
 
-**Cierre de ramas y actividad.** Los avances de develop se publicaron en main por PR. Las capturas nuevas de Contributors y commits de los cinco repositorios están en el Anexo H, apartado Corte de publicación en main. La landing no tuvo cambios nuevos; el mock recibió una aclaración documental real y conserva el comportamiento histórico.
+**Cierre de ramas y actividad.** Los avances de develop se publicaron en main por PR. Las capturas de Contributors, commits, PR y releases de los cinco repositorios están en el Anexo H. La landing no tuvo cambios nuevos; el mock recibió una aclaración documental real y conserva el comportamiento histórico.
 ## 5.3 Validation Interviews
 
 Se registran las entrevistas de validación de AV2, separadas de las entrevistas de levantamiento del Capítulo II. Las dos sesiones se editaron en un único video consolidado, publicado en Microsoft Stream, en el que cada sesión aparece completa y precedida por una tarjeta de título con los datos de la persona, su segmento objetivo y la fecha de la entrevista.
