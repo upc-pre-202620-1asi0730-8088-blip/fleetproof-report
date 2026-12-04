@@ -1,0 +1,40 @@
+erDiagram
+fleets {
+ uuid id PK
+ uuid user_id FK
+ varchar name
+}
+fleet_vehicle_assignments {
+ uuid id PK
+ uuid user_id FK
+ uuid fleet_id FK
+ uuid vehicle_id FK "UQ compuesto con user_id"
+ varchar responsible
+}
+vehicles {
+ uuid id PK
+ uuid user_id FK
+ varchar plate "UQ compuesto con user_id"
+ varchar type
+ varchar site
+ varchar owner
+ varchar risk
+ boolean monitored
+}
+resolution_cases {
+ uuid id PK
+ uuid user_id FK
+ jsonb data
+}
+users {
+ uuid id PK
+ varchar username
+ varchar normalized_username UK
+ text password_hash
+ int session_version
+}
+users ||--o{ vehicles : posee
+users ||--o{ fleets : posee
+fleets ||--o{ fleet_vehicle_assignments : contiene
+vehicles ||--o| fleet_vehicle_assignments : asignado
+users ||--o{ resolution_cases : gestiona

@@ -1,0 +1,28 @@
+classDiagram
+class Fleet {
+ +Guid Id
+ +Guid AccountId
+ +string Name
+}
+class FleetAssignment {
+ +Guid Id
+ +Guid AccountId
+ +Guid FleetId
+ +Guid VehicleId
+ +string Responsible
+}
+class ResolutionCase {
+ +Guid Id
+ +Guid AccountId
+ +string Data
+}
+class FleetEndpoints
+class CaseEndpoints
+class IFleetEntitlements {
+<<interface>>
++CanManageFleetAsync(Guid, CancellationToken) Task~bool~
+}
+FleetEndpoints ..> IFleetEntitlements : autoriza
+FleetEndpoints ..> Fleet : persiste
+FleetEndpoints ..> FleetAssignment : asigna
+CaseEndpoints ..> ResolutionCase : valida y guarda

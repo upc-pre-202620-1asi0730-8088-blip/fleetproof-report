@@ -1,0 +1,42 @@
+erDiagram
+vehicle_monitorings {
+ uuid id PK
+ uuid user_id FK
+ jsonb data
+ uuid vehicle_id FK
+ boolean active
+}
+monitoring_checks {
+ uuid id PK
+ uuid user_id FK
+ uuid monitoring_id FK
+ timestamptz checked_at "UQ compuesto con monitoring_id"
+ varchar result
+}
+monitoring_alerts {
+ uuid id PK
+ uuid user_id FK
+ jsonb data
+}
+vehicles {
+ uuid id PK
+ uuid user_id FK
+ varchar plate "UQ compuesto con user_id"
+ varchar type
+ varchar site
+ varchar owner
+ varchar risk
+ boolean monitored
+}
+users {
+ uuid id PK
+ varchar username
+ varchar normalized_username UK
+ text password_hash
+ int session_version
+}
+users ||--o{ vehicles : posee
+users ||--o{ vehicle_monitorings : configura
+vehicles ||--o{ vehicle_monitorings : monitoreado
+users ||--o{ monitoring_alerts : recibe
+vehicle_monitorings ||--o{ monitoring_checks : registra

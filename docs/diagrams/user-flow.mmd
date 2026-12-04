@@ -1,0 +1,23 @@
+flowchart TD
+ A(["Usuario autenticado"]) --> B["Ingresar placa"]
+ B --> C{"Formato aceptado?"}
+ C -->|No| B
+ C -->|Si| D["Crear consulta pendiente"]
+ D --> E["Mostrar QR no pagable"]
+ E --> F{"Confirma pago simulado?"}
+ F -->|No| E
+ F -->|Si| G["Backend: processing y ReadyAt"]
+ G --> H["Consultar progreso persistido"]
+ H --> I{"Publicado?"}
+ I -->|No| H
+ I -->|Si| J["Mostrar y descargar PDF"]
+ J --> K{"Desea monitorear?"}
+ K -->|No| Z(["Reporte disponible en historial"])
+ K -->|Si| L["Agregar a Flota"]
+ L --> M{"Plan vigente y minimo empresarial cumplido?"}
+ M -->|No| N["Elegir plan; empresa desde 5 vehiculos registrados"]
+ N --> O["Confirmar pago simulado de suscripcion"]
+ O --> P["Backend valida propietario y cobertura"]
+ M -->|Si| P
+ P --> Q["Guardar placa sin duplicar y activar monitoreo"]
+ Q --> R(["Monitoreo activo; revisiones desde la vista abierta"])

@@ -1,0 +1,29 @@
+classDiagram
+class Subscription {
+ +Guid Id
+ +Guid AccountId
+ +string Service
+ +string Plan
+ +string Audience
+ +string Status
+ +DateTime StartsAt
+ +DateTime ExpiresAt
+ +int VehicleLimit
+ +decimal UnitPrice
+ +decimal TotalAmount
+ +string PaymentStatus
+ ~Configure(ModelBuilder)
+}
+class ISubscriptionAccessQuery {
+<<interface>>
++FleetAccessAsync(Guid, CancellationToken) Task~SubscriptionAccess~
+}
+class SubscriptionAccessQuery
+class SubscriptionAccess {
+<<enumeration>>
+NotCovered
+Covered
+}
+SubscriptionAccessQuery ..|> ISubscriptionAccessQuery : implementa
+SubscriptionAccessQuery ..> Subscription : consulta estado
+note for Subscription "Empresa: plan activo y pagado; minimo cinco vehiculos propios. Descuento del 15 por ciento calculado por el catalogo de la SPA."

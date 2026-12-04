@@ -1,0 +1,14 @@
+erDiagram
+vehicle_reports {
+ uuid id PK
+ uuid user_id FK
+ jsonb data
+}
+users {
+ uuid id PK
+ varchar username
+ varchar normalized_username UK
+ text password_hash
+ int session_version
+}
+users ||--o{ vehicle_reports : solicita

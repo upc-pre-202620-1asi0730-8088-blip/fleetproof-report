@@ -1,0 +1,29 @@
+@startuml
+!include <C4/C4_Component>
+LAYOUT_TOP_DOWN()
+skinparam dpi 140
+skinparam defaultFontName Arial
+skinparam wrapWidth 220
+ title FleetProof — Componentes dentro de la SPA Vue
+ Container_Boundary(spa, "Web Application — SPA") {
+ Component(router, "Vue Router y layout", "Vue Router / Vue", "Rutas, menu, idioma y dashboard")
+ Component(report, "Consulta y reportes", "Vue + Pinia", "Placa, QR, progreso, PDF y alta a Flota")
+ Component(fleet, "Flota y casos", "Vue + Pinia", "Vehiculos, CSV, asignaciones y resolucion")
+ Component(sub, "Suscripciones", "Vue + Pinia", "Planes por periodo y descuento del 15 por ciento desde 5 vehiculos")
+ Component(mon, "Monitoreo y alertas", "Vue + Pinia", "Revisiones desde la vista y lectura de alertas")
+ Component(http, "BaseApi e iamInterceptor", "Axios", "HTTP y token de sesion")
+ Component(iam, "User Management", "Vue + Pinia", "Registro, acceso, perfil y guardia de rutas")
+ }
+ Container_Ext(api, "FleetProof API", "ASP.NET Core", "Reglas y datos por cuenta")
+ Rel(router, report, "Navega")
+ Rel(router, fleet, "Navega")
+ Rel(router, sub, "Navega")
+ Rel(router, mon, "Navega")
+ Rel(router, iam, "Valida acceso")
+ Rel(report, http, "Consulta y registra")
+ Rel(fleet, http, "Gestiona datos")
+ Rel(sub, http, "Guarda suscripciones")
+ Rel(mon, http, "Revisa cambios")
+ Rel(iam, http, "Autentica")
+ Rel(http, api, "HTTP / JSON")
+@enduml

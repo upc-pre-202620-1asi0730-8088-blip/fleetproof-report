@@ -1,0 +1,134 @@
+[
+  {
+    "name": "c4-context",
+    "title": "C4 · Contexto",
+    "kind": "arquitectura",
+    "evidence": "fleetproof-webapp/src/router.js; fleetproof-platform/Program.cs"
+  },
+  {
+    "name": "c4-container",
+    "title": "C4 · Contenedores",
+    "kind": "arquitectura",
+    "evidence": "Program.cs; vite.config.js; netlify.toml; compose.yaml"
+  },
+  {
+    "name": "c4-spa-components",
+    "title": "C4 · Componentes de la SPA",
+    "kind": "arquitectura",
+    "evidence": "src/router.js; src/shared/infrastructure/base-api.js; stores Pinia"
+  },
+  {
+    "name": "c4-api-components",
+    "title": "C4 · Componentes de la API",
+    "kind": "arquitectura",
+    "evidence": "Program.cs; Shared/FleetProofDb.cs; *Endpoints.cs"
+  },
+  {
+    "name": "wireflow",
+    "title": "Wireflow de la aplicación",
+    "kind": "ux",
+    "evidence": "src/report-management/presentation/views/*.vue"
+  },
+  {
+    "name": "user-flow",
+    "title": "User Flow · Consulta y monitoreo",
+    "kind": "ux",
+    "evidence": ""
+  },
+  {
+    "name": "classes-vehicle",
+    "title": "vehicle · Clases",
+    "kind": "clases",
+    "evidence": ""
+  },
+  {
+    "name": "classes-fleet",
+    "title": "fleet · Clases",
+    "kind": "clases",
+    "evidence": ""
+  },
+  {
+    "name": "classes-report",
+    "title": "report · Clases",
+    "kind": "clases",
+    "evidence": ""
+  },
+  {
+    "name": "classes-monitoring",
+    "title": "monitoring · Clases",
+    "kind": "clases",
+    "evidence": ""
+  },
+  {
+    "name": "classes-subscription",
+    "title": "subscription · Clases",
+    "kind": "clases",
+    "evidence": ""
+  },
+  {
+    "name": "classes-iam",
+    "title": "iam · Clases",
+    "kind": "clases",
+    "evidence": ""
+  },
+  {
+    "name": "database-vehicle",
+    "title": "Base de datos · vehicle",
+    "kind": "datos",
+    "evidence": ""
+  },
+  {
+    "name": "database-fleet",
+    "title": "Base de datos · fleet",
+    "kind": "datos",
+    "evidence": ""
+  },
+  {
+    "name": "database-subscription",
+    "title": "Base de datos · subscription",
+    "kind": "datos",
+    "evidence": ""
+  },
+  {
+    "name": "database-report",
+    "title": "Base de datos · report",
+    "kind": "datos",
+    "evidence": ""
+  },
+  {
+    "name": "database-monitoring",
+    "title": "Base de datos · monitoring",
+    "kind": "datos",
+    "evidence": ""
+  },
+  {
+    "name": "database-iam",
+    "title": "Base de datos · iam",
+    "kind": "datos",
+    "evidence": ""
+  },
+  {
+    "name": "c4-landing-components",
+    "title": "C4 · Componentes de la Landing",
+    "kind": "arquitectura",
+    "evidence": "fleetproof-landing-page/index.html; css; js"
+  },
+  {
+    "name": "classes-frontend",
+    "title": "Frontend · Entidades y adaptadores",
+    "kind": "clases",
+    "evidence": "src/*/domain/model; src/report-management/infrastructure"
+  },
+  {
+    "name": "domain-overview",
+    "title": "Domain Overview por contexto",
+    "kind": "clases",
+    "format": "plantuml",
+    "evidence": "Entidades C# y referencias Guid"
+  },
+  {
+    "name": "eventstorming-current",
+    "title": "Design-Level Event Storming",
+    "kind": "dominio"
+  }
+]
