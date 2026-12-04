@@ -240,5 +240,4 @@
     - [H.4 Landing — fleetproof-website](docs/09-annexes.md#h4-landing--fleetproof-website)
     - [H.5 Mock API — fleetproof-mock-platform](docs/09-annexes.md#h5-mock-api--fleetproof-mock-platform)
 
-- [Evidencias GitHub actuales al 03/12/2026](docs/09-annexes.md#evidencias-actuales-al-03122026)
 
