@@ -1,0 +1,25 @@
+classDiagram
+class VehicleReport {
+ +Guid Id
+ +Guid AccountId
+ +string Data
+}
+class ReportEndpoints
+class ReportResource {
++Guid Id
++Guid VehicleId
++string Plate
++string Status
++string PaymentStatus
++DateTimeOffset ReadyAt
+}
+class Finding {
++string Source
++string Result
++string Summary
++bool Simulated
+}
+ReportResource "1" *-- "0..12" Finding : findings
+ReportEndpoints ..> VehicleReport : escribe documento
+ReportEndpoints ..> ReportResource : valida
+note for ReportResource "DTO Resource privado dentro de ReportEndpoints; VehicleId y ReadyAt admiten null. Se almacena como JSONB."

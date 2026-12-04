@@ -1,0 +1,31 @@
+@startuml
+!include <C4/C4_Component>
+LAYOUT_TOP_DOWN()
+skinparam dpi 140
+skinparam defaultFontName Arial
+skinparam wrapWidth 220
+ title FleetProof — Componentes dentro de la API monolitica
+ Container_Boundary(api, "RESTful API — ASP.NET Core") {
+ Component(report, "ReportEndpoints", "Minimal API", "Consulta, pago simulado, progreso y reportes")
+ Component(vehicle, "VehicleEndpoints y ReportVehicleRegistration", "C#", "Vehiculos y alta idempotente desde reporte")
+ Component(fleet, "FleetEndpoints y CaseEndpoints", "Minimal API", "Flotas, asignaciones y casos")
+ Component(sub, "SubscriptionEndpoints y SubscriptionAccessQuery", "C#", "Planes pagados y minimo empresarial de cinco")
+ Component(acl, "SubscriptionEntitlementsAdapter", "ACL", "Traduce cobertura a IFleetEntitlements")
+ Component(mon, "MonitoringEndpoints", "Minimal API", "Revisiones, cambios, alertas e historial")
+ Component(db, "FleetProofDb y OwnedDocuments", "EF Core / Npgsql", "Persistencia relacional y JSONB")
+ Component(iam, "AccountEndpoints y BearerToken", "ASP.NET Core Identity", "Credenciales, sesion y propietario")
+ }
+ ContainerDb_Ext(pg, "PostgreSQL", "PostgreSQL", "Persistencia")
+ Rel(report, vehicle, "IReportVehicleRegistration")
+ Rel(report, acl, "IFleetEntitlements")
+ Rel(fleet, acl, "IFleetEntitlements")
+ Rel(acl, sub, "ISubscriptionAccessQuery")
+ Rel(mon, sub, "HasPlan")
+ Rel(report, db, "Guarda reportes")
+ Rel(vehicle, db, "Guarda vehiculos")
+ Rel(fleet, db, "Guarda flotas y casos")
+ Rel(sub, db, "Evalua planes")
+ Rel(mon, db, "Guarda revisiones y alertas")
+ Rel(iam, db, "Usuarios y sesion")
+ Rel(db, pg, "SQL")
+@enduml

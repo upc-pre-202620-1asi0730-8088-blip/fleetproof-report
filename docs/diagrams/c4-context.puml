@@ -1,0 +1,13 @@
+@startuml
+!include <C4/C4_Context>
+LAYOUT_TOP_DOWN()
+skinparam dpi 140
+skinparam defaultFontName Arial
+skinparam wrapWidth 220
+ title FleetProof — Contexto del sistema implementado
+ Person(client, "Cliente particular", "Consulta placas y contrata monitoreo")
+ Person(company, "Gestor de empresa", "Registra vehiculos y administra su flota")
+ System(system, "FleetProof", "Consulta y pagos simulados, reportes PDF, flotas, suscripciones y alertas")
+ Rel(client, system, "Consulta, descarga reportes y monitorea")
+ Rel(company, system, "Gestiona flotas y planes empresariales")
+@enduml

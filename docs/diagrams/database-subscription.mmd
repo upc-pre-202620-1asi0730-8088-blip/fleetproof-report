@@ -1,0 +1,23 @@
+erDiagram
+subscriptions {
+ uuid id PK
+ uuid user_id FK
+ varchar service "UQ compuesto con user_id"
+ varchar plan
+ varchar audience
+ varchar status
+ timestamp starts_at
+ timestamp expires_at
+ int vehicle_limit
+ decimal unit_price
+ decimal total_amount
+ varchar payment_status
+}
+users {
+ uuid id PK
+ varchar username
+ varchar normalized_username UK
+ text password_hash
+ int session_version
+}
+users ||--o{ subscriptions : contrata

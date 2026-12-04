@@ -21,6 +21,6 @@
 
 
 - National Highway Traffic Safety Administration. (s. f.). *Vehicle Product Information Catalog and Vehicle Listing (vPIC) API*. https://vpic.nhtsa.dot.gov/api/ (Consulta: 1 de diciembre de 2026).
-- Microsoft. (s. f.). *ASP.NET Core OpenAPI documentation*. https://learn.microsoft.com/aspnet/core/fundamentals/openapi/ (Consulta: 1 de diciembre de 2026).
+- Microsoft. (s. f.). *ASP.NET Core OpenAPI documentation*. https://learn.microsoft.com/en-us/aspnet/core/fundamentals/openapi/aspnetcore-openapi (Consulta: 1 de diciembre de 2026).
 - Microsoft. (s. f.). *Entity Framework Core*. https://learn.microsoft.com/ef/core/ (Consulta: 1 de diciembre de 2026).
 - Scrum.org. (s. f.). *The Sprint Goal*. https://www.scrum.org/resources/blog/sprint-goal (Consulta: 1 de diciembre de 2026).

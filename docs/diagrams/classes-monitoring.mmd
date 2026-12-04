@@ -1,0 +1,25 @@
+classDiagram
+class VehicleWatch {
+ +Guid Id
+ +Guid AccountId
+ +Guid VehicleId
+ +bool Active
+ +string Data
+}
+class MonitoringAlert {
+ +Guid Id
+ +Guid AccountId
+ +string Data
+}
+class MonitoringCheck {
+ +Guid Id
+ +Guid AccountId
+ +Guid MonitoringId
+ +DateTime CheckedAt
+ +string Result
+}
+class MonitoringEndpoints
+MonitoringEndpoints ..> VehicleWatch : actualiza instantanea
+MonitoringEndpoints ..> MonitoringAlert : valida cambios
+MonitoringEndpoints ..> MonitoringCheck : agrega historial
+note for MonitoringCheck "Indice unico: MonitoringId y CheckedAt. Cambios se calculan en servidor; revision iniciada por la SPA."

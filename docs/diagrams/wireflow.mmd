@@ -1,0 +1,17 @@
+flowchart TD
+ A["Dashboard: indicadores vacios para una cuenta nueva"] --> B["Consulta vehicular: campo placa"]
+ B --> C["QR de pago simulado del reporte"]
+ C --> D["Procesamiento: barra de progreso"]
+ D --> E["Reporte: PDF, descarga e historial"]
+ E --> F["Agregar a Flota: tipo, sede y responsable"]
+ F --> G{"Suscripcion vigente y elegible?"}
+ G -->|No| H["Elegir segmento y periodo"]
+ H --> I{"Empresa con 5 vehiculos propios?"}
+ I -->|No| J["Registrar vehiculos; descuento empresarial bloqueado"]
+ J --> H
+ I -->|Si o particular| K["QR de suscripcion: confirmar pago simulado"]
+ K --> L["Registrar placa y activar monitoreo"]
+ G -->|Si| L
+ L --> M["Flota: Vehiculos / Flotas / Monitoreo"]
+ M --> N["Revisar ahora / historial / alertas"]
+ E --> O["Caso de resolucion desde hallazgo"]

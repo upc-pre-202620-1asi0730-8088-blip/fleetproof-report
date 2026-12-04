@@ -1,0 +1,14 @@
+C4Container
+ title FleetProof — Contenedores y SPA
+ Person(user, "Cliente / gestor", "Navegador web")
+ System_Boundary(system, "FleetProof") {
+ Container(landing, "Landing Page", "HTML5, CSS3, JavaScript", "Presentacion, planes y videos")
+ Container(spa, "Web Application — SPA", "Vue 3, Pinia, Vue Router, PrimeVue", "Interfaz, QR simulado y PDF con jsPDF")
+ Container(api, "RESTful API", "ASP.NET Core 10, C#", "Autenticacion, reglas de negocio y persistencia")
+ ContainerDb(db, "Base de datos", "PostgreSQL", "Datos por cuenta, documentos JSONB e historial")
+ }
+ Rel(user, landing, "Visita", "HTTPS")
+ Rel(user, spa, "Opera la aplicacion", "HTTPS")
+ Rel(landing, spa, "Redirige al registro o acceso", "URL")
+ Rel(spa, api, "Consume /api/v1 con token Bearer", "HTTPS / JSON")
+ Rel(api, db, "Consulta y escribe mediante EF Core", "Npgsql / SQL")

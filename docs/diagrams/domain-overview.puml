@@ -1,0 +1,103 @@
+@startuml
+skinparam dpi 140
+skinparam defaultFontName Arial
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam classBackgroundColor #E8F1F8
+skinparam classBorderColor #2D5D7B
+hide empty methods
+title FleetProof — Domain Overview: entidades por contexto
+package "Report Management" as RM {
+ class VehicleReport <<raiz>> {
+  +Id: Guid
+  +AccountId: Guid
+  +Data: string
+ }
+}
+package "Vehicle Information" as VI {
+ class Vehicle <<raiz>> {
+  +Id: Guid
+  +AccountId: Guid
+  +Plate: string
+  +Type: string
+  +Risk: string
+ }
+}
+package "Fleet Management" as FM {
+ class Fleet <<raiz>> {
+  +Id: Guid
+  +AccountId: Guid
+  +Name: string
+ }
+ class FleetAssignment <<entidad>> {
+  +Id: Guid
+  +FleetId: Guid
+  +VehicleId: Guid
+  +Responsible: string
+ }
+ class ResolutionCase <<raiz>> {
+  +Id: Guid
+  +AccountId: Guid
+  +Data: string
+ }
+}
+package "Subscription Management" as SM {
+ class Subscription <<raiz>> {
+  +Id: Guid
+  +AccountId: Guid
+  +Service: string
+  +Plan: string
+  +Audience: string
+  +Status: string
+  +PaymentStatus: string
+  +StartsAt: DateTime?
+  +ExpiresAt: DateTime?
+  +VehicleLimit: int
+  +UnitPrice: decimal
+  +TotalAmount: decimal
+ }
+}
+package "Vehicle Monitoring" as VM {
+ class VehicleWatch <<raiz>> {
+  +Id: Guid
+  +AccountId: Guid
+  +VehicleId: Guid
+  +Active: bool
+  +Data: string
+ }
+ class MonitoringAlert <<documento>> {
+  +Id: Guid
+  +AccountId: Guid
+  +Data: string
+ }
+ class MonitoringCheck <<historial>> {
+  +Id: Guid
+  +MonitoringId: Guid
+  +CheckedAt: DateTime
+  +Result: string
+ }
+}
+package "User Management / IAM" as IAM {
+ class Account <<raiz>> {
+  +Id: Guid
+  +Username: string
+  +NormalizedUsername: string
+  +PasswordHash: string
+  +SessionVersion: int
+ }
+}
+' Las relaciones hidden solo controlan el layout; no son asociaciones del dominio.
+RM -[hidden]right- VI
+RM -[hidden]down- FM
+VI -[hidden]down- SM
+FM -[hidden]right- SM
+FM -[hidden]down- VM
+SM -[hidden]down- IAM
+VM -[hidden]right- IAM
+legend bottom
+  Las referencias a otras entidades son identificadores Guid.
+  No hay propiedades de navegacion entre raices de contextos diferentes.
+  Los contratos de aplicacion y el ACL se muestran en el diagrama de integracion.
+endlegend
+@enduml
